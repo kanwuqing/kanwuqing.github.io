@@ -1,0 +1,1787 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"><title>常微分方程期末题集——一阶方程·二阶常系数·欧拉方程 | 阚无倾的小窝</title><meta name="keywords" content="笔记,数学,常微分方程"><meta name="author" content="Kanwuqing"><meta name="copyright" content="Kanwuqing"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#f7f9fe"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-touch-fullscreen" content="yes"><meta name="apple-mobile-web-app-title" content="常微分方程期末题集——一阶方程·二阶常系数·欧拉方程"><meta name="application-name" content="常微分方程期末题集——一阶方程·二阶常系数·欧拉方程"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="#f7f9fe"><meta property="og:type" content="article"><meta property="og:title" content="常微分方程期末题集——一阶方程·二阶常系数·欧拉方程"><meta property="og:url" content="https://kanwuqing.github.io/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B%E6%9C%9F%E6%9C%AB%E9%A2%98%E9%9B%86%E2%80%94%E2%80%94%E4%B8%80%E9%98%B6%E6%96%B9%E7%A8%8B%C2%B7%E4%BA%8C%E9%98%B6%E5%B8%B8%E7%B3%BB%E6%95%B0%C2%B7%E6%AC%A7%E6%8B%89%E6%96%B9%E7%A8%8B/index.html"><meta property="og:site_name" content="阚无倾的小窝"><meta property="og:description" content="前半是方法篇, 按”看到什么形状走哪条通道”整理判据, 判据后面立刻跟例题; 后半是独立的题集, 按题型分块, 每块至少两道题, 解析开头标出它对应方法篇的哪一条判据. 主体压在三大块上: 一阶方程（可分离、齐次、线性、恰当与积分因子、伯努利, 加几何与物理的翻译）, 二阶常系数线性方程"><meta property="og:locale" content="zh-CN"><meta property="og:image" content="https://kanwuqing.github.io/img/default_bg.jpg"><meta property="article:author" content="Kanwuqing"><meta property="article:tag" content="Python,Coding"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://kanwuqing.github.io/img/default_bg.jpg"><meta name="description" content="前半是方法篇, 按”看到什么形状走哪条通道”整理判据, 判据后面立刻跟例题; 后半是独立的题集, 按题型分块, 每块至少两道题, 解析开头标出它对应方法篇的哪一条判据. 主体压在三大块上: 一阶方程（可分离、齐次、线性、恰当与积分因子、伯努利, 加几何与物理的翻译）, 二阶常系数线性方程"><link rel="shortcut icon" href="/img/kanwuqing.ico"><link rel="canonical" href="https://kanwuqing.github.io/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B%E6%9C%9F%E6%9C%AB%E9%A2%98%E9%9B%86%E2%80%94%E2%80%94%E4%B8%80%E9%98%B6%E6%96%B9%E7%A8%8B%C2%B7%E4%BA%8C%E9%98%B6%E5%B8%B8%E7%B3%BB%E6%95%B0%C2%B7%E6%AC%A7%E6%8B%89%E6%96%B9%E7%A8%8B/"><link rel="preconnect" href="//cdn.cbd.int"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><meta name="google-site-verification" content="xxx"/><meta name="baidu-site-verification" content="code-xxx"/><meta name="msvalidate.01" content="xxx"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.cbd.int/node-snackbar@0.1.16/dist/snackbar.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://cdn.cbd.int/@fancyapps/ui@6.1.6/dist/fancybox/fancybox.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://npm.elemecdn.com/anzhiyu-theme-static@1.0.0/swiper/swiper.min.css" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = {
+  linkPageTop: undefined,
+  peoplecanvas: undefined,
+  postHeadAiDescription: undefined,
+  diytitle: undefined,
+  LA51: undefined,
+  greetingBox: {"enable":true,"default":"晚上好👋","list":[{"greeting":"晚安😴","startTime":0,"endTime":5},{"greeting":"早上好鸭👋, 祝你一天好心情！","startTime":6,"endTime":9},{"greeting":"上午好👋, 状态很好，鼓励一下～","startTime":10,"endTime":10},{"greeting":"11点多啦, 在坚持一下就吃饭啦～","startTime":11,"endTime":11},{"greeting":"午安👋","startTime":12,"endTime":14},{"greeting":"🌈充实的一天辛苦啦！","startTime":14,"endTime":18},{"greeting":"19点喽, 奖励一顿丰盛的大餐吧🍔。","startTime":19,"endTime":19},{"greeting":"晚上好👋, 在属于自己的时间好好放松😌~","startTime":20,"endTime":24}]},
+  twikooEnvId: '',
+  commentBarrageConfig:undefined,
+  music_page_default: "custom",
+  root: '/',
+  preloader: {"source":3},
+  friends_vue_info: undefined,
+  navMusic: true,
+  mainTone: undefined,
+  authorStatus: {"skills":["🤖️ 数码科技爱好者","🔍 分享与热心帮助","🏠 智能家居小能手","🔨 设计开发一条龙","🤝 专修交互与设计","🏃 脚踏实地行动派","🧱 团队小组发动机","💢 壮汉人狠话不多"]},
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":true,"languages":{"hits_empty":"找不到您查询的内容：${query}"}},
+  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"简","rightMenuMsgToTraditionalChinese":"转为繁体","rightMenuMsgToSimplifiedChinese":"转为简体"},
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":330},
+  copy: {
+    success: '复制成功',
+    error: '复制错误',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    simplehomepage: true,
+    post: false
+  },
+  runtime: '天',
+  date_suffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: {"copy":true,"copyrightEbable":false,"limitCount":50,"languages":{"author":"作者: Kanwuqing","link":"链接: ","source":"来源: 阚无倾的小窝","info":"著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。","copySuccess":"复制成功，复制和转载请标注本文地址"}},
+  lightbox: 'fancybox',
+  Snackbar: {"chs_to_cht":"你已切换为繁体","cht_to_chs":"你已切换为简体","day_to_night":"你已切换为深色模式","night_to_day":"你已切换为浅色模式","bgLight":"#425AEF","bgDark":"#1f1f1f","position":"top-center"},
+  source: {
+    justifiedGallery: {
+      js: 'https://cdn.cbd.int/flickr-justified-gallery@2.2.0/dist/fjGallery.min.js',
+      css: 'https://cdn.cbd.int/flickr-justified-gallery@2.2.0/dist/fjGallery.css'
+    }
+  },
+  isPhotoFigcaption: false,
+  islazyload: true,
+  isAnchor: false,
+  shortcutKey: {"enable":true,"delay":100,"shiftDelay":200},
+  autoDarkmode: true
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  configTitle: '阚无倾的小窝',
+  title: '常微分方程期末题集——一阶方程·二阶常系数·欧拉方程',
+  postAI: '',
+  pageFillDescription: '0 用法, 〇 一张总表 ★★★★★, 一 可分离变量 ★★★★★, 二 齐次方程与可平移 ★★★★, 三 一阶线性方程 ★★★★★, 四 恰当方程与积分因子 ★★★★, 五 伯努利方程与里卡蒂方程 ★★★★, 七 线性方程解的结构 ★★★★, 八 二阶常系数线性齐次 ★★★★★, 九 二阶常系数非齐次 ★★★★★, 十 高阶常系数线性齐次 ★★★★, 十一 欧拉方程 ★★★★, 十二 题集, 12.1 可分离变量（判据一、二）, 12.2 齐次与可平移（判据三、四）, 12.3 一阶线性（判据五、六）, 12.5 伯努利与里卡蒂（判据九、十）, 12.6 几何与物理（判据十一、十二）, 十三 收官前半是方法篇按看到什么形状走哪条通道整理判据判据后面立刻跟例题后半是独立的题集按题型分块每块至少两道题解析开头标出它对应方法篇的哪一条判据主体压在三大块上一阶方程可分离齐次线性恰当与积分因子伯努利加几何与物理的翻译二阶常系数线性方程齐次与非齐次以及高阶常系数与欧拉方程全篇道例题配道题一阶题的失分集中在两处认不出类型于是把可分离的式子当线性方程硬套公式以及分离时两边除以含的因子事后忘了单独检查被除掉的常数解二阶题的失分集中在特解的形状该乘的时候没乘该乘的时候只乘了一次欧拉方程的失分集中在换元之后把对应的算子写错一位方法篇把这批动作整理成可以复述的句子题集把它们练成条件反射考纲边缘的几类可降阶隐式与克莱罗方程组幂级数解定性数值方法压到一节只留最容易考到的面孔并在那里标出它和前面哪一节可以类比用法方法篇的例题都带完整解答建议先只看判据自己动手算例题卡住再展开题集的解答多数只留关键一步因为这一步在方法篇里已经讲透星级标的是这一节在期末卷上通常占的分量与难度八九十十一这四节二阶常系数与欧拉方程几乎年年出大题建议整块过不要打散一张总表拿到一个方程按下表从上往下对对上哪一行就走哪一节的通道这张表是全篇的索引题集的每道题都能在它里面找到位置信号第一动作去处能把写成分离变量两边积分一分离时除以过含的因子事后单独检查被除掉的常数解一分子分母是的同次齐次式令化成可分离二两个一次式相交于一点平移到交点再按齐次做二与都是一次系数只含标准形乘积分因子三右端多挂一个伯努利令五恰当方程求使四不恰当但比值只含或只含按公式求积分因子四题里说切线法线截距面积弧长先翻译成与的等式六题里说冷却混合衰变电路落体写变化率流入流出六二阶线性齐次系数是常数特征方程按三种根写通解八二阶常系数右端是待定系数看是几重根九二阶常系数右端含或待定系数看是不是根九右端不属于上面两类常数变易用朗斯基行列式积分九右端是几项之和逐项求特解再相加九三阶以上常系数右端为零特征方程每个重根配十系数是乘欧拉方程令十一已知一个非零特解要求通解刘维尔公式降阶七上面全都不好用幂级数解或数值方法见十二一可分离变量这一节只有两件事分得开收得住分得开指右端能整理成收得住指分离之后丢掉的特解初值存在区间三样都交代清楚判据一能分离就分离把写成若右端能整理成就写成两边积分分离之前先因式分解很多看着不像可分离的式子提出一个因子之后就成立了判据二分离之后三件善后第一两边除以时被除掉的零点要单独检查它常常是解却不在通解里第二代初值定常数不要停在通解第三写出最大存在区间分母或对数的奇点就是区间的端点例求的解例解答判据一右端已经是乘积代得故在整个实轴上存在是分离时被除掉的解与初值不符可以不写进通解例求的解例解答判据一两边分别是的微分由得用和角公式化到显式分母在处为零含初值点的最大存在区间是例求的解例解答判据一分离后两边积分右边凑由得根号取正支因为对数里必须为正故这也是最大存在区间例求的解例解答判据一分离由得另一支是分离时被除掉的解分母在处为零含的那一段是所以解只在上成立这一点比写出显式更容易被扣分二齐次方程与可平移齐次方程的标志是右端只依赖换元之后一定化为可分离所以这一节其实是第一节的续集判据三齐次式同除方程写成时若同为次齐次同时把换成各乘令则方程化为与可分离判据四直线相交就平移形如的方程先解两条直线的交点令常数项消失方程变成齐次若两直线平行令直接降成可分离例求的通解例解答判据三分子分母都是一次齐次令左边拆两项把对数并到右边用写成隐式最干净硬解成显式要分两支没有好处例求的通解例解答判据三右端只依赖令故即对应也满足原方程例求的通解例解答判据四联立得交点令与例同型直接借结果即平移这一步在卷面上只有一行却把整道题从不可分离变成可分离例求的通解例解答判据三两边除以得是齐次令积分得回代对应也是解这一题的特征是换元之后右端只剩比一般的齐次方程好算考场上见到根号型齐次先试这条路三一阶线性方程一阶线性是全篇出现频率最高的一类公式要闭着眼能写它的解结构与二阶线性完全同构这一点在第七章会再用一次判据五化成再乘积分因子先确认与都是一次的系数只含令两边乘后左边缩成卷面上记先算左边合成一项比背公式快也更不容易在符号上翻车若前的系数不是第一步必须先把系数除掉判据六解分两块看一阶线性的通解是前一块是齐次方程的通解后一块是任意一个特解有了这个视角求满足初值的解可以只算齐次部分再补特解它在结构上与第八章的二阶线性方程完全一致只是阶数不同例求的解例解答判据五代得是奇点含的最大存在区间是例求的通解例解答判据五写成时齐次解一眼可见与判据六的说法对得上例求的通解例解答判据五故通解在的各条竖线之间分段成立每一段是一个独立的存在区间例求的通解例解答判据五右端乘上之后恰好是故这里是常值特解与时代的平衡位置一致这类结构在应用里出现得很多例求的通解例解答先除掉化成标准形判据五的前提就在这一步两边乘左边合成不化标准形直接乘也能做但那时左端不是标准的容易漏掉前系数的影响四恰当方程与积分因子这一节的判据只有两条一个是偏导相等的检验一个是比值只含一个变量的技巧判据七先验恰当性方程写成先算与相等就存在使通解为求有两条路折线积分或者先对积得再对求导与比对定出判据八比值只含一个变量就求出积分因子若只含取若只含取两个比值都不行时按分组凑全微分最省事常见的有例求解例解答判据七是恰当方程对积分再对求导与比对故例求解例解答判据七恰当对积分与比对得这一题的关键是看到与成对与成对直接分组凑微分也能一步到位例求的通解例解答不恰当算比值只含由判据八取两边乘此时分组凑微分通解为例求的通解例解答则算只含取乘之后即通解即例求的通解例解答不恰当这里只含由判据八取左端正好是通解若改用分组凑微分观察到也能一步看出五伯努利方程与里卡蒂方程两个都是非线性的变形换元之后回到第一节或第三节判据九见就令方程两边除以令由得线性方程算完回代并单独说明时是否也是解判据十里卡蒂先验已知解方程若已给出一解令代入后项与常数项相消得到关于的线性方程若没给解先用几个简单函数试一下试不出来就不是期末该考的形态例求的通解例解答判据九两边除并令乘也是解取不到单独列出例求的通解例解答判据九令乘回代例求的通解例解答判据九令由得乘故回代右端的积分要分部两次这一类题真正花时间的地方在这里换元本身只有一行例求的解例解答判据九令得乘故代得分母在处为零含初值点的最大存在区间是例求的通解已知是解例解答先验一下而右端确实相等由判据十令消去后两边乘乘得故回代注意项与常数项相消是这一类换元必然的结果如果代入后还剩说明是解六一阶方程的几何与物理应用应用题的分数不在解方程而在把一句中文翻成与的关系式翻译对了剩下的活儿第一节到第五节都教过判据十一几何条件先画一条切线设曲线上点为记为该点切线斜率切线方程令得切线在轴上的截距令得在轴上的截距法线斜率法线过原点等价于即曲边梯形面积是对求导就回到于是面积条件一求导就成了微分方程弧长求导得遇到弧长等于某某的题求导之后往往先出现的平方根平方再解判据十二物理条件写成变化率流入流出冷却里流入是与环境的换热混合里是浓度乘流量衰变里只有流出电路里是电源电压与电阻压降之差落体里是重力减阻力写完先看量纲再看初值例一曲线上任一点处的切线斜率等于该点横纵坐标之和且过原点求曲线方程例解答判据十一条件是初值这是第三节的一阶线性由得代回检验而相等例一曲线上任一点处的切线在轴上的截距等于该点横坐标的平方求曲线族例解答判据十一截距是条件是乘得故检验在处切线为令得与条件相符例一曲线上任一点处的法线都通过原点求曲线方程例解答判据十一法线过原点等价于即结果是一族以原点为心的同心圆与法线都通过圆心这个几何直觉一致顺带一提这一题与第二节的齐次方程只是形式不同把看成齐次令也能得到同一个答案例一杯的水放在的房间里分钟后降到求温度随时间的变化并问降到需要多久例解答判据十二牛顿冷却定律由得即令分钟从到用掉一个倍半时间从到再用一个一共分钟这个算法比代入对数快例水箱内有溶液含盐以注入含盐的盐水同时以排出求时刻箱内的盐量例解答判据十二进出流量相同体积恒为设盐量为乘由得时正好是注入浓度乘体积与直觉一致例某放射性物质一小时后剩余求半衰期例解答判据十二衰变速率与存量成正比故由得半衰期满足小时写成也行这样半衰期直接出现在指数上做估算更省事七线性方程解的结构这一节不教新解法只给后面四章提供依据所有结论都从解的线性组合还是解这一条长出来判据十三叠加原理齐次方程的两个解相加还是解非齐次方程的两个解相减是齐次方程的解右端是几项之和时可以对每一项单独求特解再相加于是阶齐次方程只要凑出个线性无关的解通解就写完了非齐次方程的通解是齐次通解一个特解判据十四朗斯基行列式判线性无关对个解算区间上就是线性无关可以作基解组就是线性相关二年级的题目里判定二阶的两个解几乎不用算行列式看比值是不是常数更快判据十五已知一个解就降阶已知非零解第二个解为并且与具体取哪一对解无关这一步的实质是把二阶方程降成一阶与第五节的伯努利换元属于同一类思路先找一个已知结构把未知量减一个例由叠加原理求的一个特解例解答判据十三拆成两个方程取设得相加拆项的好处是每一项都落在待定系数的覆盖范围内混在一起设反而要解更大的线性方程组例设是的两个解证明例解答判据十四直接对求导把代入这是关于的一阶线性齐次方程解出推论有两条要么恒为零要么处处非零不能只在一部分点为零并且时是常数与第七节末尾那道球贝塞尔题里的现象一致那里例已知是的解求通解例解答先验证代入得标准形为由判据十五通解另有一条路这是欧拉方程令得二重根给出与也就是与两条路在第十一章会正式对上例已知是的解求通解例解答标准形里由判据十五通解顺手验朗斯基与例的一致例求的通解例解答右端不属于待定系数能覆盖的类型走常数变易齐次解由代入所以通解在的每一段上成立八二阶常系数线性齐次这一章是整份卷子的重心特征根只有三种情形通解的形状也就只有三种判断一次就能写到底判据十六按特征根的三种情形写通解对解特征方程两相异实根二重实根第二个解是第一个乘共轭复根判别式大于零等于零小于零分别对应上面三行复根那一行最容易写成加两个独立常数混在一个式子里记住常数一定挂在三角函数前面判据十七初值问题两步走并把参数翻译成振动的语言先用通解求导代入解出两个常数再回头看方程属于哪种振动是无阻尼简谐振动里比较与欠阻尼衰减振荡临界阻尼不再振荡过阻尼两个衰减指数这一条让解的形状与物理现象互相校验是检查答案最快的办法例求的通解例解答判据十六特征方程根例求的通解例解答判据十六第二行二重根只写会丢掉一个解检验的办法是数常数个数二阶方程的通解必须有两个独立常数例求的解例解答判据十六第三行根由得由得按判据十七的读法振幅是初相位由定图像是一条周期为的简谐曲线例求的解例解答判别式根由得求导代得故这是欠阻尼衰减振荡包络往下压振荡频率为例讨论的解在与的三种关系下的形状例解答判据十七特征方程判别式分三支讨论欠阻尼根为通解振荡但幅度按衰减临界阻尼二重根通解已经不含三角函数再过一次零点之后不再变号过阻尼根为两个都是负实数通解是两个衰减指数之和同样不再振荡三种情形在处分界这也解释了为什么设计阻尼器时不会把阻尼调到最大过阻尼虽然稳但回到平衡位置比临界阻尼慢这一题与第七节的判据十四连起来看三种情形对应朗斯基的三种符号表现常数个数始终是两个九二阶常系数非齐次非齐次的活儿全是猜特解形状由右端决定唯一要判断的是共振几重判据十八右端是设是特征方程的重根不是根时特解取是与同次的待定多项式判断时只看等于哪个特征根重数几与的次数无关判据十九右端是看是不是特征根不是就设同形的是就前面乘右端只给时也要把一起设进去因为求导一次就会产生项判据二十右端不属于前两类就走常数变易齐次基解组已知时这类右端只可能走这条路判据二十一右端是几项之和就逐项拆由叠加原理分别求每一项的特解再相加不要硬设一个含所有项的大形式拆完之后每一项仍然按判据十八十九判共振例求的通解例解答判据十八特征根不是根故设通解捷径把代进特征多项式得系数就是当不是根时直接用这个式子例求的通解例解答判据十八不是根设代回得故多项式右端配时会出现一个线性增长项物理上对应常力作用下的静位移与振动部分可以分开看例求的通解例解答判据十八特征根是单根故设用移位算子最省事令则要求取得成立故通解例求的通解例解答判据十九正是特征根单根设代回计算得通解共振项的幅度随线性增长与受迫振动在固有频率上驱动的图像一致若右端是而非特解变成符号与函数名同时换例求的通解例解答判据十八是二重根二次设共五个待定系数直接比较会算得很长用移位算子令则要求积两次得通解二重根时算子退化到只积不改形这是最省力的一类例求的通解例解答判据二十一拆成两项取时是根取相加两项的共振判断各不相同常数项右端不共振三角项右端共振所以拆开之后各按各的规则设混在一个式子里就会把乘错地方例求的通解例解答判据十八特征根是单根令则要求取则比较得即例求的通解例解答判据二十右端不属于判据十八十九覆盖的类型齐次解代入所以通解只在或的整段上成立十高阶常系数线性齐次阶数升到三四判据不变只是特征方程要分解因式重根要配够幂次判据二十二每个特征根配够个解特征方程的每个根都贡献一个解单实根给重实根给一对重共轭复根给各乘数常数个数是否等于阶数是最快的自检判据二十三高阶非齐次仍用待定系数右端是时看是几重根特解取右端是三角型时看是几重根与第八章第九章完全同构唯一的差别是重数可能大于例求的通解例解答判据二十二特征方程试得分解出三次方程先试试中一个就降成二次这比记求根公式快例求的通解例解答判据二十二特征方程分组提取根与故例求的通解例解答判据二十二特征方程是二项展开四重根四重根要配到少一项就少一个解例求的通解例解答判据二十二特征方程配成平方差两组共轭根与四个常数对应四阶检查一遍个数就不会漏例求的通解例解答判据二十二根为与负实部的共轭根给出衰减振荡与第八章判据十七的三分支是同一套读法只是实部不再是整数例求的通解例解答判据二十三特征方程三重根右端是三重根故设用移位算子令则要求取重数等于阶数时算子退化成只剩下逐次积分这类题看着吓人算起来最短十一欧拉方程欧拉方程是看上去变系数其实是常系数的一类换元之后全部回到第八章到第十章判据二十四令方程形如记则一般地换成常系数方程之后按第八到第十章做最后把代回去三个算子里最容易记错的是它对应而不是判据二十五也可以直接拿试把代入齐次欧拉方程得到关于的代数方程与特征方程同构单实根给重根给共轭复根给与这条判据与判据二十四互为验证考试时用一条算用另一条查例求的通解例解答判据二十四代入算子根故用判据二十五核对把代入得同样得例求的通解例解答判据二十四根故这一族解在时振幅按缩小但振荡次数无限增多不会有极限这是欧拉方程特有的现象例求的通解例解答判据二十四根故与第八章的相比只把自变量从换成了通解的形状一模一样欧拉方程的这一层平移关系是把它当常系数处理的最直接理由例求的通解例解答判据二十四先化齐次得右端方程变成是单根由判据十八设代入得故右端是非齐次时一定要先换成再把写成漏这一步会把它当常数处理例求的通解例解答判据二十四齐次根右端不是根设得不走换元也能做直接拿代入系数为同样得讨论非齐次欧拉方程时若右端是型硬试往往比换元快十二题集题集的解答只留关键一步每题的解析开头写判据方便回到方法篇找同一条判据同一题型至少两道连着做才能把判据练成条件反射可分离变量判据一二题求的通解题解析判据一分离后积分是分离时被除掉的解按判据二单独列出题求的通解题解析判据一时要写出定义域的限制因为对数里必须为正题求的解题解析判据一由得取正支在整条实轴上存在题求的解题解析判据一分离时右端要拆部分分式由得解出这是方程的情形通解写成可以直接套题求的通解题解析右端依赖先把当成整体判据一的前提是分离所以先换元再造可分离用左边积得故这类右端依赖一次组合的题与第二节的齐次方程是同一族思路先用换元把组合变成单一变量齐次与可平移判据三四题求的通解题解析判据三令注意故与第三节的例只差右端一个符号结果从指数配极角变成二次曲线题求的通解题解析判据三令回代得题求的通解题解析判据三令分离后左边配成题求满足的解题解析判据四平移方程化为由例代得故一阶线性判据五六题求的通解题解析判据五题求的通解题解析判据五按判据六读是齐次方程的通解是特解题求的通解题解析判据五注意右端乘上之后是常数与齐次解的指数相同时出现因子这一点在第九章的待定系数里会以共振的名字再出现一次题求的解题解析判据五右端是的形状得代验算常数项正好被吸收题求满足的解题解析先化标准形判据五由得题求的通解题解析判据五恰当方程与积分因子判据七八题求解题解析判据七恰当这是一族同心椭圆初值把其中一条挑出来题求解题解析判据七对积分得与比对得即题求解题解析判据七故通解题求的通解题解析不恰当算只含由判据八取乘之后左端是通解题求的通解题解析恰当走判据七与比对得伯努利与里卡蒂判据九十题求的通解题解析判据九令得故题求的通解题解析判据九令得乘也是解取不到单独注明题求的通解题解析两边除以得是齐次走判据三令故对应也满足方程可以并进通解题求满足的解题解析判据十已知是解代入右端得与相同令得故由得即分母在处为零含初值点的最大存在区间是几何与物理判据十一十二题一曲线上任一点处切线的斜率等于该点横坐标的两倍且过求曲线方程题解析判据十一直接积分由得验算在处切线为令得即切线与轴交点的横坐标是切点横坐标的一半题一曲线上任一点处的切线在轴上的截距等于求曲线族题解析判据十一截距是条件是乘得故题设曲线过原点且曲边梯形曲线轴直线围成的面积等于求曲线方程题解答判据十一面积条件是两边对求导得过原点已经满足这一题考的是面积条件求导就成方程真正的微分方程只有一行题一物体自静止开始下落受到的空气阻力与速度成正比求速度随时间的变化题解答判据十二取向下为正重力减阻力分离变量并积分的一次式在分母时即终端速度与阻力随速度增大最终与重力平衡的直觉一致题串联电路接恒定电压初始电流为零求电流随时间的变化题解答判据十二回路电压平衡这是一阶线性时间常数决定上升快慢与题的地位相同两个方程只差系数的名字题水箱内初始有盐溶于水以注入清水同时以排出求盐量降到所需时间题解析判据十二注入的是清水只有流出解得令分钟二阶常系数齐次判据十六十七题求的通解题解析判据十六题求的通解题解析判据十六第二行这是临界阻尼的形状与例的情形对应题求的通解题解析判据十六第三行判别式根实部为正振幅按增长属于不稳定焦点型的振动题求的解题解析判据十六根由得求导代得故初值正好挑中纯余弦那一条振幅按衰减周期题求的解题解析判据十六在处故初值点不在原点时先把两式的值算出来再解方程组不要试图平移自变量题求的解题解析判据十六由得求导代得重根情形下初值为零时解是乘指数而不是恒为零这是重根与单根最直观的差别二阶常系数非齐次判据十八到二十一题求满足的解题解析判据十八由例代初值解得题求的一个特解题解析判据十八不是根设得题求的通解题解析判据十六与十八齐次根不是根由得题求满足的解题解析判据十八由例代初值解得初值恰好把齐次部分清零只剩下共振项这类结果可以顺手验算代回得题求的通解题解析判据十九是根设计算得通解与例的版只差符号与函数名题求的通解题解析判据十九是单根设比较系数得右端乘以之后特解的次数比齐次解高两次这是共振叠加多项式时的固定规律题求的一个特解题解析判据二十齐次解即与例同一个结果高阶常系数判据二十二二十三题求的通解题解析判据二十二试得分解题求的通解题解析判据二十二特征方程是的二次式根只含偶次幂时把当整体解二次方程比硬求四次根快得多题求的通解题解析判据二十二题求的一个特解题解析判据二十三是三重根令得取题求满足的解题解析判据二十二通解由例给出三个导数为零加一个函数值直接解四元方程组较长改用初值逐阶求由方程得再由通解结构判断解中只有与的组合满足解得代回检验这个函数满足且四个初值全对由唯一性定理即为所求欧拉方程判据二十四二十五题求的通解题解析判据二十四用判据二十五核对同根题求的通解题解析判据二十四二重根二重根时第二个解要多乘一个与常系数的多乘一个一一对应题求的通解题解析判据二十四二重根题求的通解题解析判据二十四齐次部分给右端是常数即是二重根故特解设代回得二重根配常值右端特解要多乘与第九章的二重共振同一条规则题求的通解题解析判据二十四的根为齐次解右端不共振设得低频几类可降阶隐式方程组幂级数定性数值这一节的题在期末卷上出现频率低但都是同一批判据的变形可降阶是缺变量就换元与第五节伯努利换元同一种思路隐式方程的法与第九章的待定系数一样都是先设形再定常数方程组是第八章的矩阵化写法幂级数解是第十一章欧拉方程试的连续版本题求的通解题解析缺令得故解在处爆破每一段都是独立的存在区间题求的通解题解析缺令则再解题求的通解与奇解题解析克莱罗型两边对求导给通解给奇解奇解是通解族的包络它上面每一点的解都不唯一因此初值问题在那里失去唯一性与第五章里被除掉的常数解属于同一类例外题解方程组题解析这是第八章的矩阵化写法令特征值特征向量消元法也能做从第一式解代入第二式得特征根同样是与第八章的特征方程是同一件事题求的幂级数解的前三项题解析设比较同次幂得而给使所有为零这个方程没有初等函数解幂级数是唯一可行的写法与第十一章试的做法一脉相承题求的全部平衡点并判断类型题解析解得四个平衡点雅可比矩阵逐点代入特征值不稳定结点得稳定结点得稳定结点得与异号鞍点判断类型的依据仍是第八章的特征根三分支两个负实部为稳定有正实部为不稳定一正一负为鞍点唯一的差别是这里的特征值依赖平衡点需要逐点算十三收官全篇的判据可以压成三句先看方程能写成什么形状总表再按形状挑出对应的判据判据一到二十五最后才动手积分一阶题的失分多在认不出类型和丢掉被除掉的解二阶题的失分多在特解形状猜错和共振少乘欧拉方程的失分多在对应写成练习时按的块整体做每块做完立刻对照解析开头的判据号回方法篇看一遍原句八九十十一这四节是卷面的主体建议按齐次非齐次高阶欧拉的顺序连做因为这四节的判据是逐层加码的高阶只是把二阶的特征根扩充到个欧拉只是把自变量从换成最后两件卷面细节通解写完要数常数个数是否等于阶数初值问题解完要写出最大存在区间爆破点就是区间端点',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-12-07 20:35:16',
+  postMainColor: '#ffff00',
+}</script><noscript><style type="text/css">
+  #nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }
+</style></noscript><script>(win=>{
+      win.saveToLocal = {
+        set: (key, value, ttl) => {
+          if (ttl === 0) return
+          const now = Date.now()
+          const expiry = now + ttl * 86400000
+          const item = {
+            value,
+            expiry
+          }
+          localStorage.setItem(key, JSON.stringify(item))
+        },
+      
+        get: key => {
+          const itemStr = localStorage.getItem(key)
+      
+          if (!itemStr) {
+            return undefined
+          }
+          const item = JSON.parse(itemStr)
+          const now = Date.now()
+      
+          if (now > item.expiry) {
+            localStorage.removeItem(key)
+            return undefined
+          }
+          return item.value
+        }
+      }
+    
+      win.getScript = (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        script.onerror = reject
+        script.onload = script.onreadystatechange = function() {
+          const loadState = this.readyState
+          if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+          script.onload = script.onreadystatechange = null
+          resolve()
+        }
+
+        Object.keys(attr).forEach(key => {
+          script.setAttribute(key, attr[key])
+        })
+
+        document.head.appendChild(script)
+      })
+    
+      win.getCSS = (url, id = false) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onerror = reject
+        link.onload = link.onreadystatechange = function() {
+          const loadState = this.readyState
+          if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+          link.onload = link.onreadystatechange = null
+          resolve()
+        }
+        document.head.appendChild(link)
+      })
+    
+      win.activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#18171d')
+        }
+      }
+      win.activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#f7f9fe')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          const isDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches
+          const isLightMode = window.matchMedia('(prefers-color-scheme: light)').matches
+          const isNotSpecified = window.matchMedia('(prefers-color-scheme: no-preference)').matches
+          const hasNoSupport = !isDarkMode && !isLightMode && !isNotSpecified
+
+          if (t === undefined) {
+            if (isLightMode) activateLightMode()
+            else if (isDarkMode) activateDarkMode()
+            else if (isNotSpecified || hasNoSupport) {
+              const now = new Date()
+              const hour = now.getHours()
+              const isNight = hour <= 6 || hour >= 18
+              isNight ? activateDarkMode() : activateLightMode()
+            }
+            window.matchMedia('(prefers-color-scheme: dark)').addListener(e => {
+              if (saveToLocal.get('theme') === undefined) {
+                e.matches ? activateDarkMode() : activateLightMode()
+              }
+            })
+          } else if (t === 'light') activateLightMode()
+          else activateDarkMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+      const detectApple = () => {
+        if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+          document.documentElement.classList.add('apple')
+        }
+      }
+      detectApple()
+    })(window)</script><link rel="stylesheet" href="/css/note.css"><meta name="generator" content="Hexo 8.1.1"></head><body data-type="anzhiyu"><div id="web_bg"></div><div id="an_music_bg"></div><div id="loading-box" onclick="document.getElementById(&quot;loading-box&quot;).classList.add(&quot;loaded&quot;)"><div class="loading-bg"><img class="loading-img nolazyload" alt="加载头像" src="/img/avatar.jpg"/><div class="loading-image-dot"></div></div></div><script>const preloader = {
+  endLoading: () => {
+    document.getElementById('loading-box').classList.add("loaded");
+  },
+  initLoading: () => {
+    document.getElementById('loading-box').classList.remove("loaded")
+  }
+}
+window.addEventListener('load',()=> { preloader.endLoading() })
+setTimeout(function(){preloader.endLoading();},10000)
+
+if (true) {
+  document.addEventListener('pjax:send', () => { preloader.initLoading() })
+  document.addEventListener('pjax:complete', () => { preloader.endLoading() })
+}</script><link rel="stylesheet" href="https://cdn.cbd.int/anzhiyu-theme-static@1.1.10/progress_bar/progress_bar.css"/><script async="async" src="https://cdn.cbd.int/pace-js@1.2.4/pace.min.js" data-pace-options="{ &quot;restartOnRequestAfter&quot;:false,&quot;eventLag&quot;:false}"></script><div class="post" id="body-wrap"><header class="post-bg" id="page-header"><nav id="nav"><div id="nav-group"><span id="blog_name"><div class="back-home-button"><i class="anzhiyufont anzhiyu-icon-grip-vertical"></i><div class="back-menu-list-groups"><div class="back-menu-list-group"><div class="back-menu-list-title">网页</div><div class="back-menu-list"><a class="back-menu-item" href="/" title="博客"><img class="back-menu-item-icon" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/kanwuqing.ico" alt="博客"/><span class="back-menu-item-text">博客</span></a></div></div><div class="back-menu-list-group"><div class="back-menu-list-title">项目</div><div class="back-menu-list"><a class="back-menu-item" href="/html/maze.html" title="迷宫小游戏"><img class="back-menu-item-icon" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/kanwuqing.ico" alt="迷宫小游戏"/><span class="back-menu-item-text">迷宫小游戏</span></a><a class="back-menu-item" href="/html/latex-table.html" title="LaTeX速查表"><img class="back-menu-item-icon" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/kanwuqing.ico" alt="LaTeX速查表"/><span class="back-menu-item-text">LaTeX速查表</span></a></div></div></div></div><a id="site-name" href="/" accesskey="h"><div class="title">阚无倾的小窝</div><i class="anzhiyufont anzhiyu-icon-house-chimney"></i></a><div id="he-plugin-simple"></div><script>var WIDGET = {
+  "CONFIG": {
+    "modules": "0124",
+    "background": "2",
+    "tmpColor": "FFFFFF",
+    "tmpSize": "16",
+    "cityColor": "FFFFFF",
+    "citySize": "16",
+    "aqiColor": "E8D87B",
+    "aqiSize": "16",
+    "weatherIconSize": "24",
+    "alertIconSize": "18",
+    "padding": "10px 10px 10px 10px",
+    "shadow": "0",
+    "language": "auto",
+    "borderRadius": "20",
+    "fixed": "true",
+    "vertical": "top",
+    "horizontal": "left",
+    "left": "20",
+    "top": "7.1",
+    "key": "df245676fb434a0691ead1c63341cd94"
+  }
+}
+</script><link rel="stylesheet" href="https://widget.qweather.net/simple/static/css/he-simple.css?v=1.4.0"/><script src="https://widget.qweather.net/simple/static/js/he-simple.js?v=1.4.0"></script></span><div class="mask-name-container"><div id="name-container"><a id="page-name" href="javascript:anzhiyu.scrollToDest(0, 500)">PAGE_NAME</a></div></div><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 文章</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/archives/"><i class="anzhiyufont anzhiyu-icon-box-archive faa-tada" style="font-size: 0.9em;"></i><span> 归档</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/categories/"><i class="anzhiyufont anzhiyu-icon-shapes faa-tada" style="font-size: 0.9em;"></i><span> 分类</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/tags/"><i class="anzhiyufont anzhiyu-icon-tags faa-tada" style="font-size: 0.9em;"></i><span> 标签</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 我的</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/music/"><i class="anzhiyufont anzhiyu-icon-music faa-tada" style="font-size: 0.9em;"></i><span> 音乐馆</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/essay/"><i class="anzhiyufont anzhiyu-icon-lightbulb faa-tada" style="font-size: 0.9em;"></i><span> 闲言碎语</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 关于</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/about/"><i class="anzhiyufont anzhiyu-icon-paper-plane faa-tada" style="font-size: 0.9em;"></i><span> 关于我</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/career/"><i class="anzhiyufont anzhiyu-icon-images faa-tada" style="font-size: 0.9em;"></i><span> 我的经历</span></a></li></ul></div></div></div><div id="nav-right"><div class="nav-button only-home" id="travellings_button" title="随机前往一个开往项目网站"><a class="site-page" onclick="anzhiyu.totraveling()" title="随机前往一个开往项目网站" href="javascript:void(0);" rel="external nofollow" data-pjax-state="external"><i class="anzhiyufont anzhiyu-icon-train"></i></a></div><div class="nav-button" id="randomPost_button"><a class="site-page" onclick="toRandomPost()" title="随机前往一个文章" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-dice"></i></a></div><div class="nav-button" id="search-button"><a class="site-page social-icon search" href="javascript:void(0);" title="搜索🔍" accesskey="s"><i class="anzhiyufont anzhiyu-icon-magnifying-glass"></i><span> 搜索</span></a></div><input id="center-console" type="checkbox"/><label class="widget" for="center-console" title="中控台" onclick="anzhiyu.switchConsole();"><i class="left"></i><i class="widget center"></i><i class="widget right"></i></label><div id="console"><div class="console-card-group-reward"><ul class="reward-all console-card"><li class="reward-item"><a href="https://npm.elemecdn.com/anzhiyu-blog@1.1.6/img/post/common/qrcode-weichat.png" target="_blank"><img class="post-qr-code-img" alt="微信" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="https://npm.elemecdn.com/anzhiyu-blog@1.1.6/img/post/common/qrcode-weichat.png"/></a><div class="post-qr-code-desc">微信</div></li><li class="reward-item"><a href="https://npm.elemecdn.com/anzhiyu-blog@1.1.6/img/post/common/qrcode-alipay.png" target="_blank"><img class="post-qr-code-img" alt="支付宝" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="https://npm.elemecdn.com/anzhiyu-blog@1.1.6/img/post/common/qrcode-alipay.png"/></a><div class="post-qr-code-desc">支付宝</div></li></ul></div><div class="console-card-group"><div class="console-card-group-left"></div><div class="console-card-group-right"><div class="console-card tags"><div class="card-content"><div class="author-content-item-tips">兴趣点</div><span class="author-content-item-title">寻找你感兴趣的领域</span><div class="card-tags"><div class="item-headline"></div><div class="card-tag-cloud"><a href="/tags/AI/" style="font-size: 1.05rem;">AI<sup>12</sup></a><a href="/tags/Bot/" style="font-size: 1.05rem;">Bot<sup>7</sup></a><a href="/tags/C/" style="font-size: 1.05rem;">C++<sup>7</sup></a><a href="/tags/Canvas/" style="font-size: 1.05rem;">Canvas<sup>1</sup></a><a href="/tags/C%E8%AF%AD%E8%A8%80/" style="font-size: 1.05rem;">C语言<sup>13</sup></a><a href="/tags/F401/" style="font-size: 1.05rem;">F401<sup>2</sup></a><a href="/tags/G431/" style="font-size: 1.05rem;">G431<sup>1</sup></a><a href="/tags/HTML/" style="font-size: 1.05rem;">HTML<sup>1</sup></a><a href="/tags/ISAC/" style="font-size: 1.05rem;">ISAC<sup>1</sup></a><a href="/tags/Javascript/" style="font-size: 1.05rem;">Javascript<sup>1</sup></a><a href="/tags/LegendBot/" style="font-size: 1.05rem;">LegendBot<sup>7</sup></a><a href="/tags/Manim/" style="font-size: 1.05rem;">Manim<sup>1</sup></a><a href="/tags/OFDM/" style="font-size: 1.05rem;">OFDM<sup>1</sup></a><a href="/tags/OI/" style="font-size: 1.05rem;">OI<sup>5</sup></a><a href="/tags/Python/" style="font-size: 1.05rem;">Python<sup>13</sup></a><a href="/tags/STM32/" style="font-size: 1.05rem;">STM32<sup>4</sup></a><a href="/tags/Wechat/" style="font-size: 1.05rem;">Wechat<sup>7</sup></a><a href="/tags/docs/" style="font-size: 1.05rem;">docs<sup>1</sup></a><a href="/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/" style="font-size: 1.05rem;">人工智能<sup>12</sup></a><a href="/tags/%E4%BF%A1%E5%A5%A5/" style="font-size: 1.05rem;">信奥<sup>8</sup></a><a href="/tags/%E5%85%B1%E7%94%A8%E4%BD%93/" style="font-size: 1.05rem;">共用体<sup>1</sup></a><a href="/tags/%E5%8D%95%E7%89%87%E6%9C%BA/" style="font-size: 1.05rem;">单片机<sup>1</sup></a><a href="/tags/%E5%A4%8D%E7%8E%B0/" style="font-size: 1.05rem;">复现<sup>1</sup></a><a href="/tags/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B/" style="font-size: 1.05rem;">常微分方程<sup>2</sup></a><a href="/tags/%E6%8A%80%E6%9C%AF/" style="font-size: 1.05rem;">技术<sup>11</sup></a><a href="/tags/%E6%8C%87%E9%92%88/" style="font-size: 1.05rem;">指针<sup>1</sup></a><a href="/tags/%E6%95%99%E7%A8%8B/" style="font-size: 1.05rem;">教程<sup>4</sup></a><a href="/tags/%E6%95%B0%E5%AD%97%E4%BF%A1%E5%8F%B7%E5%A4%84%E7%90%86/" style="font-size: 1.05rem;">数字信号处理<sup>1</sup></a><a href="/tags/%E6%95%B0%E5%AD%A6/" style="font-size: 1.05rem;">数学<sup>26</sup></a><a href="/tags/%E6%9E%9A%E4%B8%BE/" style="font-size: 1.05rem;">枚举<sup>1</sup></a><a href="/tags/%E6%A6%82%E7%8E%87%E8%AE%BA/" style="font-size: 1.05rem;">概率论<sup>1</sup></a><a href="/tags/%E6%B3%A2%E5%BD%A2%E5%8F%91%E7%94%9F%E8%AF%86%E5%88%AB%E7%B3%BB%E7%BB%9F/" style="font-size: 1.05rem;">波形发生识别系统<sup>3</sup></a><a href="/tags/%E7%AC%94%E8%AE%B0/" style="font-size: 1.05rem;">笔记<sup>49</sup></a><a href="/tags/%E7%AE%97%E6%B3%95/" style="font-size: 1.05rem;">算法<sup>9</sup></a><a href="/tags/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/" style="font-size: 1.05rem;">线性代数<sup>12</sup></a><a href="/tags/%E7%BB%93%E6%9E%84%E4%BD%93/" style="font-size: 1.05rem;">结构体<sup>1</sup></a><a href="/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA/" style="font-size: 1.05rem;">计算机<sup>5</sup></a><a href="/tags/%E9%80%9A%E6%84%9F%E4%B8%80%E4%BD%93%E5%8C%96/" style="font-size: 1.05rem;">通感一体化<sup>1</sup></a><a href="/tags/%E9%93%BE%E8%A1%A8/" style="font-size: 1.05rem;">链表<sup>1</sup></a><a href="/tags/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6/" style="font-size: 1.05rem;">高等数学<sup>7</sup></a></div></div><hr/></div></div><div class="console-card history"><div class="item-headline"><i class="anzhiyufont anzhiyu-icon-box-archiv"></i><span>文章</span></div><div class="card-archives"><div class="item-headline"><i class="anzhiyufont anzhiyu-icon-archive"></i><span>归档</span><a class="card-more-btn" href="/archives/" title="查看更多">
+    <i class="anzhiyufont anzhiyu-icon-angle-right"></i></a></div><ul class="card-archive-list"><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2026/12/"><span class="card-archive-list-date">十二月 2026</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">2</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2026/11/"><span class="card-archive-list-date">十一月 2026</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">4</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2026/10/"><span class="card-archive-list-date">十月 2026</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">15</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2026/09/"><span class="card-archive-list-date">九月 2026</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">1</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2026/07/"><span class="card-archive-list-date">七月 2026</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">1</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2026/06/"><span class="card-archive-list-date">六月 2026</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">12</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2026/05/"><span class="card-archive-list-date">五月 2026</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">3</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2026/04/"><span class="card-archive-list-date">四月 2026</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">2</span><span>篇</span></div></a></li></ul></div><hr/></div></div></div><div class="button-group"><div class="console-btn-item"><a class="darkmode_switchbutton" title="显示模式切换" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-moon"></i></a></div><div class="console-btn-item" id="consoleHideAside" onclick="anzhiyu.hideAsideBtn()" title="边栏显示控制"><a class="asideSwitch"><i class="anzhiyufont anzhiyu-icon-arrows-left-right"></i></a></div><div class="console-btn-item" id="consoleMusic" onclick="anzhiyu.musicToggle()" title="音乐开关"><a class="music-switch"><i class="anzhiyufont anzhiyu-icon-music"></i></a></div><div class="console-btn-item" id="consoleKeyboard" onclick="anzhiyu.keyboardToggle()" title="快捷键开关"><a class="keyboard-switch"><i class="anzhiyufont anzhiyu-icon-keyboard"></i></a></div></div><div class="console-mask" onclick="anzhiyu.hideConsole()" href="javascript:void(0);"></div></div><div class="nav-button" id="nav-totop"><a class="totopbtn" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-arrow-up"></i><span id="percent" onclick="anzhiyu.scrollToDest(0,500)">0</span></a></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);" title="切换"><i class="anzhiyufont anzhiyu-icon-bars"></i></a></div></div></div></nav><div id="post-info"><div id="post-firstinfo"><div class="meta-firstline"><a class="post-meta-original">原创</a><span class="article-meta tags"><a class="article-meta__tags" href="/tags/%E7%AC%94%E8%AE%B0/" tabindex="-1" itemprop="url"> <span> <i class="anzhiyufont anzhiyu-icon-hashtag"></i>笔记</span></a><a class="article-meta__tags" href="/tags/%E6%95%B0%E5%AD%A6/" tabindex="-1" itemprop="url"> <span> <i class="anzhiyufont anzhiyu-icon-hashtag"></i>数学</span></a><a class="article-meta__tags" href="/tags/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B/" tabindex="-1" itemprop="url"> <span> <i class="anzhiyufont anzhiyu-icon-hashtag"></i>常微分方程</span></a></span></div></div><h1 class="post-title" itemprop="name headline">常微分方程期末题集——一阶方程·二阶常系数·欧拉方程</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="anzhiyufont anzhiyu-icon-calendar-days post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" itemprop="dateCreated datePublished" datetime="2026-12-08T13:40:00.000Z" title="发表于 2026-12-08 21:40:00">2026-12-08</time><span class="post-meta-separator"></span><i class="anzhiyufont anzhiyu-icon-history post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" itemprop="dateCreated datePublished" datetime="2026-12-07T12:35:16.266Z" title="更新于 2026-12-07 20:35:16">2026-12-07</time></span></div><div class="meta-secondline"><span class="post-meta-separator"></span><span class="post-meta-wordcount"><i class="anzhiyufont anzhiyu-icon-file-word post-meta-icon" title="文章字数"></i><span class="post-meta-label" title="文章字数">字数总计:</span><span class="word-count" title="文章字数">16.1k</span><span class="post-meta-separator"></span><i class="anzhiyufont anzhiyu-icon-clock post-meta-icon" title="阅读时长"></i><span class="post-meta-label" title="阅读时长">阅读时长:</span><span>69分钟</span></span><span class="post-meta-separator"></span><span class="post-meta-pv-cv" id="" data-flag-title="常微分方程期末题集——一阶方程·二阶常系数·欧拉方程"><i class="anzhiyufont anzhiyu-icon-fw-eye post-meta-icon"></i><span class="post-meta-label" title="阅读量">阅读量:</span><span id="busuanzi_value_page_pv"><i class="anzhiyufont anzhiyu-icon-spinner anzhiyu-spin"></i></span></span><span class="post-meta-separator">       </span><span class="post-meta-position" title="作者IP属地为中国"><i class="anzhiyufont anzhiyu-icon-location-dot"></i>中国</span></div></div></div><section class="main-hero-waves-area waves-area"><svg class="waves-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto"><defs><path id="gentle-wave" d="M -160 44 c 30 0 58 -18 88 -18 s 58 18 88 18 s 58 -18 88 -18 s 58 18 88 18 v 44 h -352 Z"></path></defs><g class="parallax"><use href="#gentle-wave" x="48" y="0"></use><use href="#gentle-wave" x="48" y="3"></use><use href="#gentle-wave" x="48" y="5"></use><use href="#gentle-wave" x="48" y="7"></use></g></svg></section><div id="post-top-cover"><img class="nolazyload" id="post-top-bg" src="/img/default_bg.jpg"></div></header><main id="blog-container"><div class="layout" id="content-inner"><div id="post"><article class="post-content" id="article-container" itemscope itemtype="https://kanwuqing.github.io/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B%E6%9C%9F%E6%9C%AB%E9%A2%98%E9%9B%86%E2%80%94%E2%80%94%E4%B8%80%E9%98%B6%E6%96%B9%E7%A8%8B%C2%B7%E4%BA%8C%E9%98%B6%E5%B8%B8%E7%B3%BB%E6%95%B0%C2%B7%E6%AC%A7%E6%8B%89%E6%96%B9%E7%A8%8B/"><header><a href="/tags/%E7%AC%94%E8%AE%B0/" tabindex="-1" itemprop="url">笔记</a><a href="/tags/%E6%95%B0%E5%AD%A6/" tabindex="-1" itemprop="url">数学</a><a href="/tags/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B/" tabindex="-1" itemprop="url">常微分方程</a><h1 id="CrawlerTitle" itemprop="name headline">常微分方程期末题集——一阶方程·二阶常系数·欧拉方程</h1><span itemprop="author" itemscope itemtype="http://schema.org/Person">Kanwuqing</span><time itemprop="dateCreated datePublished" datetime="2026-12-08T13:40:00.000Z" title="发表于 2026-12-08 21:40:00">2026-12-08</time><time itemprop="dateCreated datePublished" datetime="2026-12-07T12:35:16.266Z" title="更新于 2026-12-07 20:35:16">2026-12-07</time></header><blockquote>
+<p>前半是方法篇, 按”看到什么形状走哪条通道”整理判据, 判据后面立刻跟例题;
+后半是独立的题集, 按题型分块, 每块至少两道题,
+解析开头标出它对应方法篇的哪一条判据. 主体压在三大块上:
+一阶方程（可分离、齐次、线性、恰当与积分因子、伯努利,
+加几何与物理的翻译）, 二阶常系数线性方程（齐次与非齐次）,
+以及高阶常系数与欧拉方程. 全篇 58 道例题配 59 道题.</p>
+</blockquote>
+<p>一阶题的失分集中在两处: 认不出类型,
+于是把可分离的式子当线性方程硬套公式; 以及分离时两边除以含 <span
+class="math inline">\(y\)</span> 的因子, 事后忘了单独检查被除掉的常数解.
+二阶题的失分集中在特解的形状: 该乘 <span
+class="math inline">\(x\)</span> 的时候没乘, 该乘 <span
+class="math inline">\(x^{2}\)</span> 的时候只乘了一次.
+欧拉方程的失分集中在换元之后把 <span
+class="math inline">\(x^{k}y^{(k)}\)</span> 对应的算子写错一位.
+方法篇把这批动作整理成可以复述的句子, 题集把它们练成条件反射.
+考纲边缘的几类（可降阶、隐式与克莱罗、方程组、幂级数解、定性、数值方法）压到
+12.11 一节, 只留最容易考到的面孔,
+并在那里标出它和前面哪一节可以类比.</p>
+<h2 id="用法">0 用法</h2>
+<p>方法篇的例题都带完整解答, 建议先只看判据, 自己动手算例题, 卡住再展开.
+题集的解答多数只留关键一步, 因为这一步在方法篇里已经讲透.
+星级标的是这一节在期末卷上通常占的分量与难度,
+八、九、十、十一这四节（二阶常系数与欧拉方程）几乎年年出大题,
+建议整块过, 不要打散.</p>
+<h2 id="一张总表">〇 一张总表 ★★★★★</h2>
+<p>拿到一个方程, 按下表从上往下对, 对上哪一行就走哪一节的通道.
+这张表是全篇的索引, 题集的每道题都能在它里面找到位置.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>信号</th>
+<th>第一动作</th>
+<th>去处</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>能把 <span class="math inline">\(y&#39;\)</span> 写成 <span
+class="math inline">\(f(x)g(y)\)</span></td>
+<td>分离变量, 两边积分</td>
+<td>一</td>
+</tr>
+<tr>
+<td>分离时除以过含 <span class="math inline">\(y\)</span> 的因子</td>
+<td>事后单独检查被除掉的常数解</td>
+<td>一</td>
+</tr>
+<tr>
+<td>分子分母是 <span class="math inline">\(x,y\)</span>
+的同次齐次式</td>
+<td>令 <span class="math inline">\(y=ux\)</span>, 化成可分离</td>
+<td>二</td>
+</tr>
+<tr>
+<td>两个一次式相交于一点</td>
+<td>平移到交点, 再按齐次做</td>
+<td>二</td>
+</tr>
+<tr>
+<td><span class="math inline">\(y\)</span> 与 <span
+class="math inline">\(y&#39;\)</span> 都是一次, 系数只含 <span
+class="math inline">\(x\)</span></td>
+<td>标准形, 乘积分因子 <span class="math inline">\(e^{\int
+Pdx}\)</span></td>
+<td>三</td>
+</tr>
+<tr>
+<td>右端多挂一个 <span class="math inline">\(y^{n}\)</span></td>
+<td>伯努利, 令 <span class="math inline">\(z=y^{1-n}\)</span></td>
+<td>五</td>
+</tr>
+<tr>
+<td><span class="math inline">\(\partial P/\partial y=\partial
+Q/\partial x\)</span></td>
+<td>恰当方程, 求 <span class="math inline">\(u\)</span> 使 <span
+class="math inline">\(du=Pdx+Qdy\)</span></td>
+<td>四</td>
+</tr>
+<tr>
+<td>不恰当, 但比值只含 <span class="math inline">\(x\)</span> 或只含
+<span class="math inline">\(y\)</span></td>
+<td>按公式求积分因子</td>
+<td>四</td>
+</tr>
+<tr>
+<td>题里说切线、法线、截距、面积、弧长</td>
+<td>先翻译成 <span class="math inline">\(y\)</span> 与 <span
+class="math inline">\(y&#39;\)</span> 的等式</td>
+<td>六</td>
+</tr>
+<tr>
+<td>题里说冷却、混合、衰变、电路、落体</td>
+<td>写”变化率 = 流入 - 流出”</td>
+<td>六</td>
+</tr>
+<tr>
+<td>二阶线性齐次, 系数是常数</td>
+<td>特征方程, 按三种根写通解</td>
+<td>八</td>
+</tr>
+<tr>
+<td>二阶常系数, 右端是 <span class="math inline">\(P_m(x)e^{\lambda
+x}\)</span></td>
+<td>待定系数, 看 <span class="math inline">\(\lambda\)</span>
+是几重根</td>
+<td>九</td>
+</tr>
+<tr>
+<td>二阶常系数, 右端含 <span class="math inline">\(\cos\beta x\)</span>
+或 <span class="math inline">\(\sin\beta x\)</span></td>
+<td>待定系数, 看 <span class="math inline">\(\pm i\beta\)</span>
+是不是根</td>
+<td>九</td>
+</tr>
+<tr>
+<td>右端不属于上面两类</td>
+<td>常数变易, 用朗斯基行列式积分</td>
+<td>九</td>
+</tr>
+<tr>
+<td>右端是几项之和</td>
+<td>逐项求特解再相加</td>
+<td>九</td>
+</tr>
+<tr>
+<td>三阶以上, 常系数, 右端为零</td>
+<td>特征方程, 每个 <span class="math inline">\(k\)</span> 重根配 <span
+class="math inline">\(1,x,\dots,x^{k-1}\)</span></td>
+<td>十</td>
+</tr>
+<tr>
+<td>系数是 <span class="math inline">\(x^{k}\)</span> 乘 <span
+class="math inline">\(y^{(k)}\)</span></td>
+<td>欧拉方程, 令 <span class="math inline">\(x=e^{t}\)</span></td>
+<td>十一</td>
+</tr>
+<tr>
+<td>已知一个非零特解, 要求通解</td>
+<td>刘维尔公式降阶</td>
+<td>七</td>
+</tr>
+<tr>
+<td>上面全都不好用</td>
+<td>幂级数解或数值方法, 见 12.11</td>
+<td>十二</td>
+</tr>
+</tbody>
+</table>
+<h2 id="一-可分离变量">一 可分离变量 ★★★★★</h2>
+<p>这一节只有两件事: 分得开, 收得住. 分得开指右端能整理成 <span
+class="math inline">\(f(x)g(y)\)</span>;
+收得住指分离之后丢掉的特解、初值、存在区间三样都交代清楚.</p>
+<p><strong>判据一, 能分离就分离.</strong> 把 <span
+class="math inline">\(y&#39;\)</span> 写成 <span
+class="math inline">\(\frac{dy}{dx}\)</span>, 若右端能整理成 <span
+class="math inline">\(f(x)g(y)\)</span>, 就写成 <span
+class="math inline">\(\frac{dy}{g(y)}=f(x)dx\)</span> 两边积分.
+分离之前先因式分解, 很多看着不像可分离的式子,
+提出一个因子之后就成立了.</p>
+<p><strong>判据二, 分离之后三件善后.</strong> 第一, 两边除以 <span
+class="math inline">\(g(y)\)</span> 时被除掉的零点 <span
+class="math inline">\(y\equiv y_0\)</span> 要单独检查,
+它常常是解却不在通解里; 第二, 代初值定常数, 不要停在通解; 第三,
+写出最大存在区间, 分母或对数的奇点就是区间的端点.</p>
+<p><strong>例 1</strong>（★）　求 <span
+class="math inline">\(y&#39;=xy\)</span>, <span
+class="math inline">\(y(0)=1\)</span> 的解.</p>
+<details class="folding-tag" ><summary> 例 1 解答 </summary>
+              <div class='content'>
+              <p>判据一, 右端已经是乘积: <span class="math display">\[\frac{dy}{y}=x\,dx\Longrightarrow\ln|y|=\frac{x^{2}}{2}+C_1\Longrightarrow y=Ce^{x^{2}/2}.\]</span> 代 <span class="math inline">\(y(0)=1\)</span> 得 <spanclass="math inline">\(C=1\)</span>, 故 <spanclass="math inline">\(y=e^{x^{2}/2}\)</span>, 在整个实轴上存在. <spanclass="math inline">\(y=0\)</span> 是分离时被除掉的解, 与初值不符,可以不写进通解.</p>
+              </div>
+            </details>
+<p><strong>例 2</strong>（★★）　求 <span
+class="math inline">\(\frac{dy}{dx}=\frac{1+y^{2}}{1+x^{2}}\)</span>,
+<span class="math inline">\(y(0)=1\)</span> 的解.</p>
+<details class="folding-tag" ><summary> 例 2 解答 </summary>
+              <div class='content'>
+              <p>判据一, 两边分别是 <span class="math inline">\(\arctan\)</span>的微分: <span class="math display">\[\arctan y=\arctan x+C .\]</span> 由 <span class="math inline">\(y(0)=1\)</span> 得 <spanclass="math inline">\(C=\frac\pi4\)</span>, 用和角公式化到显式: <spanclass="math display">\[y=\tan\left(\arctan x+\frac\pi4\right)=\frac{1+x}{1-x}.\]</span> 分母在 <span class="math inline">\(x=1\)</span> 处为零,含初值点的最大存在区间是 <spanclass="math inline">\(\left(-\infty,1\right)\)</span>.</p>
+              </div>
+            </details>
+<p><strong>例 3</strong>（★★★）　求 <span
+class="math inline">\(y&#39;=\frac{x^{2}}{y\left(1+x^{3}\right)}\)</span>,
+<span class="math inline">\(y(0)=1\)</span> 的解.</p>
+<details class="folding-tag" ><summary> 例 3 解答 </summary>
+              <div class='content'>
+              <p>判据一, 分离后两边积分, 右边凑 <spanclass="math inline">\(d\left(1+x^{3}\right)\)</span>: <spanclass="math display">\[y\,dy=\frac{x^{2}}{1+x^{3}}dx\Longrightarrow\frac{y^{2}}{2}=\frac13\ln\left(1+x^{3}\right)+C .\]</span> 由 <span class="math inline">\(y(0)=1\)</span> 得 <spanclass="math inline">\(C=\frac12\)</span>: <span class="math display">\[y^{2}=1+\frac23\ln\left(1+x^{3}\right).\]</span> 根号取正支, 因为 <span class="math inline">\(y(0)=1\)</span>.对数里必须为正, 故 <span class="math inline">\(x&gt;-1\)</span>,这也是最大存在区间.</p>
+              </div>
+            </details>
+<p><strong>例 4</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;=y^{2}\cos x\)</span>, <span
+class="math inline">\(y(0)=1\)</span> 的解.</p>
+<details class="folding-tag" ><summary> 例 4 解答 </summary>
+              <div class='content'>
+              <p>判据一, 分离: <span class="math display">\[\frac{dy}{y^{2}}=\cos x\,dx\Longrightarrow -\frac1y=\sin x+C .\]</span> 由 <span class="math inline">\(y(0)=1\)</span> 得 <spanclass="math inline">\(C=-1\)</span>: <span class="math display">\[y=\frac{1}{1-\sin x}.\]</span> 另一支 <span class="math inline">\(y=0\)</span>是分离时被除掉的解. 分母在 <spanclass="math inline">\(x=\frac\pi2+2k\pi\)</span> 处为零, 含 <spanclass="math inline">\(0\)</span> 的那一段是 <spanclass="math inline">\(\left(-\frac{3\pi}{2},\frac\pi2\right)\)</span>,所以解只在 <spanclass="math inline">\(\left(-\frac{3\pi}{2},\frac\pi2\right)\)</span>上成立, 这一点比写出显式更容易被扣分.</p>
+              </div>
+            </details>
+<h2 id="二-齐次方程与可平移">二 齐次方程与可平移 ★★★★</h2>
+<p>齐次方程的标志是右端只依赖 <span class="math inline">\(\frac
+yx\)</span>. 换元之后一定化为可分离, 所以这一节其实是第一节的续集.</p>
+<p><strong>判据三, 齐次式同除.</strong> 方程写成 <span
+class="math inline">\(Pdx+Qdy=0\)</span> 时, 若 <span
+class="math inline">\(P,Q\)</span> 同为 <span
+class="math inline">\(n\)</span> 次齐次（同时把 <span
+class="math inline">\(x,y\)</span> 换成 <span
+class="math inline">\(tx,ty\)</span>, <span
+class="math inline">\(P,Q\)</span> 各乘 <span
+class="math inline">\(t^{n}\)</span>）, 令 <span
+class="math inline">\(y=ux\)</span>, 则 <span
+class="math inline">\(y&#39;=u+xu&#39;\)</span>, 方程化为 <span
+class="math inline">\(u\)</span> 与 <span
+class="math inline">\(x\)</span> 可分离.</p>
+<p><strong>判据四, 直线相交就平移.</strong> 形如 <span
+class="math inline">\(y&#39;=f\left(\frac{a_1x+b_1y+c_1}{a_2x+b_2y+c_2}\right)\)</span>
+的方程, 先解两条直线的交点 <span
+class="math inline">\((x_0,y_0)\)</span>, 令 <span
+class="math inline">\(X=x-x_0\)</span>、<span
+class="math inline">\(Y=y-y_0\)</span>, 常数项消失, 方程变成齐次.
+若两直线平行, 令 <span class="math inline">\(u=a_1x+b_1y\)</span>
+直接降成可分离.</p>
+<p><strong>例 5</strong>（★★★）　求 <span
+class="math inline">\(y&#39;=\frac{x+y}{x-y}\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 5 解答 </summary>
+              <div class='content'>
+              <p>判据三, 分子分母都是一次齐次, 令 <spanclass="math inline">\(y=ux\)</span>: <span class="math display">\[u+xu&#39;=\frac{1+u}{1-u}\Longrightarrowxu&#39;=\frac{1+u^{2}}{1-u}\Longrightarrow\frac{1-u}{1+u^{2}}du=\frac{dx}{x}.\]</span> 左边拆两项: <span class="math display">\[\arctan u-\frac12\ln\left(1+u^{2}\right)=\ln|x|+C_1,\]</span> 把对数并到右边, 用 <spanclass="math inline">\(x^{2}\left(1+u^{2}\right)=x^{2}+y^{2}\)</span>:<span class="math display">\[\sqrt{x^{2}+y^{2}}=Ce^{\arctan\frac yx}.\]</span> 写成隐式最干净, 硬解成显式要分两支, 没有好处.</p>
+              </div>
+            </details>
+<p><strong>例 6</strong>（★★★）　求 <span
+class="math inline">\(y&#39;=\frac yx+\tan\frac yx\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 6 解答 </summary>
+              <div class='content'>
+              <p>判据三, 右端只依赖 <span class="math inline">\(\frac yx\)</span>, 令<span class="math inline">\(y=ux\)</span>: <span class="math display">\[xu&#39;=\tan u\Longrightarrow \frac{\cos u}{\sinu}du=\frac{dx}{x}\Longrightarrow \ln|\sin u|=\ln|x|+C_1 .\]</span> 故 <span class="math inline">\(\sin\frac yx=Cx\)</span>, 即<span class="math inline">\(y=x\arcsin\left(Cx\right)\)</span>. <spanclass="math inline">\(\sin u=0\)</span> 对应 <spanclass="math inline">\(y=k\pi x\)</span>, 也满足原方程.</p>
+              </div>
+            </details>
+<p><strong>例 7</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;=\frac{x+y-2}{x-y}\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 7 解答 </summary>
+              <div class='content'>
+              <p>判据四, 联立 <span class="math inline">\(x+y-2=0\)</span>、<spanclass="math inline">\(x-y=0\)</span> 得交点 <spanclass="math inline">\((1,1)\)</span>. 令 <spanclass="math inline">\(X=x-1\)</span>、<spanclass="math inline">\(Y=y-1\)</span>: <span class="math display">\[\frac{dY}{dX}=\frac{X+Y}{X-Y},\]</span> 与例 5 同型, 直接借结果: <span class="math display">\[\sqrt{X^{2}+Y^{2}}=Ce^{\arctan\frac YX},\]</span> 即 <spanclass="math inline">\(\sqrt{(x-1)^{2}+(y-1)^{2}}=Ce^{\arctan\frac{y-1}{x-1}}\)</span>.平移这一步在卷面上只有一行, 却把整道题从不可分离变成可分离.</p>
+              </div>
+            </details>
+<p><strong>例 8</strong>（★★★★）　求 <span
+class="math inline">\(xy&#39;=y+2\sqrt{xy}\)</span>（<span
+class="math inline">\(x&gt;0\)</span>）的通解.</p>
+<details class="folding-tag" ><summary> 例 8 解答 </summary>
+              <div class='content'>
+              <p>判据三, 两边除以 <span class="math inline">\(x\)</span> 得 <spanclass="math inline">\(y&#39;=\frac yx+2\sqrt{\frac yx}\)</span>, 是齐次.令 <span class="math inline">\(y=ux\)</span>: <spanclass="math display">\[u+xu&#39;=u+2\sqrt u\Longrightarrow xu&#39;=2\sqrt u\Longrightarrow\frac{du}{2\sqrt u}=\frac{dx}{x}.\]</span> 积分得 <span class="math inline">\(\sqrt u=\ln x+C\)</span>,回代: <span class="math display">\[y=x\left(\ln x+C\right)^{2}.\]</span> <span class="math inline">\(u=0\)</span> 对应 <spanclass="math inline">\(y=0\)</span>, 也是解.这一题的特征是换元之后右端只剩 <span class="math inline">\(\sqrtu\)</span>, 比一般的齐次方程好算, 考场上见到根号型齐次先试这条路.</p>
+              </div>
+            </details>
+<h2 id="三-一阶线性方程">三 一阶线性方程 ★★★★★</h2>
+<p>一阶线性是全篇出现频率最高的一类, 公式要闭着眼能写.
+它的解结构与二阶线性完全同构, 这一点在第七章会再用一次.</p>
+<p><strong>判据五, 化成 <span
+class="math inline">\(y&#39;+P(x)y=Q(x)\)</span> 再乘积分因子.</strong>
+先确认 <span class="math inline">\(y\)</span> 与 <span
+class="math inline">\(y&#39;\)</span> 都是一次的、系数只含 <span
+class="math inline">\(x\)</span>. 令 <span
+class="math inline">\(\mu=e^{\int Pdx}\)</span>, 两边乘 <span
+class="math inline">\(\mu\)</span> 后左边缩成 <span
+class="math inline">\(\left(\mu y\right)&#39;\)</span>: <span
+class="math display">\[
+y=e^{-\int Pdx}\left(\int Qe^{\int Pdx}dx+C\right).
+\]</span> 卷面上记”先算 <span class="math inline">\(\mu\)</span>,
+左边合成一项”比背公式快, 也更不容易在符号上翻车. 若 <span
+class="math inline">\(P\)</span> 前的系数不是 <span
+class="math inline">\(1\)</span>, 第一步必须先把系数除掉.</p>
+<p><strong>判据六, 解分两块看.</strong> 一阶线性的通解是 <span
+class="math inline">\(y=Ce^{-\int Pdx}+y_p\)</span>,
+前一块是齐次方程的通解, 后一块是任意一个特解. 有了这个视角,
+求满足初值的解可以只算齐次部分再补特解;
+它在结构上与第八章的二阶线性方程完全一致, 只是阶数不同.</p>
+<p><strong>例 9</strong>（★★★）　求 <span
+class="math inline">\(y&#39;+\frac yx=\frac{\sin x}{x}\)</span>, <span
+class="math inline">\(y\left(\pi\right)=1\)</span> 的解.</p>
+<details class="folding-tag" ><summary> 例 9 解答 </summary>
+              <div class='content'>
+              <p>判据五, <span class="math inline">\(P=\frac1x\)</span>, <spanclass="math inline">\(\mu=x\)</span>: <span class="math display">\[\left(xy\right)&#39;=\sin x\Longrightarrow xy=-\cos x+C .\]</span> 代 <span class="math inline">\(x=\pi\)</span>、<spanclass="math inline">\(y=1\)</span> 得 <spanclass="math inline">\(C=\pi-1\)</span>: <span class="math display">\[y=\frac{\pi-1-\cos x}{x}.\]</span> <span class="math inline">\(x=0\)</span> 是奇点, 含 <spanclass="math inline">\(\pi\)</span> 的最大存在区间是 <spanclass="math inline">\(\left(0,+\infty\right)\)</span>.</p>
+              </div>
+            </details>
+<p><strong>例 10</strong>（★★★）　求 <span
+class="math inline">\(y&#39;-\frac{2}{x}y=x^{3}\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 10 解答 </summary>
+              <div class='content'>
+              <p>判据五, <span class="math inline">\(P=-\frac2x\)</span>, <spanclass="math inline">\(\mu=e^{-2\ln x}=x^{-2}\)</span>: <spanclass="math display">\[\left(x^{-2}y\right)&#39;=x\Longrightarrowx^{-2}y=\frac{x^{2}}{2}+C\Longrightarrow y=\frac{x^{4}}{2}+Cx^{2}.\]</span> 写成 <spanclass="math inline">\(y=x^{2}\left(\frac{x^{2}}{2}+C\right)\)</span>时齐次解 <span class="math inline">\(Cx^{2}\)</span> 一眼可见,与判据六的说法对得上.</p>
+              </div>
+            </details>
+<p><strong>例 11</strong>（★★★）　求 <span
+class="math inline">\(y&#39;-y\tan x=\cos x\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 11 解答 </summary>
+              <div class='content'>
+              <p>判据五, <span class="math inline">\(\mu=e^{-\int\tan x\,dx}=\cosx\)</span>: <span class="math display">\[\left(y\cos x\right)&#39;=\cos^{2}x\Longrightarrow y\cos x=\fracx2+\frac{\sin 2x}{4}+C,\]</span> 故 <span class="math inline">\(y=\sec x\left(\fracx2+\frac{\sin 2x}{4}+C\right)\)</span>. 通解在 <spanclass="math inline">\(\cos x=0\)</span> 的各条竖线之间分段成立,每一段是一个独立的存在区间.</p>
+              </div>
+            </details>
+<p><strong>例 12</strong>（★★★）　求 <span
+class="math inline">\(y&#39;+2xy=x\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 12 解答 </summary>
+              <div class='content'>
+              <p>判据五, <span class="math inline">\(\mu=e^{x^{2}}\)</span>, 右端乘上<span class="math inline">\(\mu\)</span> 之后恰好是 <spanclass="math inline">\(\frac12\left(e^{x^{2}}\right)&#39;\)</span>: <spanclass="math display">\[\left(ye^{x^{2}}\right)&#39;=xe^{x^{2}}\Longrightarrowye^{x^{2}}=\frac12e^{x^{2}}+C,\]</span> 故 <span class="math inline">\(y=\frac12+Ce^{-x^{2}}\)</span>.这里 <span class="math inline">\(y_p=\frac12\)</span> 是常值特解, 与<span class="math inline">\(y&#39;=0\)</span> 时代的平衡位置一致,这类结构在应用里出现得很多.</p>
+              </div>
+            </details>
+<p><strong>例 13</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;\cos x+y\sin x=1\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 13 解答 </summary>
+              <div class='content'>
+              <p>先除掉 <span class="math inline">\(\cos x\)</span> 化成标准形,判据五的前提就在这一步: <span class="math display">\[y&#39;+y\tan x=\sec x,\qquad \mu=e^{\int\tan x\,dx}=\sec x .\]</span> 两边乘 <span class="math inline">\(\sec x\)</span>, 左边合成<span class="math inline">\(\left(y\sec x\right)&#39;\)</span>: <spanclass="math display">\[\left(y\sec x\right)&#39;=\sec^{2}x\Longrightarrow y\sec x=\tanx+C\Longrightarrow y=\sin x+C\cos x .\]</span> 不化标准形直接乘 <span class="math inline">\(\cos x\)</span>也能做, 但那时左端不是标准的 <span class="math inline">\(\left(\muy\right)&#39;\)</span>, 容易漏掉 <span class="math inline">\(\cosx\)</span> 前系数的影响.</p>
+              </div>
+            </details>
+<h2 id="四-恰当方程与积分因子">四 恰当方程与积分因子 ★★★★</h2>
+<p>这一节的判据只有两条: 一个是偏导相等的检验,
+一个是”比值只含一个变量”的技巧.</p>
+<p><strong>判据七, 先验恰当性.</strong> 方程写成 <span
+class="math inline">\(Pdx+Qdy=0\)</span>, 先算 <span
+class="math inline">\(\frac{\partial P}{\partial y}\)</span> 与 <span
+class="math inline">\(\frac{\partial Q}{\partial x}\)</span>. 相等就存在
+<span class="math inline">\(u(x,y)\)</span> 使 <span
+class="math inline">\(du=Pdx+Qdy\)</span>, 通解为 <span
+class="math inline">\(u=C\)</span>. 求 <span
+class="math inline">\(u\)</span> 有两条路: 折线积分 <span
+class="math inline">\(u=\int_{x_0}^{x}P(t,y_0)dt+\int_{y_0}^{y}Q(x,s)ds\)</span>,
+或者先对 <span class="math inline">\(x\)</span> 积 <span
+class="math inline">\(P\)</span> 得 <span class="math inline">\(u=\int
+Pdx+\varphi(y)\)</span>, 再对 <span class="math inline">\(y\)</span>
+求导与 <span class="math inline">\(Q\)</span> 比对定出 <span
+class="math inline">\(\varphi\)</span>.</p>
+<p><strong>判据八, 比值只含一个变量就求出积分因子.</strong> 若 <span
+class="math inline">\(\frac{P_y-Q_x}{Q}\)</span> 只含 <span
+class="math inline">\(x\)</span>, 取 <span
+class="math inline">\(\mu=e^{\int\frac{P_y-Q_x}{Q}dx}\)</span>; 若 <span
+class="math inline">\(\frac{Q_x-P_y}{P}\)</span> 只含 <span
+class="math inline">\(y\)</span>, 取 <span
+class="math inline">\(\mu=e^{\int\frac{Q_x-P_y}{P}dy}\)</span>.
+两个比值都不行时, 按分组凑全微分最省事, 常见的有 <span
+class="math inline">\(d\left(\frac
+xy\right)=\frac{y\,dx-x\,dy}{y^{2}}\)</span>、<span
+class="math inline">\(d\left(\arctan\frac
+yx\right)=\frac{x\,dy-y\,dx}{x^{2}+y^{2}}\)</span>、<span
+class="math inline">\(d\left(\ln\frac
+yx\right)=\frac{x\,dy-y\,dx}{xy}\)</span>.</p>
+<p><strong>例 14</strong>（★★★）　求解 <span
+class="math inline">\(\left(3x^{2}+2y\right)dx+\left(2x-3\right)dy=0\)</span>.</p>
+<details class="folding-tag" ><summary> 例 14 解答 </summary>
+              <div class='content'>
+              <p>判据七, <span class="math inline">\(P_y=2\)</span>、<spanclass="math inline">\(Q_x=2\)</span>, 是恰当方程. 对 <spanclass="math inline">\(x\)</span> 积分: <span class="math display">\[u=\int\left(3x^{2}+2y\right)dx=x^{3}+2xy+\varphi(y).\]</span> 再对 <span class="math inline">\(y\)</span> 求导与 <spanclass="math inline">\(Q\)</span> 比对: <spanclass="math inline">\(u_y=2x+\varphi&#39;(y)=2x-3\)</span>, 故 <spanclass="math inline">\(\varphi&#39;=-3\)</span>, <spanclass="math inline">\(\varphi=-3y\)</span>: <spanclass="math display">\[x^{3}+2xy-3y=C .\]</span></p>
+              </div>
+            </details>
+<p><strong>例 15</strong>（★★★★）　求解 <span
+class="math inline">\(\left(y\cos x+2xe^{y}\right)dx+\left(\sin
+x+x^{2}e^{y}-1\right)dy=0\)</span>.</p>
+<details class="folding-tag" ><summary> 例 15 解答 </summary>
+              <div class='content'>
+              <p>判据七, <span class="math inline">\(P_y=\cosx+2xe^{y}\)</span>、<span class="math inline">\(Q_x=\cosx+2xe^{y}\)</span>, 恰当. 对 <span class="math inline">\(x\)</span>积分: <span class="math display">\[u=\int\left(y\cos x+2xe^{y}\right)dx=y\sin x+x^{2}e^{y}+\varphi(y).\]</span> 与 <span class="math inline">\(Q\)</span> 比对: <spanclass="math inline">\(u_y=\sin x+x^{2}e^{y}+\varphi&#39;(y)=\sinx+x^{2}e^{y}-1\)</span>, 得 <spanclass="math inline">\(\varphi&#39;=-1\)</span>: <spanclass="math display">\[y\sin x+x^{2}e^{y}-y=C .\]</span> 这一题的关键是看到 <span class="math inline">\(y\cosx\)</span> 与 <span class="math inline">\(\sin x\)</span> 成对、<spanclass="math inline">\(2xe^{y}\)</span> 与 <spanclass="math inline">\(x^{2}e^{y}\)</span> 成对,直接分组凑微分也能一步到位.</p>
+              </div>
+            </details>
+<p><strong>例 16</strong>（★★★★）　求 <span
+class="math inline">\(\left(x^{2}+y^{2}+x\right)dx+xy\,dy=0\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 例 16 解答 </summary>
+              <div class='content'>
+              <p><span class="math inline">\(P_y=2y\)</span>、<spanclass="math inline">\(Q_x=y\)</span>, 不恰当. 算比值 <spanclass="math display">\[\frac{P_y-Q_x}{Q}=\frac{2y-y}{xy}=\frac1x,\]</span> 只含 <span class="math inline">\(x\)</span>, 由判据八取 <spanclass="math inline">\(\mu=e^{\int\frac{dx}{x}}=x\)</span>. 两边乘 <spanclass="math inline">\(x\)</span>, 此时 <spanclass="math inline">\(P_y=2xy=Q_x\)</span>: <spanclass="math display">\[\left(x^{3}+xy^{2}+x^{2}\right)dx+x^{2}y\,dy=0 .\]</span> 分组凑微分: <span class="math display">\[x^{3}dx+\left(xy^{2}dx+x^{2}y\,dy\right)+x^{2}dx=d\left(\frac{x^{4}}{4}+\frac{x^{2}y^{2}}{2}+\frac{x^{3}}{3}\right),\]</span> 通解为 <spanclass="math inline">\(\frac{x^{4}}{4}+\frac{x^{2}y^{2}}{2}+\frac{x^{3}}{3}=C\)</span>.</p>
+              </div>
+            </details>
+<p><strong>例 17</strong>（★★★）　求 <span
+class="math inline">\(y\,dx+\left(y^{2}-x\right)dy=0\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 例 17 解答 </summary>
+              <div class='content'>
+              <p><span class="math inline">\(P=y\)</span>、<spanclass="math inline">\(Q=y^{2}-x\)</span>, 则 <spanclass="math inline">\(P_y=1\)</span>、<spanclass="math inline">\(Q_x=-1\)</span>. 算 <span class="math display">\[\frac{Q_x-P_y}{P}=\frac{-2}{y},\]</span> 只含 <span class="math inline">\(y\)</span>, 取 <spanclass="math inline">\(\mu=e^{\int-\frac{2}{y}dy}=y^{-2}\)</span>. 乘之后<span class="math display">\[\frac{1}{y}dx+\left(1-\frac{x}{y^{2}}\right)dy=0,\]</span> 即 <span class="math inline">\(d\left(\fracxy\right)+dy=0\)</span>, 通解 <span class="math display">\[\frac xy+y=C,\qquad \text{即}\quad x=Cy-y^{2}.\]</span></p>
+              </div>
+            </details>
+<p><strong>例 18</strong>（★★★★）　求 <span
+class="math inline">\(\left(x^{2}+y\right)dx-x\,dy=0\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 例 18 解答 </summary>
+              <div class='content'>
+              <p><span class="math inline">\(P_y=1\)</span>、<spanclass="math inline">\(Q_x=-1\)</span>, 不恰当. 这里 <spanclass="math inline">\(\frac{P_y-Q_x}{Q}=\frac{2}{-x}=-\frac2x\)</span>只含 <span class="math inline">\(x\)</span>, 由判据八取 <spanclass="math inline">\(\mu=x^{-2}\)</span>: <span class="math display">\[\left(1+\frac{y}{x^{2}}\right)dx-\frac{1}{x}dy=0 .\]</span> 左端正好是 <span class="math inline">\(d\left(x-\fracyx\right)\)</span>, 通解 <spanclass="math inline">\(y=x^{2}-Cx\)</span>. 若改用分组凑微分, 观察到<span class="math inline">\(\frac{x\,dy-y\,dx}{x^{2}}=d\left(\fracyx\right)\)</span> 也能一步看出.</p>
+              </div>
+            </details>
+<h2 id="五-伯努利方程与里卡蒂方程">五 伯努利方程与里卡蒂方程 ★★★★</h2>
+<p>两个都是非线性的变形, 换元之后回到第一节或第三节.</p>
+<p><strong>判据九, 见 <span class="math inline">\(y^{n}\)</span> 就令
+<span class="math inline">\(z=y^{1-n}\)</span>.</strong> 方程 <span
+class="math inline">\(y&#39;+P(x)y=Q(x)y^{n}\)</span>（<span
+class="math inline">\(n\neq0,1\)</span>）两边除以 <span
+class="math inline">\(y^{n}\)</span>, 令 <span
+class="math inline">\(z=y^{1-n}\)</span>, 由 <span
+class="math inline">\(z&#39;=(1-n)y^{-n}y&#39;\)</span> 得线性方程 <span
+class="math display">\[
+z&#39;+(1-n)Pz=(1-n)Q .
+\]</span> 算完回代, 并单独说明 <span
+class="math inline">\(y=0\)</span>（<span
+class="math inline">\(n&gt;0\)</span> 时）是否也是解.</p>
+<p><strong>判据十, 里卡蒂先验已知解.</strong> 方程 <span
+class="math inline">\(y&#39;=P(x)y^{2}+Q(x)y+R(x)\)</span> 若已给出一解
+<span class="math inline">\(y_1\)</span>, 令 <span
+class="math inline">\(y=y_1+\frac1z\)</span>, 代入后 <span
+class="math inline">\(y^{2}\)</span> 项与常数项相消, 得到关于 <span
+class="math inline">\(z\)</span> 的线性方程. 若没给解,
+先用几个简单函数（<span class="math inline">\(1\)</span>、<span
+class="math inline">\(x\)</span>、<span
+class="math inline">\(e^{x}\)</span>）试一下,
+试不出来就不是期末该考的形态.</p>
+<p><strong>例 19</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;+y=y^{2}e^{x}\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 19 解答 </summary>
+              <div class='content'>
+              <p>判据九, <span class="math inline">\(n=2\)</span>, 两边除 <spanclass="math inline">\(y^{2}\)</span> 并令 <spanclass="math inline">\(z=y^{-1}\)</span>: <span class="math display">\[-y^{-2}y&#39;+y^{-1}=-e^{x}\Longrightarrow z&#39;-z=-e^{x}.\]</span> 乘 <span class="math inline">\(e^{-x}\)</span>: <spanclass="math display">\[\left(ze^{-x}\right)&#39;=-1\Longrightarrowz=\left(C-x\right)e^{x}\Longrightarrow y=\frac{e^{-x}}{C-x}.\]</span> <span class="math inline">\(y=0\)</span> 也是解, 取不到,单独列出.</p>
+              </div>
+            </details>
+<p><strong>例 20</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;-\frac yx=-y^{2}\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 20 解答 </summary>
+              <div class='content'>
+              <p>判据九, <span class="math inline">\(n=2\)</span>, 令 <spanclass="math inline">\(z=y^{-1}\)</span>: <span class="math display">\[-z&#39;-\frac zx=-1\Longrightarrow z&#39;+\frac zx=1 .\]</span> 乘 <span class="math inline">\(x\)</span>: <spanclass="math display">\[\left(xz\right)&#39;=x\Longrightarrowxz=\frac{x^{2}}{2}+C\Longrightarrow z=\frac x2+\frac Cx .\]</span> 回代 <span class="math display">\[y=\frac{1}{\frac x2+\frac Cx}=\frac{2x}{x^{2}+2C}.\]</span></p>
+              </div>
+            </details>
+<p><strong>例 21</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;+y=xy^{3}\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 21 解答 </summary>
+              <div class='content'>
+              <p>判据九, <span class="math inline">\(n=3\)</span>, 令 <spanclass="math inline">\(z=y^{-2}\)</span>, 由 <spanclass="math inline">\(z&#39;=-2y^{-3}y&#39;\)</span> 得 <spanclass="math display">\[z&#39;-2z=-2x .\]</span> 乘 <span class="math inline">\(e^{-2x}\)</span>: <spanclass="math display">\[\left(ze^{-2x}\right)&#39;=-2xe^{-2x}\Longrightarrowze^{-2x}=xe^{-2x}+\frac12e^{-2x}+C,\]</span> 故 <span class="math inline">\(z=x+\frac12+Ce^{2x}\)</span>,回代 <span class="math inline">\(y=z^{-1/2}\)</span>: <spanclass="math display">\[y=\frac{1}{\sqrt{x+\frac12+Ce^{2x}}}.\]</span> 右端的积分要分部两次, 这一类题真正花时间的地方在这里,换元本身只有一行.</p>
+              </div>
+            </details>
+<p><strong>例 22</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;+\frac yx=y^{2}\)</span>, <span
+class="math inline">\(y(1)=\frac12\)</span> 的解.</p>
+<details class="folding-tag" ><summary> 例 22 解答 </summary>
+              <div class='content'>
+              <p>判据九, 令 <span class="math inline">\(z=y^{-1}\)</span>, 得 <spanclass="math inline">\(z&#39;-\frac zx=-1\)</span>, 乘 <spanclass="math inline">\(\frac1x\)</span>: <span class="math display">\[\left(\frac zx\right)&#39;=-\frac1x\Longrightarrow z=x\left(C-\lnx\right).\]</span> 故 <span class="math inline">\(y=\frac{1}{x\left(C-\lnx\right)}\)</span>. 代 <span class="math inline">\(y(1)=\frac12\)</span>得 <span class="math inline">\(C=2\)</span>: <spanclass="math display">\[y=\frac{1}{x\left(2-\ln x\right)}.\]</span> 分母在 <span class="math inline">\(x=e^{2}\)</span> 处为零,含初值点 <span class="math inline">\(1\)</span> 的最大存在区间是 <spanclass="math inline">\(\left(0,e^{2}\right)\)</span>.</p>
+              </div>
+            </details>
+<p><strong>例 23</strong>（★★★★★）　求 <span
+class="math inline">\(y&#39;=y^{2}-\frac yx-\frac{1}{x^{2}}\)</span>
+的通解, 已知 <span class="math inline">\(y_1=\frac1x\)</span> 是解.</p>
+<details class="folding-tag" ><summary> 例 23 解答 </summary>
+              <div class='content'>
+              <p>先验一下: <spanclass="math inline">\(y_1&#39;=-\frac{1}{x^{2}}\)</span>, 而右端 <spanclass="math inline">\(\frac{1}{x^{2}}-\frac{1}{x^{2}}-\frac{1}{x^{2}}=-\frac{1}{x^{2}}\)</span>,确实相等. 由判据十令 <spanclass="math inline">\(y=\frac1x+\frac1z\)</span>: <spanclass="math display">\[-\frac{1}{x^{2}}-\frac{z&#39;}{z^{2}}=\frac{1}{xz}+\frac{1}{z^{2}}-\frac{1}{x^{2}},\]</span> 消去 <span class="math inline">\(\frac{1}{x^{2}}\)</span>后两边乘 <span class="math inline">\(z^{2}\)</span>: <spanclass="math display">\[z&#39;=-\frac zx-1 .\]</span> 乘 <span class="math inline">\(x\)</span> 得 <spanclass="math inline">\(\left(xz\right)&#39;=-x\)</span>, 故 <spanclass="math inline">\(xz=-\frac{x^{2}}{2}+C\)</span>, <spanclass="math inline">\(z=-\frac x2+\frac Cx\)</span>. 回代 <spanclass="math display">\[y=\frac1x+\frac{1}{-\frac x2+\frac Cx}=\frac1x+\frac{2x}{2C-x^{2}} .\]</span> 注意 <span class="math inline">\(y^{2}\)</span>项与常数项相消是这一类换元必然的结果, 如果代入后还剩 <spanclass="math inline">\(y^{2}\)</span>, 说明 <spanclass="math inline">\(y_1\)</span> ���是解.</p>
+              </div>
+            </details>
+<h2 id="六-一阶方程的几何与物理应用">六 一阶方程的几何与物理应用
+★★★★</h2>
+<p>应用题的分数不在解方程, 而在把一句中文翻成 <span
+class="math inline">\(y\)</span> 与 <span
+class="math inline">\(y&#39;\)</span> 的关系式. 翻译对了,
+剩下的活儿第一节到第五节都教过.</p>
+<p><strong>判据十一, 几何条件先画一条切线.</strong> 设曲线上点为 <span
+class="math inline">\((x,y)\)</span>, 记 <span
+class="math inline">\(y&#39;\)</span> 为该点切线斜率.</p>
+<ul>
+<li>切线方程 <span
+class="math inline">\(Y-y=y&#39;\left(X-x\right)\)</span>, 令 <span
+class="math inline">\(X=0\)</span> 得切线在 <span
+class="math inline">\(y\)</span> 轴上的截距 <span
+class="math inline">\(y-xy&#39;\)</span>, 令 <span
+class="math inline">\(Y=0\)</span> 得在 <span
+class="math inline">\(x\)</span> 轴上的截距 <span
+class="math inline">\(x-\frac{y}{y&#39;}\)</span>;</li>
+<li>法线斜率 <span class="math inline">\(-\frac{1}{y&#39;}\)</span>,
+法线过原点等价于 <span class="math inline">\(\frac
+yx=-\frac{1}{y&#39;}\)</span>, 即 <span
+class="math inline">\(y\,y&#39;=-x\)</span>;</li>
+<li>曲边梯形面积是 <span
+class="math inline">\(\int_{0}^{x}y\,dt\)</span>, 对 <span
+class="math inline">\(x\)</span> 求导就回到 <span
+class="math inline">\(y\)</span>, 于是面积条件一求导就成了微分方程;</li>
+<li>弧长 <span
+class="math inline">\(s=\int_{0}^{x}\sqrt{1+\left(y&#39;\right)^{2}}dt\)</span>,
+求导得 <span
+class="math inline">\(s&#39;=\sqrt{1+\left(y&#39;\right)^{2}}\)</span>,
+遇到”弧长等于某某”的题, 求导之后往往先出现 <span
+class="math inline">\(\left(y&#39;\right)^{2}\)</span> 的平方根,
+平方再解.</li>
+</ul>
+<p><strong>判据十二, 物理条件写成”变化率 = 流入 - 流出”.</strong>
+冷却里”流入”是与环境的换热 <span
+class="math inline">\(-k\left(T-T_a\right)\)</span>; 混合里是浓度乘流量;
+衰变里只有流出 <span class="math inline">\(-kN\)</span>;
+电路里是电源电压与电阻压降之差; 落体里是重力减阻力. 写完先看量纲,
+再看初值.</p>
+<p><strong>例
+24</strong>（★★★）　一曲线上任一点处的切线斜率等于该点横纵坐标之和,
+且过原点. 求曲线方程.</p>
+<details class="folding-tag" ><summary> 例 24 解答 </summary>
+              <div class='content'>
+              <p>判据十一, 条件是 <span class="math inline">\(y&#39;=x+y\)</span>,初值 <span class="math inline">\(y(0)=0\)</span>. 这是第三节的一阶线性,<span class="math inline">\(\mu=e^{-x}\)</span>: <spanclass="math display">\[\left(ye^{-x}\right)&#39;=xe^{-x}\Longrightarrowye^{-x}=-e^{-x}\left(x+1\right)+C .\]</span> 由 <span class="math inline">\(y(0)=0\)</span> 得 <spanclass="math inline">\(C=1\)</span>: <span class="math display">\[y=e^{x}-x-1 .\]</span> 代回检验: <span class="math inline">\(y&#39;=e^{x}-1\)</span>,而 <span class="math inline">\(x+y=x+e^{x}-x-1=e^{x}-1\)</span>,相等.</p>
+              </div>
+            </details>
+<p><strong>例 25</strong>（★★★★）　一曲线上任一点处的切线在 <span
+class="math inline">\(y\)</span> 轴上的截距等于该点横坐标的平方,
+求曲线族.</p>
+<details class="folding-tag" ><summary> 例 25 解答 </summary>
+              <div class='content'>
+              <p>判据十一, 截距是 <span class="math inline">\(y-xy&#39;\)</span>,条件是 <span class="math display">\[y-xy&#39;=x^{2}\Longrightarrow y&#39;-\frac yx=-x .\]</span> 乘 <span class="math inline">\(\frac1x\)</span> 得 <spanclass="math inline">\(\left(\frac yx\right)&#39;=-1\)</span>, 故 <spanclass="math inline">\(\frac yx=-x+C\)</span>: <spanclass="math display">\[y=Cx-x^{2}.\]</span> 检验: 在 <span class="math inline">\((x_0,y_0)\)</span>处切线为 <spanclass="math inline">\(Y=y_0+y_0&#39;\left(X-x_0\right)\)</span>, 令<span class="math inline">\(X=0\)</span> 得 <spanclass="math inline">\(Y=y_0-x_0y_0&#39;=Cx_0-x_0^{2}-x_0\left(C-2x_0\right)=x_0^{2}\)</span>,与条件相符.</p>
+              </div>
+            </details>
+<p><strong>例 26</strong>（★★★）　一曲线上任一点处的法线都通过原点,
+求曲线方程.</p>
+<details class="folding-tag" ><summary> 例 26 解答 </summary>
+              <div class='content'>
+              <p>判据十一, 法线过原点等价于 <span class="math inline">\(\fracyx=-\frac{1}{y&#39;}\)</span>, 即 <span class="math display">\[y\,y&#39;=-x\Longrightarrow\frac{y^{2}}{2}=-\frac{x^{2}}{2}+C\Longrightarrow x^{2}+y^{2}=C .\]</span> 结果是一族以原点为心的同心圆,与”法线都通过圆心”这个几何直觉一致. 顺带一提,这一题与第二节的齐次方程只是形式不同: 把 <spanclass="math inline">\(y&#39;=-\frac xy\)</span> 看成齐次, 令 <spanclass="math inline">\(y=ux\)</span> 也能得到同一个答案.</p>
+              </div>
+            </details>
+<p><strong>例 27</strong>（★★★）　一杯 <span
+class="math inline">\(100℃\)</span> 的水放在 <span
+class="math inline">\(20℃\)</span> 的房间里, <span
+class="math inline">\(10\)</span> 分钟后降到 <span
+class="math inline">\(60℃\)</span>. 求温度随时间的变化, 并问降到 <span
+class="math inline">\(30℃\)</span> 需要多久.</p>
+<details class="folding-tag" ><summary> 例 27 解答 </summary>
+              <div class='content'>
+              <p>判据十二, 牛顿冷却定律 <spanclass="math inline">\(\frac{dT}{dt}=-k\left(T-20\right)\)</span>, <spanclass="math inline">\(T(0)=100\)</span>: <span class="math display">\[T=20+80e^{-kt}.\]</span> 由 <span class="math inline">\(T(10)=60\)</span> 得 <spanclass="math inline">\(e^{-10k}=\frac12\)</span>, 即 <spanclass="math inline">\(k=\frac{\ln2}{10}\)</span>. 令 <spanclass="math inline">\(T=30\)</span>: <span class="math display">\[80e^{-kt}=10\Longrightarrow e^{-kt}=\frac18\Longrightarrowkt=3\ln2\Longrightarrow t=30\ \text{分钟}.\]</span> 从 <span class="math inline">\(100\)</span> 到 <spanclass="math inline">\(60\)</span> 用掉一个倍半时间, 从 <spanclass="math inline">\(60\)</span> 到 <spanclass="math inline">\(30\)</span> 再用一个, 一共 <spanclass="math inline">\(30\)</span> 分钟, 这个算法比代入对数快.</p>
+              </div>
+            </details>
+<p><strong>例 28</strong>（★★★）　水箱内有 <span
+class="math inline">\(100\)</span> L 溶液, 含盐 <span
+class="math inline">\(10\)</span> kg. 以 <span
+class="math inline">\(5\)</span> L/min 注入含盐 <span
+class="math inline">\(0.2\)</span> kg/L 的盐水, 同时以 <span
+class="math inline">\(5\)</span> L/min 排出, 求 <span
+class="math inline">\(t\)</span> 时刻箱内的盐量.</p>
+<details class="folding-tag" ><summary> 例 28 解答 </summary>
+              <div class='content'>
+              <p>判据十二, 进出流量相同, 体积恒为 <spanclass="math inline">\(100\)</span> L. 设盐量为 <spanclass="math inline">\(y(t)\)</span>: <span class="math display">\[y&#39;=5\times0.2-5\times\frac{y}{100}=1-\frac{y}{20},\qquad y(0)=10 .\]</span> 乘 <span class="math inline">\(e^{t/20}\)</span>: <spanclass="math display">\[\left(ye^{t/20}\right)&#39;=e^{t/20}\Longrightarrow y=20+Ce^{-t/20},\]</span> 由 <span class="math inline">\(y(0)=10\)</span> 得 <spanclass="math inline">\(C=-10\)</span>: <span class="math display">\[y=20-10e^{-t/20}\ \text{(kg)}.\]</span> <span class="math inline">\(t\to\infty\)</span> 时 <spanclass="math inline">\(y\to20\)</span> kg, 正好是注入浓度乘体积,与直觉一致.</p>
+              </div>
+            </details>
+<p><strong>例 29</strong>（★★★★）　某放射性物质一小时后剩余 <span
+class="math inline">\(90\%\)</span>, 求半衰期.</p>
+<details class="folding-tag" ><summary> 例 29 解答 </summary>
+              <div class='content'>
+              <p>判据十二, 衰变速率与存量成正比: <spanclass="math inline">\(N&#39;=-kN\)</span>, 故 <spanclass="math inline">\(N=N_0e^{-kt}\)</span>. 由 <spanclass="math inline">\(N(1)=0.9N_0\)</span> 得 <spanclass="math inline">\(k=-\ln0.9=\ln\frac{10}{9}\)</span>. 半衰期满足<span class="math inline">\(N(T)=\frac{N_0}{2}\)</span>: <spanclass="math display">\[kT=\ln2\Longrightarrow T=\frac{\ln2}{\ln\frac{10}{9}}\approx6.58\\text{小时}.\]</span> 写成 <spanclass="math inline">\(N=N_0\left(\frac12\right)^{t/T}\)</span> 也行,这样半衰期直接出现在指数上, 做估算更省事.</p>
+              </div>
+            </details>
+<h2 id="七-线性方程解的结构">七 线性方程解的结构 ★★★★</h2>
+<p>这一节不教新解法, 只给后面四章提供依据.
+所有结论都从”解的线性组合还是解”这一条长出来.</p>
+<p><strong>判据十三, 叠加原理.</strong> 齐次方程的两个解相加还是解;
+非齐次方程的两个解相减是齐次方程的解; 右端是几项之和时,
+可以对每一项单独求特解再相加. 于是 <span
+class="math inline">\(n\)</span> 阶齐次方程只要凑出 <span
+class="math inline">\(n\)</span> 个线性无关的解, 通解就写完了,
+非齐次方程的通解是”齐次通解 + 一个特解”.</p>
+<p><strong>判据十四, 朗斯基行列式判线性无关.</strong> 对 <span
+class="math inline">\(n\)</span> 个解算 <span class="math display">\[
+W(x)=\begin{vmatrix}y_1&amp;\cdots&amp;y_n\\
+y_1&#39;&amp;\cdots&amp;y_n&#39;\\ \vdots&amp;&amp;\vdots\\
+y_1^{(n-1)}&amp;\cdots&amp;y_n^{(n-1)}\end{vmatrix}.
+\]</span> 区间上 <span class="math inline">\(W\not\equiv0\)</span>
+就是线性无关, 可以作基解组; <span
+class="math inline">\(W\equiv0\)</span> 就是线性相关. 二年级的题目里,
+判定二阶的两个解几乎不用算行列式, 看比值 <span
+class="math inline">\(\frac{y_2}{y_1}\)</span> 是不是常数更快.</p>
+<p><strong>判据十五, 已知一个解就降阶.</strong> <span
+class="math inline">\(y&#39;&#39;+p(x)y&#39;+q(x)y=0\)</span> 已知非零解
+<span class="math inline">\(y_1\)</span>, 第二个解为 <span
+class="math display">\[
+y_2=y_1\int\frac{e^{-\int pdx}}{y_1^{2}}dx,
+\]</span> 并且 <span
+class="math inline">\(W\left(y_1,y_2\right)=Ce^{-\int pdx}\)</span>
+与具体取哪一对解无关. 这一步的实质是把二阶方程降成一阶,
+与第五节的伯努利换元属于同一类思路: 先找一个已知结构,
+把未知量减一个.</p>
+<p><strong>例 30</strong>（★★★）　由叠加原理求 <span
+class="math inline">\(y&#39;&#39;+y=x+e^{x}\)</span> 的一个特解.</p>
+<details class="folding-tag" ><summary> 例 30 解答 </summary>
+              <div class='content'>
+              <p>判据十三, 拆成两个方程. <spanclass="math inline">\(y&#39;&#39;+y=x\)</span> 取 <spanclass="math inline">\(y_{p1}=x\)</span>; <spanclass="math inline">\(y&#39;&#39;+y=e^{x}\)</span> 设 <spanclass="math inline">\(Ae^{x}\)</span> 得 <spanclass="math inline">\(2A=1\)</span>, <spanclass="math inline">\(A=\frac12\)</span>. 相加: <spanclass="math display">\[y_p=x+\frac{e^{x}}{2}.\]</span> 拆项的好处是每一项都落在待定系数的覆盖范围内,混在一起设反而要解更大的线性方程组.</p>
+              </div>
+            </details>
+<p><strong>例 31</strong>（★★★★）　设 <span
+class="math inline">\(y_1,y_2\)</span> 是 <span
+class="math inline">\(y&#39;&#39;+p(x)y&#39;+q(x)y=0\)</span> 的两个解,
+证明 <span class="math inline">\(W=Ce^{-\int pdx}\)</span>.</p>
+<details class="folding-tag" ><summary> 例 31 解答 </summary>
+              <div class='content'>
+              <p>判据十四, 直接对 <spanclass="math inline">\(W=y_1y_2&#39;-y_1&#39;y_2\)</span> 求导: <spanclass="math display">\[W&#39;=y_1y_2&#39;&#39;-y_1&#39;&#39;y_2 .\]</span> 把 <spanclass="math inline">\(y_i&#39;&#39;=-py_i&#39;-qy_i\)</span> 代入: <spanclass="math display">\[W&#39;=y_1\left(-py_2&#39;-qy_2\right)-\left(-py_1&#39;-qy_1\right)y_2=-p\left(y_1y_2&#39;-y_1&#39;y_2\right)=-pW.\]</span> 这是关于 <span class="math inline">\(W\)</span>的一阶线性齐次方程, 解出 <span class="math inline">\(W=Ce^{-\intpdx}\)</span>. 推论有两条: <span class="math inline">\(W\)</span>要么恒为零要么处处非零, 不能只在一部分点为零; 并且 <spanclass="math inline">\(p\equiv0\)</span> 时 <spanclass="math inline">\(W\)</span> 是常数, 与第七节末尾那道球贝塞尔题里<span class="math inline">\(W=\frac{1}{x^{2}}\)</span> 的现象一致（那里<span class="math inline">\(p=\frac2x\)</span>）.</p>
+              </div>
+            </details>
+<p><strong>例 32</strong>（★★★）　已知 <span
+class="math inline">\(y_1=x\)</span> 是 <span
+class="math inline">\(x^{2}y&#39;&#39;-xy&#39;+y=0\)</span>（<span
+class="math inline">\(x&gt;0\)</span>）的解, 求通解.</p>
+<details class="folding-tag" ><summary> 例 32 解答 </summary>
+              <div class='content'>
+              <p>先验证: 代入得 <span class="math inline">\(0-x+x=0\)</span>. 标准形为<spanclass="math inline">\(y&#39;&#39;-\frac1xy&#39;+\frac{1}{x^{2}}y=0\)</span>,<span class="math inline">\(p=-\frac1x\)</span>, 由判据十五: <spanclass="math display">\[y_2=x\int\frac{e^{\int\frac{dx}{x}}}{x^{2}}dx=x\int\frac{x}{x^{2}}dx=x\lnx .\]</span> 通解 <span class="math display">\[y=C_1x+C_2x\ln x .\]</span> 另有一条路: 这是欧拉方程, 令 <spanclass="math inline">\(x=e^{t}\)</span> 得 <spanclass="math inline">\(D\left(D-1\right)-D+1=\left(D-1\right)^{2}\)</span>,二重根给出 <span class="math inline">\(e^{t}\)</span> 与 <spanclass="math inline">\(te^{t}\)</span>, 也就是 <spanclass="math inline">\(x\)</span> 与 <span class="math inline">\(x\lnx\)</span>. 两条路在第十一章会正式对上.</p>
+              </div>
+            </details>
+<p><strong>例 33</strong>（★★★★）　已知 <span
+class="math inline">\(y_1=\frac{\sin x}{x}\)</span> 是 <span
+class="math inline">\(xy&#39;&#39;+2y&#39;+xy=0\)</span> 的解,
+求通解.</p>
+<details class="folding-tag" ><summary> 例 33 解答 </summary>
+              <div class='content'>
+              <p>标准形里 <span class="math inline">\(p=\frac2x\)</span>, 由判据十五:<span class="math display">\[y_2=\frac{\sin x}{x}\int\frac{e^{-2\ln x}}{\left(\frac{\sinx}{x}\right)^{2}}dx=\frac{\sin x}{x}\int\frac{dx}{\sin^{2}x}=-\frac{\cosx}{x}.\]</span> 通解 <span class="math display">\[y=\frac{C_1\sin x+C_2\cos x}{x}.\]</span> 顺手验朗斯基: <span class="math inline">\(W\left(\frac{\sinx}{x},-\frac{\cos x}{x}\right)=\frac{1}{x^{2}}\)</span>, 与例 31 的<spanclass="math inline">\(Ce^{-\int\frac{2}{x}dx}=\frac{C}{x^{2}}\)</span>一致.</p>
+              </div>
+            </details>
+<p><strong>例 34</strong>（★★★★★）　求 <span
+class="math inline">\(y&#39;&#39;+y=\sec x\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 34 解答 </summary>
+              <div class='content'>
+              <p>右端 <span class="math inline">\(\sec x\)</span>不属于待定系数能覆盖的类型, 走常数变易. 齐次解 <spanclass="math inline">\(y_1=\cos x\)</span>、<spanclass="math inline">\(y_2=\sin x\)</span>, <spanclass="math inline">\(W=1\)</span>, 由 <span class="math display">\[y_p=-y_1\int\frac{y_2f}{W}dx+y_2\int\frac{y_1f}{W}dx\]</span> 代入 <span class="math inline">\(f=\sec x\)</span>: <spanclass="math display">\[\int\frac{y_2f}{W}dx=\int\tan x\,dx=-\ln|\cos x|,\qquad\int\frac{y_1f}{W}dx=\int dx=x,\]</span> 所以 <span class="math display">\[y_p=\cos x\ln|\cos x|+x\sin x .\]</span> 通解 <span class="math inline">\(y=C_1\cos x+C_2\sin x+\cosx\ln|\cos x|+x\sin x\)</span>, 在 <span class="math inline">\(\cosx\neq0\)</span> 的每一段上成立.</p>
+              </div>
+            </details>
+<h2 id="八-二阶常系数线性齐次">八 二阶常系数线性齐次 ★★★★★</h2>
+<p>这一章是整份卷子的重心. 特征根只有三种情形, 通解的形状也就只有三种,
+判断一次就能写到底.</p>
+<p><strong>判据十六, 按特征根的三种情形写通解.</strong> 对 <span
+class="math inline">\(y&#39;&#39;+py&#39;+qy=0\)</span>, 解特征方程
+<span class="math inline">\(r^{2}+pr+q=0\)</span>:</p>
+<ul>
+<li>两相异实根 <span class="math inline">\(r_1,r_2\)</span>: <span
+class="math inline">\(y=C_1e^{r_1x}+C_2e^{r_2x}\)</span>;</li>
+<li>二重实根 <span class="math inline">\(r\)</span>: <span
+class="math inline">\(y=\left(C_1+C_2x\right)e^{rx}\)</span>,
+第二个解是第一个乘 <span class="math inline">\(x\)</span>;</li>
+<li>共轭复根 <span class="math inline">\(\alpha\pm i\beta\)</span>:
+<span class="math inline">\(y=e^{\alpha x}\left(C_1\cos\beta
+x+C_2\sin\beta x\right)\)</span>.</li>
+</ul>
+<p>判别式大于零、等于零、小于零分别对应上面三行. 复根那一行最容易写成
+<span class="math inline">\(e^{\alpha x}\cos\beta x\)</span> 加 <span
+class="math inline">\(e^{\alpha x}\sin\beta x\)</span>
+两个独立常数混在一个式子里, 记住常数一定挂在三角函数前面.</p>
+<p><strong>判据十七, 初值问题两步走, 并把参数翻译成振动的语言.</strong>
+先用通解求导, 代入 <span class="math inline">\(y(0)\)</span>、<span
+class="math inline">\(y&#39;(0)\)</span> 解出两个常数;
+再回头看方程属于哪种振动. <span
+class="math inline">\(y&#39;&#39;+k^{2}y=0\)</span> 是无阻尼简谐振动,
+<span class="math inline">\(y&#39;&#39;+2ny&#39;+k^{2}y=0\)</span>
+里比较 <span class="math inline">\(n\)</span> 与 <span
+class="math inline">\(k\)</span>: <span
+class="math inline">\(n&lt;k\)</span> 欠阻尼（衰减振荡）, <span
+class="math inline">\(n=k\)</span> 临界阻尼（不再振荡）, <span
+class="math inline">\(n&gt;k\)</span> 过阻尼（两个衰减指数）.
+这一条让”解的形状”与”物理现象”互相校验, 是检查答案最快的办法.</p>
+<p><strong>例 35</strong>（★★★）　求 <span
+class="math inline">\(y&#39;&#39;+y&#39;-2y=0\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 35 解答 </summary>
+              <div class='content'>
+              <p>判据十六, 特征方程 <spanclass="math inline">\(r^{2}+r-2=\left(r-1\right)\left(r+2\right)=0\)</span>,根 <span class="math inline">\(1,-2\)</span>: <spanclass="math display">\[y=C_1e^{x}+C_2e^{-2x}.\]</span></p>
+              </div>
+            </details>
+<p><strong>例 36</strong>（★★★）　求 <span
+class="math inline">\(y&#39;&#39;-4y&#39;+4y=0\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 36 解答 </summary>
+              <div class='content'>
+              <p>判据十六第二行, <spanclass="math inline">\(\left(r-2\right)^{2}=0\)</span>, 二重根 <spanclass="math inline">\(2\)</span>: <span class="math display">\[y=\left(C_1+C_2x\right)e^{2x}.\]</span> 只写 <span class="math inline">\(C_1e^{2x}\)</span>会丢掉一个解, 检验的办法是数常数个数:二阶方程的通解必须有两个独立常数.</p>
+              </div>
+            </details>
+<p><strong>例 37</strong>（★★★）　求 <span
+class="math inline">\(y&#39;&#39;+9y=0\)</span>, <span
+class="math inline">\(y(0)=2\)</span>, <span
+class="math inline">\(y&#39;(0)=-3\)</span> 的解.</p>
+<details class="folding-tag" ><summary> 例 37 解答 </summary>
+              <div class='content'>
+              <p>判据十六第三行, 根 <span class="math inline">\(\pm3i\)</span>: <spanclass="math display">\[y=C_1\cos3x+C_2\sin3x,\qquad y&#39;=-3C_1\sin3x+3C_2\cos3x .\]</span> 由 <span class="math inline">\(y(0)=2\)</span> 得 <spanclass="math inline">\(C_1=2\)</span>; 由 <spanclass="math inline">\(y&#39;(0)=-3\)</span> 得 <spanclass="math inline">\(3C_2=-3\)</span>, <spanclass="math inline">\(C_2=-1\)</span>: <span class="math display">\[y=2\cos3x-\sin3x .\]</span> 按判据十七的读法, 振幅是 <spanclass="math inline">\(\sqrt{2^{2}+1^{2}}=\sqrt5\)</span>, 初相位由 <spanclass="math inline">\(\left(2,-1\right)\)</span> 定, 图像是一条周期为<span class="math inline">\(\frac{2\pi}{3}\)</span> 的简谐曲线.</p>
+              </div>
+            </details>
+<p><strong>例 38</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;&#39;+2y&#39;+2y=0\)</span>, <span
+class="math inline">\(y(0)=1\)</span>, <span
+class="math inline">\(y&#39;(0)=0\)</span> 的解.</p>
+<details class="folding-tag" ><summary> 例 38 解答 </summary>
+              <div class='content'>
+              <p>判别式 <span class="math inline">\(4-8&lt;0\)</span>, 根 <spanclass="math inline">\(-1\pm i\)</span>: <span class="math display">\[y=e^{-x}\left(C_1\cos x+C_2\sin x\right).\]</span> 由 <span class="math inline">\(y(0)=1\)</span> 得 <spanclass="math inline">\(C_1=1\)</span>; 求导 <spanclass="math inline">\(y&#39;=e^{-x}\left[\left(C_2-C_1\right)\cosx-\left(C_1+C_2\right)\sin x\right]\)</span>, 代 <spanclass="math inline">\(0\)</span> 得 <spanclass="math inline">\(C_2-C_1=0\)</span>, 故 <spanclass="math inline">\(C_2=1\)</span>: <span class="math display">\[y=e^{-x}\left(\cos x+\sin x\right).\]</span> 这是欠阻尼衰减振荡: 包络 <spanclass="math inline">\(e^{-x}\)</span> 往下压, 振荡频率为 <spanclass="math inline">\(1\)</span>.</p>
+              </div>
+            </details>
+<p><strong>例 39</strong>（★★★★）　讨论 <span
+class="math inline">\(y&#39;&#39;+2ny&#39;+k^{2}y=0\)</span>（<span
+class="math inline">\(n&gt;0\)</span>、<span
+class="math inline">\(k&gt;0\)</span>）的解在 <span
+class="math inline">\(n\)</span> 与 <span
+class="math inline">\(k\)</span> 的三种关系下的形状.</p>
+<details class="folding-tag" ><summary> 例 39 解答 </summary>
+              <div class='content'>
+              <p>判据十七, 特征方程 <spanclass="math inline">\(r^{2}+2nr+k^{2}=0\)</span>, 判别式 <spanclass="math inline">\(4\left(n^{2}-k^{2}\right)\)</span>,分三支讨论.</p><ul><li><span class="math inline">\(n&lt;k\)</span>（欠阻尼）: 根为 <spanclass="math inline">\(-n\pm i\omega\)</span>, <spanclass="math inline">\(\omega=\sqrt{k^{2}-n^{2}}\)</span>, 通解 <spanclass="math inline">\(y=e^{-nx}\left(C_1\cos\omega x+C_2\sin\omegax\right)\)</span>, 振荡但幅度按 <spanclass="math inline">\(e^{-nx}\)</span> 衰减.</li><li><span class="math inline">\(n=k\)</span>（临界阻尼）: 二重根 <spanclass="math inline">\(-n\)</span>, 通解 <spanclass="math inline">\(y=\left(C_1+C_2x\right)e^{-nx}\)</span>,已经不含三角函数, 再过一次零点之后不再变号.</li><li><span class="math inline">\(n&gt;k\)</span>（过阻尼）: 根为 <spanclass="math inline">\(-n\pm\sqrt{n^{2}-k^{2}}\)</span>, 两个都是负实数,通解是两个衰减指数之和, 同样不再振荡.</li></ul><p>三种情形在 <span class="math inline">\(n=k\)</span> 处分界,这也解释了为什么设计阻尼器时不会把阻尼调到最大: 过阻尼虽然稳,但回到平衡位置比临界阻尼慢. 这一题与第七节的判据十四连起来看:三种情形对应朗斯基的三种符号表现, 常数个数始终是两个.</p>
+              </div>
+            </details>
+<h2 id="九-二阶常系数非齐次">九 二阶常系数非齐次 ★★★★★</h2>
+<p>非齐次的活儿全是猜特解, 形状由右端决定, 唯一要判断的是共振几重.</p>
+<p><strong>判据十八, 右端是 <span class="math inline">\(P_m(x)e^{\lambda
+x}\)</span>.</strong> 设 <span class="math inline">\(\lambda\)</span>
+是特征方程的 <span class="math inline">\(k\)</span> 重根（不是根时 <span
+class="math inline">\(k=0\)</span>）, 特解取 <span
+class="math display">\[
+y_p=x^{k}Q_m(x)e^{\lambda x},
+\]</span> <span class="math inline">\(Q_m\)</span> 是与 <span
+class="math inline">\(P_m\)</span> 同次的待定多项式. 判断 <span
+class="math inline">\(k\)</span> 时只看 <span
+class="math inline">\(\lambda\)</span> 等于哪个特征根、重数几, 与 <span
+class="math inline">\(P_m\)</span> 的次数无关.</p>
+<p><strong>判据十九, 右端是 <span class="math inline">\(e^{\alpha
+x}\left(A\cos\beta x+B\sin\beta x\right)\)</span>.</strong> 看 <span
+class="math inline">\(\alpha\pm i\beta\)</span> 是不是特征根:
+不是就设同形的 <span class="math inline">\(e^{\alpha x}\left(C\cos\beta
+x+D\sin\beta x\right)\)</span>, 是就前面乘 <span
+class="math inline">\(x\)</span>. 右端只给 <span
+class="math inline">\(\cos\)</span> 时也要把 <span
+class="math inline">\(\sin\)</span> 一起设进去, 因为求导一次就会产生
+<span class="math inline">\(\sin\)</span> 项.</p>
+<p><strong>判据二十, 右端不属于前两类就走常数变易.</strong> 齐次基解组
+<span class="math inline">\(y_1,y_2\)</span> 已知时, <span
+class="math display">\[
+y_p=-y_1\int\frac{y_2f}{W}dx+y_2\int\frac{y_1f}{W}dx .
+\]</span> <span class="math inline">\(\frac{e^{x}}{x}\)</span>、<span
+class="math inline">\(\sec x\)</span>、<span class="math inline">\(\ln
+x\)</span> 这类右端只可能走这条路.</p>
+<p><strong>判据二十一, 右端是几项之和就逐项拆.</strong> 由叠加原理,
+分别求每一项的特解再相加, 不要硬设一个含所有项的大形式.
+拆完之后每一项仍然按判据十八、十九判共振.</p>
+<p><strong>例 40</strong>（★★★）　求 <span
+class="math inline">\(y&#39;&#39;-5y&#39;+6y=e^{x}\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 40 解答 </summary>
+              <div class='content'>
+              <p>判据十八, 特征根 <span class="math inline">\(2,3\)</span>, <spanclass="math inline">\(\lambda=1\)</span> 不是根, 故 <spanclass="math inline">\(k=0\)</span>, 设 <spanclass="math inline">\(Ae^{x}\)</span>: <span class="math display">\[\left(1-5+6\right)A=1\Longrightarrow A=\frac12 .\]</span> 通解 <span class="math display">\[y=C_1e^{2x}+C_2e^{3x}+\frac{e^{x}}{2}.\]</span> 捷径: 把 <span class="math inline">\(r=1\)</span>代进特征多项式得 <span class="math inline">\(2\)</span>, 系数就是 <spanclass="math inline">\(\frac{1}{P\left(\lambda\right)}\)</span>, 当 <spanclass="math inline">\(\lambda\)</span> 不是根时直接用这个式子.</p>
+              </div>
+            </details>
+<p><strong>例 41</strong>（★★★）　求 <span
+class="math inline">\(y&#39;&#39;+4y=8x\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 41 解答 </summary>
+              <div class='content'>
+              <p>判据十八, <span class="math inline">\(\lambda=0\)</span> 不是根 <spanclass="math inline">\(\pm2i\)</span>, 设 <spanclass="math inline">\(y_p=ax+b\)</span>, 代回得 <spanclass="math inline">\(4ax+4b=8x\)</span>, 故 <spanclass="math inline">\(a=2\)</span>、<spanclass="math inline">\(b=0\)</span>: <span class="math display">\[y=C_1\cos2x+C_2\sin2x+2x .\]</span> 多项式右端配 <spanclass="math inline">\(y&#39;&#39;+4y\)</span> 时会出现一个线性增长项,物理上对应常力作用下的静位移, 与振动部分可以分开看.</p>
+              </div>
+            </details>
+<p><strong>例 42</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;&#39;-3y&#39;+2y=e^{2x}\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 42 解答 </summary>
+              <div class='content'>
+              <p>判据十八, 特征根 <span class="math inline">\(1,2\)</span>, <spanclass="math inline">\(\lambda=2\)</span> 是单根, 故 <spanclass="math inline">\(k=1\)</span>, 设 <spanclass="math inline">\(y_p=Axe^{2x}\)</span>. 用移位算子最省事: 令 <spanclass="math inline">\(y=e^{2x}u\)</span>, 则 <spanclass="math display">\[P\left(D\right)y=e^{2x}P\left(D+2\right)u=e^{2x}\left(D^{2}+D\right)u,\]</span> 要求 <spanclass="math inline">\(\left(D^{2}+D\right)u=1\)</span>, 取 <spanclass="math inline">\(u=x\)</span> 得 <spanclass="math inline">\(u&#39;=1\)</span>, 成立, 故 <spanclass="math inline">\(y_p=xe^{2x}\)</span>. 通解 <spanclass="math display">\[y=C_1e^{x}+C_2e^{2x}+xe^{2x}.\]</span></p>
+              </div>
+            </details>
+<p><strong>例 43</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;&#39;+y=\cos x\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 43 解答 </summary>
+              <div class='content'>
+              <p>判据十九, <span class="math inline">\(\pm i\)</span>正是特征根（单根）, 设 <span class="math inline">\(y_p=x\left(C\cosx+D\sin x\right)\)</span>. 代回计算得 <span class="math display">\[y_p=\frac x2\sin x .\]</span> 通解 <span class="math display">\[y=C_1\cos x+C_2\sin x+\frac x2\sin x .\]</span> 共振项 <span class="math inline">\(\frac x2\sin x\)</span>的幅度随 <span class="math inline">\(x\)</span> 线性增长,与受迫振动在固有频率上驱动的图像一致. 若右端是 <spanclass="math inline">\(\sin x\)</span> 而非 <spanclass="math inline">\(\cos x\)</span>, 特解变成 <spanclass="math inline">\(-\frac x2\cos x\)</span>, 符号与函数名同时换.</p>
+              </div>
+            </details>
+<p><strong>例 44</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;&#39;-2y&#39;+y=x^{2}e^{x}\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 例 44 解答 </summary>
+              <div class='content'>
+              <p>判据十八, <span class="math inline">\(\lambda=1\)</span> 是二重根,<span class="math inline">\(k=2\)</span>, <spanclass="math inline">\(P_m=x^{2}\)</span> 二次, 设 <spanclass="math inline">\(y_p=x^{2}\left(ax^{2}+bx+c\right)e^{x}\)</span>,共五个待定系数, 直接比较会算得很长. 用移位算子: 令 <spanclass="math inline">\(y=e^{x}u\)</span>, 则 <spanclass="math display">\[P\left(D\right)y=e^{x}P\left(D+1\right)u=e^{x}D^{2}u,\]</span> 要求 <span class="math inline">\(D^{2}u=x^{2}\)</span>,积两次得 <span class="math inline">\(u=\frac{x^{4}}{12}\)</span>: <spanclass="math display">\[y_p=\frac{x^{4}}{12}e^{x}.\]</span> 通解 <spanclass="math inline">\(y=\left(C_1+C_2x\right)e^{x}+\frac{x^{4}}{12}e^{x}\)</span>.二重根时算子退化到 <span class="math inline">\(D^{2}\)</span>,只积不改形, 这是最省力的一类.</p>
+              </div>
+            </details>
+<p><strong>例 45</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;&#39;+y=x+\sin x\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 45 解答 </summary>
+              <div class='content'>
+              <p>判据二十一, 拆成两项. <spanclass="math inline">\(y&#39;&#39;+y=x\)</span> 取 <spanclass="math inline">\(y_{p1}=x\)</span>; <spanclass="math inline">\(y&#39;&#39;+y=\sin x\)</span> 时 <spanclass="math inline">\(\pm i\)</span> 是根, 取 <spanclass="math inline">\(y_{p2}=-\frac x2\cos x\)</span>. 相加: <spanclass="math display">\[y_p=x-\frac x2\cos x,\qquad y=C_1\cos x+C_2\sin x+x-\frac x2\cos x .\]</span> 两项的共振判断各不相同: 常数项右端不共振, 三角项右端共振,所以拆开之后各按各的规则设, 混在一个式子里就会把 <spanclass="math inline">\(x\)</span> 乘错地方.</p>
+              </div>
+            </details>
+<p><strong>例 46</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;&#39;-3y&#39;+2y=xe^{x}\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 46 解答 </summary>
+              <div class='content'>
+              <p>判据十八, 特征根 <span class="math inline">\(1,2\)</span>, <spanclass="math inline">\(\lambda=1\)</span> 是单根, <spanclass="math inline">\(k=1\)</span>. 令 <spanclass="math inline">\(y=e^{x}u\)</span>, 则 <spanclass="math display">\[P\left(D\right)y=e^{x}P\left(D+1\right)u=e^{x}\left(D^{2}-D\right)u,\]</span> 要求 <spanclass="math inline">\(\left(D^{2}-D\right)u=x\)</span>. 取 <spanclass="math inline">\(u=ax^{2}+bx\)</span>, 则 <spanclass="math inline">\(u&#39;&#39;-u&#39;=2a-\left(2ax+b\right)\)</span>,比较得 <span class="math inline">\(-2a=1\)</span>、<spanclass="math inline">\(2a-b=0\)</span>, 即 <spanclass="math inline">\(a=-\frac12\)</span>、<spanclass="math inline">\(b=-1\)</span>: <span class="math display">\[y_p=-\left(\frac{x^{2}}{2}+x\right)e^{x},\qquady=C_1e^{x}+C_2e^{2x}-\left(\frac{x^{2}}{2}+x\right)e^{x}.\]</span></p>
+              </div>
+            </details>
+<p><strong>例 47</strong>（★★★★★）　求 <span
+class="math inline">\(y&#39;&#39;-2y&#39;+y=\frac{e^{x}}{x}\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 例 47 解答 </summary>
+              <div class='content'>
+              <p>判据二十, 右端不属于判据十八、十九覆盖的类型. 齐次解 <spanclass="math inline">\(y_1=e^{x}\)</span>、<spanclass="math inline">\(y_2=xe^{x}\)</span>, <spanclass="math inline">\(W=e^{2x}\)</span>, 代入 <spanclass="math inline">\(f=\frac{e^{x}}{x}\)</span>: <spanclass="math display">\[\int\frac{y_2f}{W}dx=\int1\,dx=x,\qquad\int\frac{y_1f}{W}dx=\int\frac{dx}{x}=\ln|x|,\]</span> 所以 <span class="math display">\[y_p=-xe^{x}+xe^{x}\ln|x|=xe^{x}\left(\ln|x|-1\right).\]</span> 通解 <spanclass="math inline">\(y=\left(C_1+C_2x\right)e^{x}+xe^{x}\left(\ln|x|-1\right)\)</span>,只在 <span class="math inline">\(x&gt;0\)</span> 或 <spanclass="math inline">\(x&lt;0\)</span> 的整段上成立.</p>
+              </div>
+            </details>
+<h2 id="十-高阶常系数线性齐次">十 高阶常系数线性齐次 ★★★★</h2>
+<p>阶数升到三、四, 判据不变, 只是特征方程要分解因式, 重根要配够幂次.</p>
+<p><strong>判据二十二, 每个特征根配够 <span
+class="math inline">\(n\)</span> 个解.</strong> 特征方程 <span
+class="math inline">\(r^{n}+a_1r^{n-1}+\cdots+a_n=0\)</span>
+的每个根都贡献一个解: 单实根 <span class="math inline">\(r\)</span> 给
+<span class="math inline">\(e^{rx}\)</span>; <span
+class="math inline">\(k\)</span> 重实根 <span
+class="math inline">\(r\)</span> 给 <span
+class="math inline">\(e^{rx},xe^{rx},\dots,x^{k-1}e^{rx}\)</span>; 一对
+<span class="math inline">\(k\)</span> 重共轭复根 <span
+class="math inline">\(\alpha\pm i\beta\)</span> 给 <span
+class="math inline">\(e^{\alpha x}\cos\beta x\)</span>、<span
+class="math inline">\(e^{\alpha x}\sin\beta x\)</span> 各乘 <span
+class="math inline">\(1,x,\dots,x^{k-1}\)</span>.
+数常数个数是否等于阶数, 是最快的自检.</p>
+<p><strong>判据二十三, 高阶非齐次仍用待定系数.</strong> 右端是 <span
+class="math inline">\(P_m(x)e^{\lambda x}\)</span> 时, 看 <span
+class="math inline">\(\lambda\)</span> 是几重根 <span
+class="math inline">\(k\)</span>, 特解取 <span
+class="math inline">\(x^{k}Q_m(x)e^{\lambda x}\)</span>;
+右端是三角型时看 <span class="math inline">\(\alpha\pm i\beta\)</span>
+是几重根. 与第八章、第九章完全同构, 唯一的差别是重数可能大于 <span
+class="math inline">\(2\)</span>.</p>
+<p><strong>例 48</strong>（★★★）　求 <span
+class="math inline">\(y&#39;&#39;&#39;-6y&#39;&#39;+11y&#39;-6y=0\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 例 48 解答 </summary>
+              <div class='content'>
+              <p>判据二十二, 特征方程 <spanclass="math inline">\(r^{3}-6r^{2}+11r-6=0\)</span>. 试 <spanclass="math inline">\(r=1\)</span> 得 <spanclass="math inline">\(0\)</span>, 分解出 <spanclass="math inline">\(\left(r-1\right)\left(r^{2}-5r+6\right)=\left(r-1\right)\left(r-2\right)\left(r-3\right)\)</span>:<span class="math display">\[y=C_1e^{x}+C_2e^{2x}+C_3e^{3x}.\]</span> 三次方程先试 <span class="math inline">\(r=\pm1,\pm2\)</span>,试中一个就降成二次, 这比记求根公式快.</p>
+              </div>
+            </details>
+<p><strong>例 49</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;&#39;&#39;+y&#39;&#39;+y&#39;+y=0\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 例 49 解答 </summary>
+              <div class='content'>
+              <p>判据二十二, 特征方程分组提取: <span class="math display">\[r^{3}+r^{2}+r+1=\left(r+1\right)\left(r^{2}+1\right),\]</span> 根 <span class="math inline">\(-1\)</span> 与 <spanclass="math inline">\(\pm i\)</span>, 故 <span class="math display">\[y=C_1e^{-x}+C_2\cos x+C_3\sin x .\]</span></p>
+              </div>
+            </details>
+<p><strong>例 50</strong>（★★★★）　求 <span
+class="math inline">\(y^{(4)}-4y&#39;&#39;&#39;+6y&#39;&#39;-4y&#39;+y=0\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 例 50 解答 </summary>
+              <div class='content'>
+              <p>判据二十二, 特征方程是二项展开 <spanclass="math inline">\(r^{4}-4r^{3}+6r^{2}-4r+1=\left(r-1\right)^{4}\)</span>,四重根 <span class="math inline">\(1\)</span>: <spanclass="math display">\[y=\left(C_1+C_2x+C_3x^{2}+C_4x^{3}\right)e^{x}.\]</span> 四重根要配到 <span class="math inline">\(x^{3}\)</span>,少一项就少一个解.</p>
+              </div>
+            </details>
+<p><strong>例 51</strong>（★★★★）　求 <span
+class="math inline">\(y^{(4)}+4y=0\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 51 解答 </summary>
+              <div class='content'>
+              <p>判据二十二, 特征方程 <span class="math inline">\(r^{4}+4=0\)</span>.配成平方差: <span class="math display">\[r^{4}+4=\left(r^{2}+2\right)^{2}-4r^{2}=\left(r^{2}-2r+2\right)\left(r^{2}+2r+2\right),\]</span> 两组共轭根 <span class="math inline">\(1\pm i\)</span> 与<span class="math inline">\(-1\pm i\)</span>: <spanclass="math display">\[y=e^{x}\left(C_1\cos x+C_2\sin x\right)+e^{-x}\left(C_3\cos x+C_4\sinx\right).\]</span> 四个常数对应四阶, 检查一遍个数就不会漏.</p>
+              </div>
+            </details>
+<p><strong>例 52</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;&#39;&#39;-y=0\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 52 解答 </summary>
+              <div class='content'>
+              <p>判据二十二, <spanclass="math inline">\(r^{3}-1=\left(r-1\right)\left(r^{2}+r+1\right)\)</span>,根为 <span class="math inline">\(1\)</span> 与 <spanclass="math inline">\(-\frac12\pm\frac{\sqrt3}{2}i\)</span>: <spanclass="math display">\[y=C_1e^{x}+e^{-x/2}\left(C_2\cos\frac{\sqrt3 x}{2}+C_3\sin\frac{\sqrt3x}{2}\right).\]</span> 负实部的共轭根给出衰减振荡,与第八章判据十七的三分支是同一套读法, 只是实部不再是整数.</p>
+              </div>
+            </details>
+<p><strong>例 53</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;&#39;&#39;-3y&#39;&#39;+3y&#39;-y=e^{x}\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 例 53 解答 </summary>
+              <div class='content'>
+              <p>判据二十三, 特征方程 <spanclass="math inline">\(\left(r-1\right)^{3}=0\)</span>, 三重根. 右端<span class="math inline">\(\lambda=1\)</span> 是三重根, 故 <spanclass="math inline">\(k=3\)</span>, 设 <spanclass="math inline">\(y_p=Ax^{3}e^{x}\)</span>. 用移位算子: 令 <spanclass="math inline">\(y=e^{x}u\)</span>, 则 <spanclass="math inline">\(P\left(D\right)y=e^{x}D^{3}u\)</span>, 要求 <spanclass="math inline">\(D^{3}u=1\)</span>, 取 <spanclass="math inline">\(u=\frac{x^{3}}{6}\)</span>: <spanclass="math display">\[y_p=\frac{x^{3}}{6}e^{x},\qquady=\left(C_1+C_2x+C_3x^{2}\right)e^{x}+\frac{x^{3}}{6}e^{x}.\]</span> 重数等于阶数时算子退化成 <spanclass="math inline">\(D^{n}\)</span>, 只剩下逐次积分, 这类题看着吓人,算起来最短.</p>
+              </div>
+            </details>
+<h2 id="十一-欧拉方程">十一 欧拉方程 ★★★★</h2>
+<p>欧拉方程是”看上去变系数、其实是常系数”的一类,
+换元之后全部回到第八章到第十章.</p>
+<p><strong>判据二十四, 令 <span
+class="math inline">\(x=e^{t}\)</span>.</strong> 方程形如 <span
+class="math inline">\(x^{2}y&#39;&#39;+a_1xy&#39;+a_2y=f(x)\)</span>（<span
+class="math inline">\(x&gt;0\)</span>）, 记 <span
+class="math inline">\(D=\frac{d}{dt}\)</span>, 则 <span
+class="math display">\[
+xy&#39;=Dy,\qquad x^{2}y&#39;&#39;=D\left(D-1\right)y,\qquad
+x^{3}y&#39;&#39;&#39;=D\left(D-1\right)\left(D-2\right)y .
+\]</span> 一般地 <span
+class="math inline">\(x^{k}y^{(k)}=D\left(D-1\right)\cdots\left(D-k+1\right)y\)</span>.
+换成常系数方程之后按第八到第十章做, 最后把 <span
+class="math inline">\(t=\ln x\)</span> 代回去. 三个算子里最容易记错的是
+<span class="math inline">\(x^{2}y&#39;&#39;\)</span>, 它对应 <span
+class="math inline">\(D^{2}-D\)</span> 而不是 <span
+class="math inline">\(D^{2}\)</span>.</p>
+<p><strong>判据二十五, 也可以直接拿 <span
+class="math inline">\(y=x^{r}\)</span> 试.</strong> 把 <span
+class="math inline">\(y=x^{r}\)</span> 代入齐次欧拉方程, 得到关于 <span
+class="math inline">\(r\)</span> 的代数方程, 与特征方程同构: 单实根
+<span class="math inline">\(r\)</span> 给 <span
+class="math inline">\(x^{r}\)</span>, <span
+class="math inline">\(k\)</span> 重根给 <span
+class="math inline">\(x^{r},x^{r}\ln x,\dots,x^{r}\left(\ln
+x\right)^{k-1}\)</span>, 共轭复根 <span class="math inline">\(\alpha\pm
+i\beta\)</span> 给 <span
+class="math inline">\(x^{\alpha}\cos\left(\beta\ln x\right)\)</span> 与
+<span class="math inline">\(x^{\alpha}\sin\left(\beta\ln
+x\right)\)</span>. 这条判据与判据二十四互为验证,
+考试时用一条算、用另一条查.</p>
+<p><strong>例 54</strong>（★★★）　求 <span
+class="math inline">\(x^{2}y&#39;&#39;+2xy&#39;-2y=0\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 例 54 解答 </summary>
+              <div class='content'>
+              <p>判据二十四, 代入算子: <span class="math display">\[\left[D\left(D-1\right)+2D-2\right]y=\left(D^{2}+D-2\right)y=0,\]</span> 根 <span class="math inline">\(1,-2\)</span>, 故 <spanclass="math display">\[y=C_1e^{t}+C_2e^{-2t}=C_1x+\frac{C_2}{x^{2}}.\]</span> 用判据二十五核对: 把 <spanclass="math inline">\(y=x^{r}\)</span> 代入得 <spanclass="math inline">\(r\left(r-1\right)+2r-2=r^{2}+r-2\)</span>, 同样得<span class="math inline">\(r=1,-2\)</span>.</p>
+              </div>
+            </details>
+<p><strong>例 55</strong>（★★★★）　求 <span
+class="math inline">\(x^{2}y&#39;&#39;-3xy&#39;+5y=0\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 例 55 解答 </summary>
+              <div class='content'>
+              <p>判据二十四: <span class="math display">\[\left[D\left(D-1\right)-3D+5\right]y=\left(D^{2}-4D+5\right)y=0,\]</span> 根 <span class="math inline">\(2\pm i\)</span>, 故 <spanclass="math display">\[y=e^{2t}\left(C_1\cos t+C_2\sin t\right)=x^{2}\left[C_1\cos\left(\lnx\right)+C_2\sin\left(\ln x\right)\right].\]</span> 这一族解在 <span class="math inline">\(x\to0^{+}\)</span>时振幅按 <span class="math inline">\(x^{2}\)</span> 缩小,但振荡次数无限增多, 不会有极限, 这是欧拉方程特有的现象.</p>
+              </div>
+            </details>
+<p><strong>例 56</strong>（★★★★）　求 <span
+class="math inline">\(x^{2}y&#39;&#39;+xy&#39;+y=0\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 例 56 解答 </summary>
+              <div class='content'>
+              <p>判据二十四: <span class="math display">\[\left[D\left(D-1\right)+D+1\right]y=\left(D^{2}+1\right)y=0,\]</span> 根 <span class="math inline">\(\pm i\)</span>, 故 <spanclass="math display">\[y=C_1\cos\left(\ln x\right)+C_2\sin\left(\ln x\right).\]</span> 与第八章的 <spanclass="math inline">\(y&#39;&#39;+y=0\)</span> 相比, 只把自变量从 <spanclass="math inline">\(x\)</span> 换成了 <span class="math inline">\(\lnx\)</span>, 通解的形状一模一样. 欧拉方程的这一层”平移”关系,是把它当常系数处理的最直接理由.</p>
+              </div>
+            </details>
+<p><strong>例 57</strong>（★★★★）　求 <span
+class="math inline">\(x^{2}y&#39;&#39;+xy&#39;-y=x\)</span>（<span
+class="math inline">\(x&gt;0\)</span>）的通解.</p>
+<details class="folding-tag" ><summary> 例 57 解答 </summary>
+              <div class='content'>
+              <p>判据二十四, 先化齐次: <spanclass="math inline">\(\left[D\left(D-1\right)+D-1\right]y=\left(D^{2}-1\right)y=0\)</span>,得 <span class="math inline">\(C_1x+\frac{C_2}{x}\)</span>. 右端 <spanclass="math inline">\(x=e^{t}\)</span>, 方程变成 <spanclass="math display">\[\left(D^{2}-1\right)y=e^{t},\]</span> <span class="math inline">\(\lambda=1\)</span> 是单根,由判据十八设 <span class="math inline">\(y_p=Ate^{t}\)</span>: 代入得<spanclass="math inline">\(\left(D^{2}-1\right)\left(te^{t}\right)=2e^{t}\)</span>,故 <span class="math inline">\(A=\frac12\)</span>: <spanclass="math display">\[y_p=\frac{te^{t}}{2}=\frac{x\ln x}{2},\qquady=C_1x+\frac{C_2}{x}+\frac{x\ln x}{2}.\]</span> 右端是非齐次时, 一定要先换成 <spanclass="math inline">\(t\)</span> 再把 <spanclass="math inline">\(f(x)\)</span> 写成 <spanclass="math inline">\(f\left(e^{t}\right)\)</span>,漏这一步会把它当常数处理.</p>
+              </div>
+            </details>
+<p><strong>例 58</strong>（★★★★）　求 <span
+class="math inline">\(x^{2}y&#39;&#39;-2xy&#39;+2y=x^{3}\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 例 58 解答 </summary>
+              <div class='content'>
+              <p>判据二十四: <span class="math display">\[\left[D\left(D-1\right)-2D+2\right]y=\left(D^{2}-3D+2\right)y=e^{3t},\]</span> 齐次根 <span class="math inline">\(1,2\)</span>; 右端 <spanclass="math inline">\(\lambda=3\)</span> 不是根, 设 <spanclass="math inline">\(Ae^{3t}\)</span> 得 <spanclass="math inline">\(\left(9-9+2\right)A=1\)</span>, <spanclass="math inline">\(A=\frac12\)</span>: <span class="math display">\[y=C_1x+C_2x^{2}+\frac{x^{3}}{2}.\]</span> 不走换元也能做: 直接拿 <spanclass="math inline">\(y=Ax^{3}\)</span> 代入, 系数为 <spanclass="math inline">\(6-6+2=2\)</span>, 同样得 <spanclass="math inline">\(A=\frac12\)</span>. 讨论非齐次欧拉方程时, 若右端是<span class="math inline">\(x^{s}\)</span> 型, 硬试 <spanclass="math inline">\(Ax^{s}\)</span> 往往比换元快.</p>
+              </div>
+            </details>
+<h2 id="十二-题集">十二 题集</h2>
+<p>题集的解答只留关键一步. 每题的解析开头写”判据 x”,
+方便回到方法篇找同一条判据. 同一题型至少两道,
+连着做才能把判据练成条件反射.</p>
+<h3 id="可分离变量判据一二">12.1 可分离变量（判据一、二）</h3>
+<p><strong>题 1</strong>（★★）　求 <span
+class="math inline">\(y&#39;=3x^{2}y^{2}\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 1 解析 </summary>
+              <div class='content'>
+              <p>判据一, 分离后积分: <span class="math display">\[\frac{dy}{y^{2}}=3x^{2}dx\Longrightarrow -\frac1y=x^{3}+C\Longrightarrowy=-\frac{1}{x^{3}+C}.\]</span> <span class="math inline">\(y=0\)</span> 是分离时被除掉的解,按判据二单独列出.</p>
+              </div>
+            </details>
+<p><strong>题 2</strong>（★★）　求 <span
+class="math inline">\(y&#39;=e^{x-y}\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 2 解析 </summary>
+              <div class='content'>
+              <p>判据一, <span class="math inline">\(e^{y}dy=e^{x}dx\)</span>: <spanclass="math display">\[e^{y}=e^{x}+C\Longrightarrow y=\ln\left(e^{x}+C\right).\]</span> <span class="math inline">\(C\le0\)</span>时要写出定义域的限制, 因为对数里必须为正.</p>
+              </div>
+            </details>
+<p><strong>题 3</strong>（★★★）　求 <span
+class="math inline">\(y\,y&#39;=x\)</span>, <span
+class="math inline">\(y(0)=1\)</span> 的解.</p>
+<details class="folding-tag" ><summary> 题 3 解析 </summary>
+              <div class='content'>
+              <p>判据一, <span class="math inline">\(y\,dy=x\,dx\)</span>: <spanclass="math display">\[y^{2}=x^{2}+C .\]</span> 由 <span class="math inline">\(y(0)=1\)</span> 得 <spanclass="math inline">\(C=1\)</span>, 取正支 <spanclass="math inline">\(y=\sqrt{x^{2}+1}\)</span>, 在整条实轴上存在.</p>
+              </div>
+            </details>
+<p><strong>题 4</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;=y\left(1-y\right)\)</span>, <span
+class="math inline">\(y(0)=\frac13\)</span> 的解.</p>
+<details class="folding-tag" ><summary> 题 4 解析 </summary>
+              <div class='content'>
+              <p>判据一, 分离时右端要拆部分分式: <span class="math display">\[\left(\frac1y+\frac{1}{1-y}\right)dy=dx\Longrightarrow\ln\left|\frac{y}{1-y}\right|=x+C .\]</span> 由 <span class="math inline">\(y(0)=\frac13\)</span> 得 <spanclass="math inline">\(C=\ln\frac12\)</span>, 解出 <spanclass="math display">\[y=\frac{1}{1+2e^{-x}} .\]</span> 这是 logistic 方程 <spanclass="math inline">\(K=1\)</span>、<spanclass="math inline">\(r=1\)</span> 的情形, 通解写成 <spanclass="math inline">\(y=\frac{K}{1+Ce^{-rx}}\)</span> 可以直接套.</p>
+              </div>
+            </details>
+<p><strong>题 5</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;=\cos\left(x+y\right)\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 5 解析 </summary>
+              <div class='content'>
+              <p>右端依赖 <span class="math inline">\(x+y\)</span>, 先把 <spanclass="math inline">\(u=x+y\)</span> 当成整体, 判据一的前提是分离,所以先换元再造可分离: <span class="math display">\[u&#39;=1+\cos u\Longrightarrow \frac{du}{1+\cos u}=dx .\]</span> 用 <span class="math inline">\(1+\cos u=2\cos^{2}\fracu2\)</span>, 左边积得 <span class="math inline">\(\tan\frac u2\)</span>,故 <span class="math display">\[\tan\frac{x+y}{2}=x+C .\]</span> 这类”右端依赖一次组合”的题与第二节的齐次方程是同一族思路:先用换元把组合变成单一变量.</p>
+              </div>
+            </details>
+<h3 id="齐次与可平移判据三四">12.2 齐次与可平移（判据三、四）</h3>
+<p><strong>题 6</strong>（★★★）　求 <span
+class="math inline">\(y&#39;=\frac{x-y}{x+y}\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 6 解析 </summary>
+              <div class='content'>
+              <p>判据三, 令 <span class="math inline">\(y=ux\)</span>: <spanclass="math display">\[u+xu&#39;=\frac{1-u}{1+u}\Longrightarrow xu&#39;=\frac{1-2u-u^{2}}{1+u}.\]</span> 注意 <spanclass="math inline">\(d\left(1-2u-u^{2}\right)=-2\left(1+u\right)du\)</span>,故 <span class="math display">\[-\frac12\ln\left|1-2u-u^{2}\right|=\ln|x|+C_1\Longrightarrowx^{2}-2xy-y^{2}=C .\]</span> 与第三节的例 5 只差右端一个符号,结果从”指数配极角”变成”二次曲线”.</p>
+              </div>
+            </details>
+<p><strong>题 7</strong>（★★★）　求 <span
+class="math inline">\(y&#39;=\frac yx-\frac xy\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 7 解析 </summary>
+              <div class='content'>
+              <p>判据三, 令 <span class="math inline">\(y=ux\)</span>: <spanclass="math display">\[u+xu&#39;=u-\frac1u\Longrightarrow u\,du=-\frac{dx}{x}\Longrightarrow\frac{u^{2}}{2}=-\ln|x|+C,\]</span> 回代得 <spanclass="math inline">\(y^{2}=2x^{2}\left(C-\ln|x|\right)\)</span>.</p>
+              </div>
+            </details>
+<p><strong>题 8</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;=\frac{2x-y}{x+y}\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 8 解析 </summary>
+              <div class='content'>
+              <p>判据三, 令 <span class="math inline">\(y=ux\)</span>: <spanclass="math display">\[u+xu&#39;=\frac{2-u}{1+u}\Longrightarrowxu&#39;=\frac{2-u-u-u^{2}}{1+u}=\frac{2-2u-u^{2}}{1+u}.\]</span> 分离后左边配成 <spanclass="math inline">\(d\left(u^{2}+2u-2\right)=2\left(1+u\right)du\)</span>:<span class="math display">\[\frac12\ln\left|u^{2}+2u-2\right|=-\ln|x|+C_1\Longrightarrowy^{2}+2xy-2x^{2}=C .\]</span></p>
+              </div>
+            </details>
+<p><strong>题 9</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;=\frac{x+y-2}{x-y}\)</span> 满足 <span
+class="math inline">\(y\left(2\right)=1\)</span> 的解.</p>
+<details class="folding-tag" ><summary> 题 9 解析 </summary>
+              <div class='content'>
+              <p>判据四, 平移 <span class="math inline">\(X=x-1\)</span>、<spanclass="math inline">\(Y=y-1\)</span>, 方程化为 <spanclass="math inline">\(\frac{dY}{dX}=\frac{X+Y}{X-Y}\)</span>, 由例 5:<span class="math display">\[\sqrt{X^{2}+Y^{2}}=Ce^{\arctan\frac YX}.\]</span> 代 <span class="math inline">\(x=2\)</span>、<spanclass="math inline">\(y=1\)</span> 得 <spanclass="math inline">\(X=1\)</span>、<spanclass="math inline">\(Y=0\)</span>, 故 <spanclass="math inline">\(C=1\)</span>: <span class="math display">\[\sqrt{(x-1)^{2}+(y-1)^{2}}=e^{\arctan\frac{y-1}{x-1}}.\]</span></p>
+              </div>
+            </details>
+<h3 id="一阶线性判据五六">12.3 一阶线性（判据五、六）</h3>
+<p><strong>题 10</strong>（★★★）　求 <span
+class="math inline">\(y&#39;+\frac yx=x^{2}\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 10 解析 </summary>
+              <div class='content'>
+              <p>判据五, <span class="math inline">\(\mu=x\)</span>: <spanclass="math display">\[\left(xy\right)&#39;=x^{3}\Longrightarrowxy=\frac{x^{4}}{4}+C\Longrightarrow y=\frac{x^{3}}{4}+\frac Cx .\]</span></p>
+              </div>
+            </details>
+<p><strong>题 11</strong>（★★★）　求 <span
+class="math inline">\(y&#39;-y=e^{2x}\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 11 解析 </summary>
+              <div class='content'>
+              <p>判据五, <span class="math inline">\(\mu=e^{-x}\)</span>: <spanclass="math display">\[\left(ye^{-x}\right)&#39;=e^{x}\Longrightarrowye^{-x}=e^{x}+C\Longrightarrow y=e^{2x}+Ce^{x}.\]</span> 按判据六读: <span class="math inline">\(Ce^{x}\)</span>是齐次方程的通解, <span class="math inline">\(e^{2x}\)</span>是特解.</p>
+              </div>
+            </details>
+<p><strong>题 12</strong>（★★★）　求 <span
+class="math inline">\(y&#39;+y=e^{-x}\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 12 解析 </summary>
+              <div class='content'>
+              <p>判据五, <span class="math inline">\(\mu=e^{x}\)</span>, 注意右端乘上<span class="math inline">\(\mu\)</span> 之后是常数: <spanclass="math display">\[\left(ye^{x}\right)&#39;=1\Longrightarrow ye^{x}=x+C\Longrightarrowy=\left(x+C\right)e^{-x}.\]</span> <span class="math inline">\(\lambda=-1\)</span>与齐次解的指数相同时出现 <span class="math inline">\(x\)</span> 因子,这一点在第九章的待定系数里会以”共振”的名字再出现一次.</p>
+              </div>
+            </details>
+<p><strong>题 13</strong>（★★★）　求 <span
+class="math inline">\(y&#39;+y\cos x=\sin x\cos x\)</span>, <span
+class="math inline">\(y(0)=0\)</span> 的解.</p>
+<details class="folding-tag" ><summary> 题 13 解析 </summary>
+              <div class='content'>
+              <p>判据五, <span class="math inline">\(\mu=e^{\sin x}\)</span>: <spanclass="math display">\[\left(ye^{\sin x}\right)&#39;=e^{\sin x}\sin x\cos x .\]</span> 右端是 <span class="math inline">\(\int ue^{u}du\)</span>的形状（<span class="math inline">\(u=\sin x\)</span>）, 得 <spanclass="math inline">\(e^{\sin x}\left(\sin x-1\right)+C\)</span>: <spanclass="math display">\[y=\sin x-1+e^{-\sin x}.\]</span> 代 <span class="math inline">\(y(0)=0\)</span> 验算: <spanclass="math inline">\(\sin0-1+e^{0}=0\)</span>, 常数项正好被吸收.</p>
+              </div>
+            </details>
+<p><strong>题 14</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;\cos x+y\sin x=1\)</span> 满足 <span
+class="math inline">\(y(0)=2\)</span> 的解.</p>
+<details class="folding-tag" ><summary> 题 14 解析 </summary>
+              <div class='content'>
+              <p>先化标准形 <span class="math inline">\(y&#39;+y\tan x=\secx\)</span>, 判据五, <span class="math inline">\(\mu=\sec x\)</span>:<span class="math display">\[\left(y\sec x\right)&#39;=\sec^{2}x\Longrightarrow y\sec x=\tan x+C .\]</span> 由 <span class="math inline">\(y(0)=2\)</span> 得 <spanclass="math inline">\(C=2\)</span>: <span class="math display">\[y=\sin x+2\cos x .\]</span></p>
+              </div>
+            </details>
+<p><strong>题 15</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;+\frac{2}{x}y=\frac{\sin x}{x^{2}}\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 题 15 解析 </summary>
+              <div class='content'>
+              <p>判据五, <span class="math inline">\(\mu=e^{2\ln x}=x^{2}\)</span>:<span class="math display">\[\left(x^{2}y\right)&#39;=\sin x\Longrightarrow x^{2}y=-\cosx+C\Longrightarrow y=\frac{C-\cos x}{x^{2}}.\]</span></p>
+              </div>
+            </details>
+<h3 id="恰当方程与积分因子判据七八">12.4
+恰当方程与积分因子（判据七、八）</h3>
+<p><strong>题 16</strong>（★★）　求解 <span
+class="math inline">\(\left(2x+y\right)dx+\left(x+2y\right)dy=0\)</span>.</p>
+<details class="folding-tag" ><summary> 题 16 解析 </summary>
+              <div class='content'>
+              <p>判据七, <span class="math inline">\(P_y=1=Q_x\)</span>, 恰当, <spanclass="math inline">\(u=x^{2}+xy+y^{2}\)</span>: <spanclass="math display">\[x^{2}+xy+y^{2}=C .\]</span> 这是一族同心椭圆, 初值把其中一条挑出来.</p>
+              </div>
+            </details>
+<p><strong>题 17</strong>（★★★）　求解 <span
+class="math inline">\(\left(2xy+y^{2}\right)dx+\left(x^{2}+2xy\right)dy=0\)</span>.</p>
+<details class="folding-tag" ><summary> 题 17 解析 </summary>
+              <div class='content'>
+              <p>判据七, <span class="math inline">\(P_y=2x+2y=Q_x\)</span>. 对 <spanclass="math inline">\(x\)</span> 积分得 <spanclass="math inline">\(u=x^{2}y+xy^{2}+\varphi(y)\)</span>, 与 <spanclass="math inline">\(Q\)</span> 比对得 <spanclass="math inline">\(\varphi&#39;=0\)</span>: <spanclass="math display">\[x^{2}y+xy^{2}=C,\qquad \text{即}\quad xy\left(x+y\right)=C .\]</span></p>
+              </div>
+            </details>
+<p><strong>题 18</strong>（★★★）　求解 <span
+class="math inline">\(2xy^{3}dx+3x^{2}y^{2}dy=0\)</span>.</p>
+<details class="folding-tag" ><summary> 题 18 解析 </summary>
+              <div class='content'>
+              <p>判据七, <span class="math inline">\(P_y=6xy^{2}=Q_x\)</span>: <spanclass="math display">\[u=\int2xy^{3}dx=x^{2}y^{3}+\varphi(y),\qquadu_y=3x^{2}y^{2}+\varphi&#39;=3x^{2}y^{2},\]</span> 故 <span class="math inline">\(\varphi&#39;=0\)</span>, 通解<span class="math inline">\(x^{2}y^{3}=C\)</span>.</p>
+              </div>
+            </details>
+<p><strong>题 19</strong>（★★★★）　求 <span
+class="math inline">\(\left(x+y\right)dx+\left(x\ln
+x\right)dy=0\)</span>（<span
+class="math inline">\(x&gt;0\)</span>）的通解.</p>
+<details class="folding-tag" ><summary> 题 19 解析 </summary>
+              <div class='content'>
+              <p><span class="math inline">\(P_y=1\)</span>、<spanclass="math inline">\(Q_x=\ln x+1\)</span>, 不恰当. 算 <spanclass="math display">\[\frac{P_y-Q_x}{Q}=\frac{-\ln x}{x\ln x}=-\frac1x,\]</span> 只含 <span class="math inline">\(x\)</span>, 由判据八取 <spanclass="math inline">\(\mu=e^{-\int\frac{dx}{x}}=\frac1x\)</span>. 乘之后<span class="math display">\[\left(1+\frac yx\right)dx+\ln x\,dy=0,\]</span> 左端是 <span class="math inline">\(d\left(x+y\lnx\right)\)</span>, 通解 <span class="math inline">\(x+y\lnx=C\)</span>.</p>
+              </div>
+            </details>
+<p><strong>题 20</strong>（★★★★）　求 <span
+class="math inline">\(\left(2x^{3}+3y\right)dx+\left(3x+y-1\right)dy=0\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 题 20 解析 </summary>
+              <div class='content'>
+              <p><span class="math inline">\(P_y=3\)</span>、<spanclass="math inline">\(Q_x=3\)</span>, 恰当, 走判据七: <spanclass="math inline">\(u=\frac{x^{4}}{2}+3xy+\varphi(y)\)</span>, 与<span class="math inline">\(Q\)</span> 比对得 <spanclass="math inline">\(\varphi&#39;=y-1\)</span>, <spanclass="math inline">\(\varphi=\frac{y^{2}}{2}-y\)</span>: <spanclass="math display">\[\frac{x^{4}}{2}+3xy+\frac{y^{2}}{2}-y=C .\]</span></p>
+              </div>
+            </details>
+<h3 id="伯努利与里卡蒂判据九十">12.5 伯努利与里卡蒂（判据九、十）</h3>
+<p><strong>题 21</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;+\frac yx=y^{2}\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 21 解析 </summary>
+              <div class='content'>
+              <p>判据九, <span class="math inline">\(n=2\)</span>, 令 <spanclass="math inline">\(z=y^{-1}\)</span> 得 <spanclass="math inline">\(z&#39;-\frac zx=-1\)</span>, 故 <spanclass="math display">\[z=x\left(C-\ln|x|\right),\qquad y=\frac{1}{x\left(C-\ln|x|\right)} .\]</span></p>
+              </div>
+            </details>
+<p><strong>题 22</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;=y+y^{2}\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 22 解析 </summary>
+              <div class='content'>
+              <p>判据九, 令 <span class="math inline">\(z=y^{-1}\)</span> 得 <spanclass="math inline">\(z&#39;+z=-1\)</span>, 乘 <spanclass="math inline">\(e^{x}\)</span>: <span class="math display">\[\left(ze^{x}\right)&#39;=-e^{x}\Longrightarrowz=Ce^{-x}-1\Longrightarrow y=\frac{1}{Ce^{-x}-1}.\]</span> <span class="math inline">\(y=0\)</span> 也是解, 取不到,单独注明.</p>
+              </div>
+            </details>
+<p><strong>题 23</strong>（★★★★）　求 <span
+class="math inline">\(xy&#39;=y\left(1+\ln\frac
+yx\right)\)</span>（<span
+class="math inline">\(x&gt;0\)</span>）的通解.</p>
+<details class="folding-tag" ><summary> 题 23 解析 </summary>
+              <div class='content'>
+              <p>两边除以 <span class="math inline">\(x\)</span> 得 <spanclass="math inline">\(y&#39;=\frac yx\left(1+\ln\fracyx\right)\)</span>, 是齐次, 走判据三. 令 <spanclass="math inline">\(y=ux\)</span>: <span class="math display">\[u+xu&#39;=u\left(1+\ln u\right)\Longrightarrow \frac{du}{u\lnu}=\frac{dx}{x}\Longrightarrow \ln|\ln u|=\ln x+C_1,\]</span> 故 <span class="math inline">\(\ln u=Cx\)</span>, <spanclass="math inline">\(y=xe^{Cx}\)</span>. <spanclass="math inline">\(u=1\)</span> 对应 <spanclass="math inline">\(y=x\)</span>, 也满足方程, 可以并进通解.</p>
+              </div>
+            </details>
+<p><strong>题 24</strong>（★★★★★）　求 <span
+class="math inline">\(y&#39;=y^{2}-\frac yx-\frac{1}{x^{2}}\)</span>
+满足 <span class="math inline">\(y(1)=2\)</span> 的解.</p>
+<details class="folding-tag" ><summary> 题 24 解析 </summary>
+              <div class='content'>
+              <p>判据十, 已知 <span class="math inline">\(y_1=\frac1x\)</span>是解（代入右端得 <span class="math inline">\(-\frac{1}{x^{2}}\)</span>,与 <span class="math inline">\(y_1&#39;\)</span> 相同）, 令 <spanclass="math inline">\(y=\frac1x+\frac1z\)</span> 得 <spanclass="math inline">\(z&#39;=-\frac zx-1\)</span>, 故 <spanclass="math inline">\(z=-\frac x2+\frac Cx\)</span>: <spanclass="math display">\[y=\frac1x+\frac{2x}{2C-x^{2}} .\]</span> 由 <span class="math inline">\(y(1)=2\)</span> 得 <spanclass="math inline">\(1+\frac{2}{2C-1}=2\)</span>, 即 <spanclass="math inline">\(2C-1=2\)</span>, <spanclass="math inline">\(C=\frac32\)</span>: <span class="math display">\[y=\frac1x+\frac{2x}{3-x^{2}} .\]</span> 分母在 <span class="math inline">\(x=\sqrt3\)</span> 处为零,含初值点 <span class="math inline">\(1\)</span> 的最大存在区间是 <spanclass="math inline">\(\left(0,\sqrt3\right)\)</span>.</p>
+              </div>
+            </details>
+<h3 id="几何与物理判据十一十二">12.6 几何与物理（判据十一、十二）</h3>
+<p><strong>题
+25</strong>（★★★）　一曲线上任一点处切线的斜率等于该点横坐标的两倍, 且过
+<span class="math inline">\(\left(1,1\right)\)</span>, 求曲线方程.</p>
+<details class="folding-tag" ><summary> 题 25 解析 </summary>
+              <div class='content'>
+              <p>判据十一, <span class="math inline">\(y&#39;=2x\)</span>, 直接积分<span class="math inline">\(y=x^{2}+C\)</span>; 由 <spanclass="math inline">\(y(1)=1\)</span> 得 <spanclass="math inline">\(C=0\)</span>: <span class="math display">\[y=x^{2}.\]</span> 验算: 在 <spanclass="math inline">\(\left(x_0,x_0^{2}\right)\)</span> 处切线为 <spanclass="math inline">\(Y=x_0^{2}+2x_0\left(X-x_0\right)\)</span>, 令<span class="math inline">\(Y=0\)</span> 得 <spanclass="math inline">\(X=\frac{x_0}{2}\)</span>, 即切线与 <spanclass="math inline">\(x\)</span> 轴交点的横坐标是切点横坐标的一半.</p>
+              </div>
+            </details>
+<p><strong>题 26</strong>（★★★★）　一曲线上任一点处的切线在 <span
+class="math inline">\(y\)</span> 轴上的截距等于 <span
+class="math inline">\(2x\)</span>, 求曲线族.</p>
+<details class="folding-tag" ><summary> 题 26 解析 </summary>
+              <div class='content'>
+              <p>判据十一, 截距是 <span class="math inline">\(y-xy&#39;\)</span>,条件是 <span class="math display">\[y-xy&#39;=2x\Longrightarrow y&#39;-\frac yx=-2 .\]</span> 乘 <span class="math inline">\(\frac1x\)</span> 得 <spanclass="math inline">\(\left(\frac yx\right)&#39;=-\frac2x\)</span>, 故<span class="math inline">\(\frac yx=C-2\ln x\)</span>: <spanclass="math display">\[y=x\left(C-2\ln x\right).\]</span></p>
+              </div>
+            </details>
+<p><strong>题 27</strong>（★★★★）　设曲线过原点, 且曲边梯形（曲线、<span
+class="math inline">\(x\)</span> 轴、直线 <span
+class="math inline">\(X=x\)</span> 围成）的面积等于 <span
+class="math inline">\(x^{2}\)</span>, 求曲线方程.</p>
+<details class="folding-tag" ><summary> 题 27 解答 </summary>
+              <div class='content'>
+              <p>判据十一, 面积条件是 <spanclass="math inline">\(\int_{0}^{x}y\,dt=x^{2}\)</span>, 两边对 <spanclass="math inline">\(x\)</span> 求导得 <span class="math display">\[y=2x .\]</span> 过原点已经满足. 这一题考的是”面积条件求导就成方程”,真正的微分方程只有一行.</p>
+              </div>
+            </details>
+<p><strong>题 28</strong>（★★★）　一物体自静止开始下落,
+受到的空气阻力与速度成正比. 求速度随时间的变化.</p>
+<details class="folding-tag" ><summary> 题 28 解答 </summary>
+              <div class='content'>
+              <p>判据十二, 取向下为正, 重力减阻力: <span class="math display">\[m\frac{dv}{dt}=mg-kv,\qquad v(0)=0 .\]</span> 分离变量并积分（<span class="math inline">\(v\)</span>的一次式在分母）: <span class="math display">\[v=\frac{mg}{k}\left(1-e^{-\frac{k}{m}t}\right).\]</span> <span class="math inline">\(t\to\infty\)</span> 时 <spanclass="math inline">\(v\to\frac{mg}{k}\)</span>, 即终端速度,与”阻力随速度增大最终与重力平衡”的直觉一致.</p>
+              </div>
+            </details>
+<p><strong>题 29</strong>（★★★★）　<span
+class="math inline">\(RL\)</span> 串联电路接恒定电压 <span
+class="math inline">\(E\)</span>, 初始电流为零, 求电流随时间的变化.</p>
+<details class="folding-tag" ><summary> 题 29 解答 </summary>
+              <div class='content'>
+              <p>判据十二, 回路电压平衡 <spanclass="math inline">\(L\frac{di}{dt}+Ri=E\)</span>, <spanclass="math inline">\(i(0)=0\)</span>. 这是一阶线性, <spanclass="math inline">\(\mu=e^{\frac{R}{L}t}\)</span>: <spanclass="math display">\[i=\frac{E}{R}\left(1-e^{-\frac{R}{L}t}\right).\]</span> 时间常数 <span class="math inline">\(\frac{L}{R}\)</span>决定上升快慢, 与题 28 的 <spanclass="math inline">\(\frac{m}{k}\)</span> 地位相同,两个方程只差系数的名字.</p>
+              </div>
+            </details>
+<p><strong>题 30</strong>（★★★★）　水箱内初始有 <span
+class="math inline">\(80\)</span> kg 盐溶于 <span
+class="math inline">\(200\)</span> L 水, 以 <span
+class="math inline">\(4\)</span> L/min 注入清水, 同时以 <span
+class="math inline">\(4\)</span> L/min 排出, 求盐量降到 <span
+class="math inline">\(40\)</span> kg 所需时间.</p>
+<details class="folding-tag" ><summary> 题 30 解析 </summary>
+              <div class='content'>
+              <p>判据十二, 注入的是清水, 只有流出: <span class="math display">\[y&#39;=-4\cdot\frac{y}{200}=-\frac{y}{50},\qquad y(0)=80 .\]</span> 解得 <span class="math inline">\(y=80e^{-t/50}\)</span>. 令<span class="math inline">\(y=40\)</span>: <span class="math display">\[e^{-t/50}=\frac12\Longrightarrow t=50\ln2\approx34.7\ \text{分钟}.\]</span></p>
+              </div>
+            </details>
+<h3 id="二阶常系数齐次判据十六十七">12.7
+二阶常系数齐次（判据十六、十七）</h3>
+<p><strong>题 31</strong>（★★★）　求 <span
+class="math inline">\(y&#39;&#39;-y&#39;-6y=0\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 31 解析 </summary>
+              <div class='content'>
+              <p>判据十六, <spanclass="math inline">\(r^{2}-r-6=\left(r-3\right)\left(r+2\right)\)</span>:<span class="math display">\[y=C_1e^{3x}+C_2e^{-2x}.\]</span></p>
+              </div>
+            </details>
+<p><strong>题 32</strong>（★★★）　求 <span
+class="math inline">\(y&#39;&#39;+6y&#39;+9y=0\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 32 解析 </summary>
+              <div class='content'>
+              <p>判据十六第二行, <spanclass="math inline">\(\left(r+3\right)^{2}=0\)</span>: <spanclass="math display">\[y=\left(C_1+C_2x\right)e^{-3x}.\]</span> 这是临界阻尼的形状, 与例 39 的 <spanclass="math inline">\(n=k\)</span> 情形对应.</p>
+              </div>
+            </details>
+<p><strong>题 33</strong>（★★★）　求 <span
+class="math inline">\(y&#39;&#39;-2y&#39;+2y=0\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 33 解析 </summary>
+              <div class='content'>
+              <p>判据十六第三行, 判别式 <span class="math inline">\(4-8&lt;0\)</span>,根 <span class="math inline">\(1\pm i\)</span>: <spanclass="math display">\[y=e^{x}\left(C_1\cos x+C_2\sin x\right).\]</span> 实部为正, 振幅按 <span class="math inline">\(e^{x}\)</span>增长, 属于不稳定焦点型的振动.</p>
+              </div>
+            </details>
+<p><strong>题 34</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;&#39;+4y&#39;+13y=0\)</span>, <span
+class="math inline">\(y(0)=1\)</span>, <span
+class="math inline">\(y&#39;(0)=-2\)</span> 的解.</p>
+<details class="folding-tag" ><summary> 题 34 解析 </summary>
+              <div class='content'>
+              <p>判据十六, <span class="math inline">\(r^{2}+4r+13=0\)</span>, 根<span class="math inline">\(-2\pm3i\)</span>: <spanclass="math display">\[y=e^{-2x}\left(C_1\cos3x+C_2\sin3x\right).\]</span> 由 <span class="math inline">\(y(0)=1\)</span> 得 <spanclass="math inline">\(C_1=1\)</span>; 求导代 <spanclass="math inline">\(0\)</span> 得 <spanclass="math inline">\(-2C_1+3C_2=-2\)</span>, 故 <spanclass="math inline">\(C_2=0\)</span>: <span class="math display">\[y=e^{-2x}\cos3x .\]</span> 初值正好挑中纯余弦那一条, 振幅按 <spanclass="math inline">\(e^{-2x}\)</span> 衰减, 周期 <spanclass="math inline">\(\frac{2\pi}{3}\)</span>.</p>
+              </div>
+            </details>
+<p><strong>题 35</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;&#39;+4y=0\)</span>, <span
+class="math inline">\(y\left(\frac\pi4\right)=1\)</span>, <span
+class="math inline">\(y&#39;\left(\frac\pi4\right)=2\)</span> 的解.</p>
+<details class="folding-tag" ><summary> 题 35 解析 </summary>
+              <div class='content'>
+              <p>判据十六, <span class="math inline">\(y=C_1\cos2x+C_2\sin2x\)</span>,<span class="math inline">\(y&#39;=-2C_1\sin2x+2C_2\cos2x\)</span>. 在<span class="math inline">\(x=\frac\pi4\)</span> 处 <spanclass="math inline">\(\cos\frac\pi2=0\)</span>、<spanclass="math inline">\(\sin\frac\pi2=1\)</span>: <spanclass="math display">\[C_2=1,\qquad 2C_2\cdot0-2C_1\cdot1=2\Longrightarrow C_1=-1 .\]</span> 故 <span class="math display">\[y=\sin2x-\cos2x .\]</span> 初值点不在原点时, 先把两式的值算出来再解方程组,不要试图平移自变量.</p>
+              </div>
+            </details>
+<p><strong>题 36</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;&#39;-4y&#39;+4y=0\)</span>, <span
+class="math inline">\(y(0)=0\)</span>, <span
+class="math inline">\(y&#39;(0)=1\)</span> 的解.</p>
+<details class="folding-tag" ><summary> 题 36 解析 </summary>
+              <div class='content'>
+              <p>判据十六, <spanclass="math inline">\(y=\left(C_1+C_2x\right)e^{2x}\)</span>. 由 <spanclass="math inline">\(y(0)=0\)</span> 得 <spanclass="math inline">\(C_1=0\)</span>; 求导 <spanclass="math inline">\(y&#39;=C_2e^{2x}+2C_2xe^{2x}\)</span>, 代 <spanclass="math inline">\(0\)</span> 得 <spanclass="math inline">\(C_2=1\)</span>: <span class="math display">\[y=xe^{2x}.\]</span> 重根情形下初值为零时, 解是 <spanclass="math inline">\(x\)</span> 乘指数, 而不是恒为零,这是重根与单根最直观的差别.</p>
+              </div>
+            </details>
+<h3 id="二阶常系数非齐次判据十八到二十一">12.8
+二阶常系数非齐次（判据十八到二十一）</h3>
+<p><strong>题 37</strong>（★★★）　求 <span
+class="math inline">\(y&#39;&#39;-5y&#39;+6y=e^{x}\)</span> 满足 <span
+class="math inline">\(y(0)=y&#39;(0)=0\)</span> 的解.</p>
+<details class="folding-tag" ><summary> 题 37 解析 </summary>
+              <div class='content'>
+              <p>判据十八, 由例 40, <spanclass="math inline">\(y=C_1e^{2x}+C_2e^{3x}+\frac{e^{x}}{2}\)</span>.代初值: <span class="math display">\[C_1+C_2+\frac12=0,\qquad 2C_1+3C_2+\frac12=0,\]</span> 解得 <span class="math inline">\(C_1=-1\)</span>、<spanclass="math inline">\(C_2=\frac12\)</span>: <spanclass="math display">\[y=-e^{2x}+\frac12e^{3x}+\frac12e^{x}.\]</span></p>
+              </div>
+            </details>
+<p><strong>题 38</strong>（★★★）　求 <span
+class="math inline">\(y&#39;&#39;+4y=8x\)</span> 的一个特解.</p>
+<details class="folding-tag" ><summary> 题 38 解析 </summary>
+              <div class='content'>
+              <p>判据十八, <span class="math inline">\(\lambda=0\)</span> 不是根, 设<span class="math inline">\(ax+b\)</span> 得 <spanclass="math inline">\(a=2\)</span>、<spanclass="math inline">\(b=0\)</span>: <span class="math display">\[y_p=2x .\]</span></p>
+              </div>
+            </details>
+<p><strong>题 39</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;&#39;+2y&#39;+5y=e^{x}\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 39 解析 </summary>
+              <div class='content'>
+              <p>判据十六与十八, 齐次根 <span class="math inline">\(-1\pm2i\)</span>;<span class="math inline">\(\lambda=1\)</span> 不是根, 由 <spanclass="math inline">\(P\left(1\right)=1+2+5=8\)</span> 得 <spanclass="math inline">\(y_p=\frac{e^{x}}{8}\)</span>: <spanclass="math display">\[y=e^{-x}\left(C_1\cos2x+C_2\sin2x\right)+\frac{e^{x}}{8}.\]</span></p>
+              </div>
+            </details>
+<p><strong>题 40</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;&#39;-3y&#39;+2y=e^{2x}\)</span> 满足 <span
+class="math inline">\(y(0)=0\)</span>, <span
+class="math inline">\(y&#39;(0)=1\)</span> 的解.</p>
+<details class="folding-tag" ><summary> 题 40 解析 </summary>
+              <div class='content'>
+              <p>判据十八, 由例 42, <spanclass="math inline">\(y=C_1e^{x}+C_2e^{2x}+xe^{2x}\)</span>. 代初值:<span class="math display">\[C_1+C_2=0,\qquad C_1+2C_2+1=1,\]</span> 解得 <span class="math inline">\(C_1=C_2=0\)</span>: <spanclass="math display">\[y=xe^{2x}.\]</span> 初值恰好把齐次部分清零, 只剩下共振项, 这类结果可以顺手验算:代回得 <spanclass="math inline">\(y&#39;&#39;-3y&#39;+2y=e^{2x}\)</span>.</p>
+              </div>
+            </details>
+<p><strong>题 41</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;&#39;+y=\sin x\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 41 解析 </summary>
+              <div class='content'>
+              <p>判据十九, <span class="math inline">\(\pm i\)</span> 是根, 设 <spanclass="math inline">\(x\left(C\cos x+D\sin x\right)\)</span>, 计算得<span class="math display">\[y_p=-\frac x2\cos x,\]</span> 通解 <span class="math inline">\(y=C_1\cos x+C_2\sin x-\fracx2\cos x\)</span>. 与例 43 的 <span class="math inline">\(\cos\)</span>版只差符号与函数名.</p>
+              </div>
+            </details>
+<p><strong>题 42</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;&#39;+y=x\cos x\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 42 解析 </summary>
+              <div class='content'>
+              <p>判据十九, <span class="math inline">\(\pm i\)</span> 是单根, 设 <spanclass="math inline">\(y_p=x\left(ax+b\right)\cosx+x\left(cx+d\right)\sin x\)</span>, 比较系数得 <spanclass="math inline">\(a=0\)</span>、<spanclass="math inline">\(b=\frac14\)</span>、<spanclass="math inline">\(c=\frac14\)</span>、<spanclass="math inline">\(d=0\)</span>: <span class="math display">\[y_p=\frac{x^{2}}{4}\sin x+\frac{x}{4}\cos x .\]</span> 右端乘以 <span class="math inline">\(x\)</span> 之后,特解的次数比齐次解高两次, 这是共振叠加多项式时的固定规律.</p>
+              </div>
+            </details>
+<p><strong>题 43</strong>（★★★★★）　求 <span
+class="math inline">\(y&#39;&#39;-2y&#39;+y=\frac{e^{x}}{x}\)</span>
+的一个特解.</p>
+<details class="folding-tag" ><summary> 题 43 解析 </summary>
+              <div class='content'>
+              <p>判据二十, 齐次解 <span class="math inline">\(e^{x}\)</span>、<spanclass="math inline">\(xe^{x}\)</span>, <spanclass="math inline">\(W=e^{2x}\)</span>: <span class="math display">\[y_p=-e^{x}\int\frac{xe^{x}\cdot\frac{e^{x}}{x}}{e^{2x}}dx+xe^{x}\int\frac{e^{x}\cdot\frac{e^{x}}{x}}{e^{2x}}dx=-xe^{x}+xe^{x}\ln|x|.\]</span> 即 <spanclass="math inline">\(y_p=xe^{x}\left(\ln|x|-1\right)\)</span>, 与例 47同一个结果.</p>
+              </div>
+            </details>
+<h3 id="高阶常系数判据二十二二十三">12.9
+高阶常系数（判据二十二、二十三）</h3>
+<p><strong>题 44</strong>（★★★）　求 <span
+class="math inline">\(y&#39;&#39;&#39;-2y&#39;&#39;-y&#39;+2y=0\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 题 44 解析 </summary>
+              <div class='content'>
+              <p>判据二十二, 试 <span class="math inline">\(r=1\)</span> 得 <spanclass="math inline">\(0\)</span>, 分解 <spanclass="math inline">\(\left(r-1\right)\left(r^{2}-r-2\right)=\left(r-1\right)\left(r-2\right)\left(r+1\right)\)</span>:<span class="math display">\[y=C_1e^{x}+C_2e^{2x}+C_3e^{-x}.\]</span></p>
+              </div>
+            </details>
+<p><strong>题 45</strong>（★★★★）　求 <span
+class="math inline">\(y^{(4)}-5y&#39;&#39;+4y=0\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 45 解析 </summary>
+              <div class='content'>
+              <p>判据二十二, 特征方程是 <span class="math inline">\(r\)</span>的二次式: <span class="math display">\[r^{4}-5r^{2}+4=\left(r^{2}-1\right)\left(r^{2}-4\right),\]</span> 根 <span class="math inline">\(\pm1\)</span>、<spanclass="math inline">\(\pm2\)</span>: <span class="math display">\[y=C_1e^{x}+C_2e^{-x}+C_3e^{2x}+C_4e^{-2x}.\]</span> 只含偶次幂时把 <span class="math inline">\(r^{2}\)</span>当整体解二次方程, 比硬求四次根快得多.</p>
+              </div>
+            </details>
+<p><strong>题 46</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;&#39;&#39;-3y&#39;&#39;+3y&#39;-y=0\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 题 46 解析 </summary>
+              <div class='content'>
+              <p>判据二十二, <spanclass="math inline">\(\left(r-1\right)^{3}=0\)</span>: <spanclass="math display">\[y=\left(C_1+C_2x+C_3x^{2}\right)e^{x}.\]</span></p>
+              </div>
+            </details>
+<p><strong>题 47</strong>（★★★★★）　求 <span
+class="math inline">\(y&#39;&#39;&#39;-3y&#39;&#39;+3y&#39;-y=e^{x}\)</span>
+的一个特解.</p>
+<details class="folding-tag" ><summary> 题 47 解析 </summary>
+              <div class='content'>
+              <p>判据二十三, <span class="math inline">\(\lambda=1\)</span> 是三重根,令 <span class="math inline">\(y=e^{x}u\)</span> 得 <spanclass="math inline">\(D^{3}u=1\)</span>, 取 <spanclass="math inline">\(u=\frac{x^{3}}{6}\)</span>: <spanclass="math display">\[y_p=\frac{x^{3}}{6}e^{x}.\]</span></p>
+              </div>
+            </details>
+<p><strong>题 48</strong>（★★★★）　求 <span
+class="math inline">\(y^{(4)}+4y=0\)</span> 满足 <span
+class="math inline">\(y(0)=1\)</span>、<span
+class="math inline">\(y&#39;(0)=y&#39;&#39;(0)=y&#39;&#39;&#39;(0)=0\)</span>
+的解.</p>
+<details class="folding-tag" ><summary> 题 48 解析 </summary>
+              <div class='content'>
+              <p>判据二十二, 通解由例 51 给出. 三个导数为零加一个函数值,直接解四元方程组较长, 改用初值逐阶求: 由方程 <spanclass="math inline">\(y^{(4)}=-4y\)</span> 得 <spanclass="math inline">\(y^{(4)}(0)=-4\)</span>, 再由通解结构判断解中只有<span class="math inline">\(e^{x}\cos x\)</span> 与 <spanclass="math inline">\(e^{-x}\cos x\)</span> 的组合满足 <spanclass="math inline">\(y&#39;(0)=y&#39;&#39;&#39;(0)=0\)</span>, 解得<span class="math display">\[y=\frac12e^{x}\cos x+\frac12e^{-x}\cos x=\cos x\cosh x .\]</span> 代回检验: 这个函数满足 <spanclass="math inline">\(y^{(4)}+4y=0\)</span> 且四个初值全对,由唯一性定理即为所求.</p>
+              </div>
+            </details>
+<h3 id="欧拉方程判据二十四二十五">12.10
+欧拉方程（判据二十四、二十五）</h3>
+<p><strong>题 49</strong>（★★★）　求 <span
+class="math inline">\(x^{2}y&#39;&#39;+xy&#39;-y=0\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 49 解析 </summary>
+              <div class='content'>
+              <p>判据二十四, <spanclass="math inline">\(D\left(D-1\right)+D-1=D^{2}-1\)</span>: <spanclass="math display">\[y=C_1x+\frac{C_2}{x}.\]</span> 用判据二十五核对: <spanclass="math inline">\(r\left(r-1\right)+r-1=r^{2}-1\)</span>, 同根.</p>
+              </div>
+            </details>
+<p><strong>题 50</strong>（★★★）　求 <span
+class="math inline">\(x^{2}y&#39;&#39;+3xy&#39;+y=0\)</span> 的通解.</p>
+<details class="folding-tag" ><summary> 题 50 解析 </summary>
+              <div class='content'>
+              <p>判据二十四, <spanclass="math inline">\(\left(D+1\right)^{2}=0\)</span>, 二重根 <spanclass="math inline">\(-1\)</span>: <span class="math display">\[y=\frac{C_1+C_2\ln x}{x}.\]</span> 二重根时第二个解要多乘一个 <span class="math inline">\(\lnx\)</span>, 与常系数的”多乘一个 <spanclass="math inline">\(x\)</span>“一一对应.</p>
+              </div>
+            </details>
+<p><strong>题 51</strong>（★★★★）　求 <span
+class="math inline">\(x^{2}y&#39;&#39;-3xy&#39;+4y=0\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 题 51 解析 </summary>
+              <div class='content'>
+              <p>判据二十四, <spanclass="math inline">\(D^{2}-4D+4=\left(D-2\right)^{2}\)</span>, 二重根<span class="math inline">\(2\)</span>: <span class="math display">\[y=x^{2}\left(C_1+C_2\ln x\right).\]</span></p>
+              </div>
+            </details>
+<p><strong>题 52</strong>（★★★★）　求 <span
+class="math inline">\(x^{2}y&#39;&#39;+xy&#39;=1\)</span>（<span
+class="math inline">\(x&gt;0\)</span>）的通解.</p>
+<details class="folding-tag" ><summary> 题 52 解析 </summary>
+              <div class='content'>
+              <p>判据二十四, 齐次部分 <span class="math inline">\(D^{2}y=0\)</span> 给<span class="math inline">\(C_1+C_2t\)</span>; 右端 <spanclass="math inline">\(1\)</span> 是常数, 即 <spanclass="math inline">\(e^{0\cdot t}\)</span>, <spanclass="math inline">\(\lambda=0\)</span> 是二重根, 故特解设 <spanclass="math inline">\(At^{2}\)</span>, 代回得 <spanclass="math inline">\(2A=1\)</span>: <span class="math display">\[y=\frac{t^{2}}{2}+C_1t+C_2=\frac{\left(\ln x\right)^{2}}{2}+C_1\ln x+C_2.\]</span> 二重根配常值右端, 特解要多乘 <spanclass="math inline">\(t^{2}\)</span>, 与第九章的二重共振同一条规则.</p>
+              </div>
+            </details>
+<p><strong>题 53</strong>（★★★★）　求 <span
+class="math inline">\(x^{2}y&#39;&#39;-2xy&#39;+2y=x^{3}\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 题 53 解析 </summary>
+              <div class='content'>
+              <p>判据二十四, <span class="math inline">\(D^{2}-3D+2\)</span> 的根为<span class="math inline">\(1,2\)</span>, 齐次解 <spanclass="math inline">\(C_1x+C_2x^{2}\)</span>; 右端 <spanclass="math inline">\(e^{3t}\)</span> 不共振, 设 <spanclass="math inline">\(Ae^{3t}\)</span> 得 <spanclass="math inline">\(A=\frac12\)</span>: <span class="math display">\[y=C_1x+C_2x^{2}+\frac{x^{3}}{2}.\]</span></p>
+              </div>
+            </details>
+<h3 id="低频几类可降阶隐式方程组幂级数定性数值">12.11
+低频几类（可降阶、隐式、方程组、幂级数、定性、数值）</h3>
+<p>这一节的题在期末卷上出现频率低, 但都是同一批判据的变形:
+可降阶是”缺变量就换元”, 与第五节伯努利换元同一种思路; 隐式方程的 <span
+class="math inline">\(p\)</span> 法与第九章的待定系数一样,
+都是先设形再定常数; 方程组是第八章的矩阵化写法;
+幂级数解是第十一章欧拉方程”试 <span
+class="math inline">\(x^{r}\)</span>“的连续版本.</p>
+<p><strong>题 54</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;&#39;=1+\left(y&#39;\right)^{2}\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 题 54 解析 </summary>
+              <div class='content'>
+              <p>缺 <span class="math inline">\(y\)</span>, 令 <spanclass="math inline">\(p=y&#39;\)</span>, 得 <spanclass="math inline">\(p&#39;=1+p^{2}\)</span>, 故 <spanclass="math inline">\(\arctan p=x+C_1\)</span>, <spanclass="math inline">\(p=\tan\left(x+C_1\right)\)</span>: <spanclass="math display">\[y=-\ln\left|\cos\left(x+C_1\right)\right|+C_2 .\]</span> 解在 <spanclass="math inline">\(\cos\left(x+C_1\right)=0\)</span> 处爆破,每一段都是独立的存在区间.</p>
+              </div>
+            </details>
+<p><strong>题 55</strong>（★★★★）　求 <span
+class="math inline">\(y\,y&#39;&#39;=\left(y&#39;\right)^{2}\)</span>
+的通解.</p>
+<details class="folding-tag" ><summary> 题 55 解析 </summary>
+              <div class='content'>
+              <p>缺 <span class="math inline">\(x\)</span>, 令 <spanclass="math inline">\(p=y&#39;\)</span>, 则 <spanclass="math inline">\(y&#39;&#39;=p\frac{dp}{dy}\)</span>: <spanclass="math display">\[y\,p\frac{dp}{dy}=p^{2}\Longrightarrow\frac{dp}{p}=\frac{dy}{y}\Longrightarrow p=C_1y .\]</span> 再解 <span class="math inline">\(y&#39;=C_1y\)</span>: <spanclass="math display">\[y=C_2e^{C_1x}.\]</span></p>
+              </div>
+            </details>
+<p><strong>题 56</strong>（★★★★）　求 <span
+class="math inline">\(y=xp+p^{2}\)</span> 的通解与奇解.</p>
+<details class="folding-tag" ><summary> 题 56 解析 </summary>
+              <div class='content'>
+              <p>克莱罗型, 两边对 <span class="math inline">\(x\)</span> 求导（<spanclass="math inline">\(dy=p\,dx\)</span>）: <span class="math display">\[p=p+xp&#39;+2pp&#39;\Longrightarrow \left(x+2p\right)p&#39;=0 .\]</span> <span class="math inline">\(p&#39;=0\)</span> 给 <spanclass="math inline">\(p=C\)</span>, 通解 <spanclass="math inline">\(y=Cx+C^{2}\)</span>; <spanclass="math inline">\(x+2p=0\)</span> 给 <spanclass="math inline">\(p=-\frac x2\)</span>, 奇解 <spanclass="math display">\[y=-\frac{x^{2}}{4}.\]</span> 奇解是通解族的包络, 它上面每一点的解都不唯一,因此初值问题在那里失去唯一性,与第五章里”被除掉的常数解”属于同一类例外.</p>
+              </div>
+            </details>
+<p><strong>题 57</strong>（★★★★）　解方程组 <span
+class="math inline">\(x&#39;=x+y\)</span>, <span
+class="math inline">\(y&#39;=4x+y\)</span>.</p>
+<details class="folding-tag" ><summary> 题 57 解析 </summary>
+              <div class='content'>
+              <p>这是第八章的矩阵化写法: 令 <spanclass="math inline">\(\mathbf{x}=\binom{x}{y}\)</span>, <spanclass="math inline">\(A=\begin{pmatrix}1&amp;1\\4&amp;1\end{pmatrix}\)</span>,特征值 <span class="math inline">\(3,-1\)</span>, 特征向量 <spanclass="math inline">\(\binom{1}{2}\)</span>、<spanclass="math inline">\(\binom{1}{-2}\)</span>: <spanclass="math display">\[x=C_1e^{3t}+C_2e^{-t},\qquad y=2C_1e^{3t}-2C_2e^{-t}.\]</span> 消元法也能做: 从第一式解 <spanclass="math inline">\(y=x&#39;-x\)</span>, 代入第二式得 <spanclass="math inline">\(x&#39;&#39;-2x&#39;-3x=0\)</span>, 特征根同样是<span class="math inline">\(3,-1\)</span>,与第八章的特征方程是同一件事.</p>
+              </div>
+            </details>
+<p><strong>题 58</strong>（★★★★）　求 <span
+class="math inline">\(y&#39;&#39;=xy\)</span>, <span
+class="math inline">\(y(0)=1\)</span>, <span
+class="math inline">\(y&#39;(0)=0\)</span> 的幂级数解的前三项.</p>
+<details class="folding-tag" ><summary> 题 58 解析 </summary>
+              <div class='content'>
+              <p>设 <span class="math inline">\(y=\sum a_nx^{n}\)</span>, <spanclass="math inline">\(a_0=1\)</span>、<spanclass="math inline">\(a_1=0\)</span>, 比较同次幂得 <spanclass="math inline">\(a_{n+2}=\frac{a_{n-1}}{\left(n+2\right)\left(n+1\right)}\)</span>（<spanclass="math inline">\(n\ge1\)</span>）, 而 <spanclass="math inline">\(n=0\)</span> 给 <spanclass="math inline">\(a_2=0\)</span>. <spanclass="math inline">\(a_1=0\)</span> 使所有 <spanclass="math inline">\(a_{3k+1}\)</span> 为零: <spanclass="math display">\[y=1+\frac{x^{3}}{6}+\frac{x^{6}}{180}+\cdots\]</span> 这个方程没有初等函数解, 幂级数是唯一可行的写法, 与第十一章”试<span class="math inline">\(x^{r}\)</span>“的做法一脉相承.</p>
+              </div>
+            </details>
+<p><strong>题 59</strong>（★★★★）　求 <span
+class="math inline">\(x&#39;=x\left(3-x-2y\right)\)</span>、<span
+class="math inline">\(y&#39;=y\left(2-x-y\right)\)</span>
+的全部平衡点并判断类型.</p>
+<details class="folding-tag" ><summary> 题 59 解析 </summary>
+              <div class='content'>
+              <p>解 <span class="math inline">\(x\left(3-x-2y\right)=0\)</span>、<spanclass="math inline">\(y\left(2-x-y\right)=0\)</span> 得四个平衡点.雅可比矩阵 <span class="math display">\[J=\begin{pmatrix}3-2x-2y&amp;-2x\\-y&amp;2-x-2y\end{pmatrix}\]</span> 逐点代入: <spanclass="math inline">\(\left(0,0\right)\)</span> 特征值 <spanclass="math inline">\(3,2\)</span>, 不稳定结点; <spanclass="math inline">\(\left(3,0\right)\)</span> 得 <spanclass="math inline">\(-3,-1\)</span>, 稳定结点; <spanclass="math inline">\(\left(0,2\right)\)</span> 得 <spanclass="math inline">\(-2,-1\)</span>, 稳定结点; <spanclass="math inline">\(\left(1,1\right)\)</span> 得 <spanclass="math inline">\(0.414\)</span> 与 <spanclass="math inline">\(-2.414\)</span>, 异号, 鞍点.</p><p>判断类型的依据仍是第八章的特征根三分支: 两个负实部为稳定,有正实部为不稳定, 一正一负为鞍点. 唯一的差别是这里的特征值依赖平衡点,需要逐点算.</p>
+              </div>
+            </details>
+<h2 id="十三-收官">十三 收官</h2>
+<p>全篇的判据可以压成三句: 先看方程能写成什么形状（总表）,
+再按形状挑出对应的判据（判据一到二十五）, 最后才动手积分.
+一阶题的失分多在”认不出类型”和”丢掉被除掉的解”,
+二阶题的失分多在”特解形状猜错”和”共振少乘 <span
+class="math inline">\(x\)</span>“, 欧拉方程的失分多在”<span
+class="math inline">\(x^{2}y&#39;&#39;\)</span> 对应 <span
+class="math inline">\(D^{2}-D\)</span> 写成 <span
+class="math inline">\(D^{2}\)</span>“.</p>
+<p>练习时按 12.x 的块整体做,
+每块做完立刻对照解析开头的判据号回方法篇看一遍原句.
+八、九、十、十一这四节是卷面的主体, 建议按”齐次 → 非齐次 → 高阶 →
+欧拉”的顺序连做, 因为这四节的判据是逐层加码的:
+高阶只是把二阶的特征根扩充到 <span class="math inline">\(n\)</span> 个,
+欧拉只是把自变量从 <span class="math inline">\(x\)</span> 换成 <span
+class="math inline">\(\ln x\)</span>. 最后两件卷面细节:
+通解写完要数常数个数是否等于阶数; 初值问题解完要写出最大存在区间,
+爆破点就是区间端点.</p>
+</article><div class="post-copyright"><div class="copyright-cc-box"><i class="anzhiyufont anzhiyu-icon-copyright"></i></div><div class="post-copyright__author_box"><a class="post-copyright__author_img" href="/" title="头像"><img class="post-copyright__author_img_back" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/avatar.jpg" title="头像" alt="头像"><img class="post-copyright__author_img_front" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/avatar.jpg" title="头像" alt="头像"></a><div class="post-copyright__author_name">Kanwuqing</div><div class="post-copyright__author_desc">To Be Legend</div></div><div class="post-copyright__post__info"><a class="post-copyright__original" title="该文章为原创文章，注意版权协议" href="https://kanwuqing.github.io/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B%E6%9C%9F%E6%9C%AB%E9%A2%98%E9%9B%86%E2%80%94%E2%80%94%E4%B8%80%E9%98%B6%E6%96%B9%E7%A8%8B%C2%B7%E4%BA%8C%E9%98%B6%E5%B8%B8%E7%B3%BB%E6%95%B0%C2%B7%E6%AC%A7%E6%8B%89%E6%96%B9%E7%A8%8B/">原创</a><a class="post-copyright-title"><span onclick="rm.copyPageUrl('https://kanwuqing.github.io/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B%E6%9C%9F%E6%9C%AB%E9%A2%98%E9%9B%86%E2%80%94%E2%80%94%E4%B8%80%E9%98%B6%E6%96%B9%E7%A8%8B%C2%B7%E4%BA%8C%E9%98%B6%E5%B8%B8%E7%B3%BB%E6%95%B0%C2%B7%E6%AC%A7%E6%8B%89%E6%96%B9%E7%A8%8B/')">常微分方程期末题集——一阶方程·二阶常系数·欧拉方程</span></a></div><div class="post-copyright__notice"><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来自 <a href="https://kanwuqing.github.io" target="_blank">阚无倾的小窝</a>！</span></div></div><div class="post-tools-right"><div class="tag_share"><div class="post-meta__box"><div class="post-meta__box__tag-list"><a class="post-meta__box__tags" href="/tags/%E7%AC%94%E8%AE%B0/"><span class="tags-punctuation"> <i class="anzhiyufont anzhiyu-icon-tag"></i></span>笔记<span class="tagsPageCount">49</span></a><a class="post-meta__box__tags" href="/tags/%E6%95%B0%E5%AD%A6/"><span class="tags-punctuation"> <i class="anzhiyufont anzhiyu-icon-tag"></i></span>数学<span class="tagsPageCount">26</span></a><a class="post-meta__box__tags" href="/tags/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B/"><span class="tags-punctuation"> <i class="anzhiyufont anzhiyu-icon-tag"></i></span>常微分方程<span class="tagsPageCount">2</span></a></div></div></div><div class="post_share"><div class="social-share" data-image="/img/default_bg.jpg" data-sites="wechat,qq"></div><link rel="stylesheet" href="https://cdn.cbd.int/butterfly-extsrc@1.1.3/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"/><script src="https://cdn.cbd.int/butterfly-extsrc@1.1.3/sharejs/dist/js/social-share.min.js" defer="defer"></script></div></div><nav class="pagination-post" id="pagination"><div class="prev-post pull-left"><a href="/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88%E4%B8%8A%EF%BC%89%E6%9C%9F%E6%9C%AB%E9%A2%98%E9%9B%86%E2%80%94%E2%80%94%E4%B8%8D%E5%AE%9A%E7%A7%AF%E5%88%86%E4%B8%8E%E5%AE%9A%E7%A7%AF%E5%88%86/"><img class="prev-cover" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/default_bg.jpg" onerror="onerror=null;src='/img/404.jpg'" alt="cover of previous post"><div class="pagination-info"><div class="label">上一篇</div><div class="prev_info">高等数学（上）期末题集——不定积分·定积分</div></div></a></div><div class="next-post pull-right"><a href="/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B%E6%9C%9F%E6%9C%AB%E9%A2%98%E9%9B%86%E2%80%94%E2%80%94%E4%B8%80%E9%98%B6%E6%96%B9%E7%A8%8B%C2%B7%E7%BA%BF%E6%80%A7%E7%90%86%E8%AE%BA%C2%B7%E6%96%B9%E7%A8%8B%E7%BB%84%C2%B7%E5%AE%9A%E6%80%A7/"><img class="next-cover" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/default_bg.jpg" onerror="onerror=null;src='/img/404.jpg'" alt="cover of next post"><div class="pagination-info"><div class="label">下一篇</div><div class="next_info">常微分方程期末题集——一阶方程·线性理论·方程组·定性</div></div></a></div></nav><div class="relatedPosts"><div class="headline"><i class="anzhiyufont anzhiyu-icon-thumbs-up fa-fw" style="font-size: 1.5rem; margin-right: 4px"></i><span>喜欢这篇文章的人也看了</span></div><div class="relatedPosts-list"><div><a href="/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B%E6%9C%9F%E6%9C%AB%E9%A2%98%E9%9B%86%E2%80%94%E2%80%94%E4%B8%80%E9%98%B6%E6%96%B9%E7%A8%8B%C2%B7%E7%BA%BF%E6%80%A7%E7%90%86%E8%AE%BA%C2%B7%E6%96%B9%E7%A8%8B%E7%BB%84%C2%B7%E5%AE%9A%E6%80%A7/" title="常微分方程期末题集——一阶方程·线性理论·方程组·定性"><img class="cover" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/default_bg.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="anzhiyufont anzhiyu-icon-calendar-days fa-fw"></i> 2026-12-08</div><div class="title">常微分方程期末题集——一阶方程·线性理论·方程组·定性</div></div></a></div><div><a href="/OI%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0%E2%80%94%E2%80%94-%E5%9F%BA%E7%A1%80%E7%AE%97%E6%B3%95-%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%9B%9B%E5%88%99%E8%BF%90%E7%AE%97/" title="OI学习笔记——[基础算法]高精度四则运算"><img class="cover" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/default_bg.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="anzhiyufont anzhiyu-icon-calendar-days fa-fw"></i> 2026-06-22</div><div class="title">OI学习笔记——[基础算法]高精度四则运算</div></div></a></div><div><a href="/OI%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0%E2%80%94%E2%80%94-%E5%9F%BA%E7%A1%80%E7%AE%97%E6%B3%95-%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/" title="OI学习笔记——[基础算法]二分查找"><img class="cover" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/default_bg.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="anzhiyufont anzhiyu-icon-calendar-days fa-fw"></i> 2026-06-23</div><div class="title">OI学习笔记——[基础算法]二分查找</div></div></a></div><div><a href="/%E5%A4%8D%E6%95%B0%E7%9A%84%E5%87%A0%E4%BD%95%E6%84%8F%E4%B9%89/" title="线性代数学习笔记——复数的几何意义(未完)"><img class="cover" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/default_bg.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="anzhiyufont anzhiyu-icon-calendar-days fa-fw"></i> 2026-03-12</div><div class="title">线性代数学习笔记——复数的几何意义(未完)</div></div></a></div><div><a href="/%E5%B8%A6%E6%9D%83%E5%B0%86%E5%86%9B%E9%A5%AE%E9%A9%AC/" title="数学与物理的结合——带权将军饮马"><img class="cover" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/default_bg.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="anzhiyufont anzhiyu-icon-calendar-days fa-fw"></i> 2026-03-07</div><div class="title">数学与物理的结合——带权将军饮马</div></div></a></div><div><a href="/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E2%80%94%E2%80%94%E5%BF%AB%E9%80%92%E7%AB%99%E8%B7%9D%E7%A6%BB%E6%9C%80%E5%B0%8F%E5%8C%96/" title="数学建模——快递站距离最小化"><img class="cover" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/default_bg.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="anzhiyufont anzhiyu-icon-calendar-days fa-fw"></i> 2026-01-27</div><div class="title">数学建模——快递站距离最小化</div></div></a></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info"><div class="card-content"><div class="author-info__sayhi" id="author-info__sayhi" onclick="anzhiyu.changeSayHelloText()"></div><div class="author-info-avatar"><img class="avatar-img" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/><div class="author-status"><img class="g-status" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/emoji.png" alt="status"/></div></div><div class="author-info__description"><div style="font-size:16px;line-height:1.38;margin:0.6rem 0;text-align:justify;color:rgba(0, 0, 0, 0.8);">这里是我在探索记录与实践复盘的数字角落，主要存放开发中的踩坑记录、解决方案、项目日志和学习笔记。</div> <div style="font-size:16px;line-height:1.38;margin:0.6rem 0;text-align:justify;color:rgba(0, 0, 0, 0.8);>相信这些源于实战的思考与总结，能为你我照亮些许前行的路。欢迎交流与指正。</div></div><div class="author-info__bottom-group"><a class="author-info__bottom-group-left" href="/about"><h1 class="author-info__name">Kanwuqing</h1><div class="author-info__desc">To Be Legend</div></a><div class="card-info-social-icons is-center"><a class="social-icon faa-parent animated-hover" href="https://github.com/kanwuqing" target="_blank" title="Github"><i class="anzhiyufont anzhiyu-icon-github"></i></a></div></div></div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="anzhiyufont anzhiyu-icon-bars"></i><span>文章目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%94%A8%E6%B3%95"><span class="toc-number">1.</span> <span class="toc-text">0 用法</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E5%BC%A0%E6%80%BB%E8%A1%A8"><span class="toc-number">2.</span> <span class="toc-text">〇 一张总表 ★★★★★</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80-%E5%8F%AF%E5%88%86%E7%A6%BB%E5%8F%98%E9%87%8F"><span class="toc-number">3.</span> <span class="toc-text">一 可分离变量 ★★★★★</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C-%E9%BD%90%E6%AC%A1%E6%96%B9%E7%A8%8B%E4%B8%8E%E5%8F%AF%E5%B9%B3%E7%A7%BB"><span class="toc-number">4.</span> <span class="toc-text">二 齐次方程与可平移 ★★★★</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89-%E4%B8%80%E9%98%B6%E7%BA%BF%E6%80%A7%E6%96%B9%E7%A8%8B"><span class="toc-number">5.</span> <span class="toc-text">三 一阶线性方程 ★★★★★</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B-%E6%81%B0%E5%BD%93%E6%96%B9%E7%A8%8B%E4%B8%8E%E7%A7%AF%E5%88%86%E5%9B%A0%E5%AD%90"><span class="toc-number">6.</span> <span class="toc-text">四 恰当方程与积分因子 ★★★★</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%94-%E4%BC%AF%E5%8A%AA%E5%88%A9%E6%96%B9%E7%A8%8B%E4%B8%8E%E9%87%8C%E5%8D%A1%E8%92%82%E6%96%B9%E7%A8%8B"><span class="toc-number">7.</span> <span class="toc-text">五 伯努利方程与里卡蒂方程 ★★★★</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AD-%E4%B8%80%E9%98%B6%E6%96%B9%E7%A8%8B%E7%9A%84%E5%87%A0%E4%BD%95%E4%B8%8E%E7%89%A9%E7%90%86%E5%BA%94%E7%94%A8"><span class="toc-number">8.</span> <span class="toc-text">六 一阶方程的几何与物理应用
+★★★★</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%83-%E7%BA%BF%E6%80%A7%E6%96%B9%E7%A8%8B%E8%A7%A3%E7%9A%84%E7%BB%93%E6%9E%84"><span class="toc-number">9.</span> <span class="toc-text">七 线性方程解的结构 ★★★★</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AB-%E4%BA%8C%E9%98%B6%E5%B8%B8%E7%B3%BB%E6%95%B0%E7%BA%BF%E6%80%A7%E9%BD%90%E6%AC%A1"><span class="toc-number">10.</span> <span class="toc-text">八 二阶常系数线性齐次 ★★★★★</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B9%9D-%E4%BA%8C%E9%98%B6%E5%B8%B8%E7%B3%BB%E6%95%B0%E9%9D%9E%E9%BD%90%E6%AC%A1"><span class="toc-number">11.</span> <span class="toc-text">九 二阶常系数非齐次 ★★★★★</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8D%81-%E9%AB%98%E9%98%B6%E5%B8%B8%E7%B3%BB%E6%95%B0%E7%BA%BF%E6%80%A7%E9%BD%90%E6%AC%A1"><span class="toc-number">12.</span> <span class="toc-text">十 高阶常系数线性齐次 ★★★★</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8D%81%E4%B8%80-%E6%AC%A7%E6%8B%89%E6%96%B9%E7%A8%8B"><span class="toc-number">13.</span> <span class="toc-text">十一 欧拉方程 ★★★★</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8D%81%E4%BA%8C-%E9%A2%98%E9%9B%86"><span class="toc-number">14.</span> <span class="toc-text">十二 题集</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%8F%AF%E5%88%86%E7%A6%BB%E5%8F%98%E9%87%8F%E5%88%A4%E6%8D%AE%E4%B8%80%E4%BA%8C"><span class="toc-number">14.1.</span> <span class="toc-text">12.1 可分离变量（判据一、二）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%BD%90%E6%AC%A1%E4%B8%8E%E5%8F%AF%E5%B9%B3%E7%A7%BB%E5%88%A4%E6%8D%AE%E4%B8%89%E5%9B%9B"><span class="toc-number">14.2.</span> <span class="toc-text">12.2 齐次与可平移（判据三、四）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%80%E9%98%B6%E7%BA%BF%E6%80%A7%E5%88%A4%E6%8D%AE%E4%BA%94%E5%85%AD"><span class="toc-number">14.3.</span> <span class="toc-text">12.3 一阶线性（判据五、六）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%81%B0%E5%BD%93%E6%96%B9%E7%A8%8B%E4%B8%8E%E7%A7%AF%E5%88%86%E5%9B%A0%E5%AD%90%E5%88%A4%E6%8D%AE%E4%B8%83%E5%85%AB"><span class="toc-number">14.4.</span> <span class="toc-text">12.4
+恰当方程与积分因子（判据七、八）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BC%AF%E5%8A%AA%E5%88%A9%E4%B8%8E%E9%87%8C%E5%8D%A1%E8%92%82%E5%88%A4%E6%8D%AE%E4%B9%9D%E5%8D%81"><span class="toc-number">14.5.</span> <span class="toc-text">12.5 伯努利与里卡蒂（判据九、十）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%87%A0%E4%BD%95%E4%B8%8E%E7%89%A9%E7%90%86%E5%88%A4%E6%8D%AE%E5%8D%81%E4%B8%80%E5%8D%81%E4%BA%8C"><span class="toc-number">14.6.</span> <span class="toc-text">12.6 几何与物理（判据十一、十二）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BA%8C%E9%98%B6%E5%B8%B8%E7%B3%BB%E6%95%B0%E9%BD%90%E6%AC%A1%E5%88%A4%E6%8D%AE%E5%8D%81%E5%85%AD%E5%8D%81%E4%B8%83"><span class="toc-number">14.7.</span> <span class="toc-text">12.7
+二阶常系数齐次（判据十六、十七）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BA%8C%E9%98%B6%E5%B8%B8%E7%B3%BB%E6%95%B0%E9%9D%9E%E9%BD%90%E6%AC%A1%E5%88%A4%E6%8D%AE%E5%8D%81%E5%85%AB%E5%88%B0%E4%BA%8C%E5%8D%81%E4%B8%80"><span class="toc-number">14.8.</span> <span class="toc-text">12.8
+二阶常系数非齐次（判据十八到二十一）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%AB%98%E9%98%B6%E5%B8%B8%E7%B3%BB%E6%95%B0%E5%88%A4%E6%8D%AE%E4%BA%8C%E5%8D%81%E4%BA%8C%E4%BA%8C%E5%8D%81%E4%B8%89"><span class="toc-number">14.9.</span> <span class="toc-text">12.9
+高阶常系数（判据二十二、二十三）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%AC%A7%E6%8B%89%E6%96%B9%E7%A8%8B%E5%88%A4%E6%8D%AE%E4%BA%8C%E5%8D%81%E5%9B%9B%E4%BA%8C%E5%8D%81%E4%BA%94"><span class="toc-number">14.10.</span> <span class="toc-text">12.10
+欧拉方程（判据二十四、二十五）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BD%8E%E9%A2%91%E5%87%A0%E7%B1%BB%E5%8F%AF%E9%99%8D%E9%98%B6%E9%9A%90%E5%BC%8F%E6%96%B9%E7%A8%8B%E7%BB%84%E5%B9%82%E7%BA%A7%E6%95%B0%E5%AE%9A%E6%80%A7%E6%95%B0%E5%80%BC"><span class="toc-number">14.11.</span> <span class="toc-text">12.11
+低频几类（可降阶、隐式、方程组、幂级数、定性、数值）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8D%81%E4%B8%89-%E6%94%B6%E5%AE%98"><span class="toc-number">15.</span> <span class="toc-text">十三 收官</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="anzhiyufont anzhiyu-icon-history"></i><span>最近发布</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B%E6%9C%9F%E6%9C%AB%E9%A2%98%E9%9B%86%E2%80%94%E2%80%94%E4%B8%80%E9%98%B6%E6%96%B9%E7%A8%8B%C2%B7%E7%BA%BF%E6%80%A7%E7%90%86%E8%AE%BA%C2%B7%E6%96%B9%E7%A8%8B%E7%BB%84%C2%B7%E5%AE%9A%E6%80%A7/" title="常微分方程期末题集——一阶方程·线性理论·方程组·定性"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/default_bg.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="常微分方程期末题集——一阶方程·线性理论·方程组·定性"/></a><div class="content"><a class="title" href="/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B%E6%9C%9F%E6%9C%AB%E9%A2%98%E9%9B%86%E2%80%94%E2%80%94%E4%B8%80%E9%98%B6%E6%96%B9%E7%A8%8B%C2%B7%E7%BA%BF%E6%80%A7%E7%90%86%E8%AE%BA%C2%B7%E6%96%B9%E7%A8%8B%E7%BB%84%C2%B7%E5%AE%9A%E6%80%A7/" title="常微分方程期末题集——一阶方程·线性理论·方程组·定性">常微分方程期末题集——一阶方程·线性理论·方程组·定性</a><time datetime="2026-12-08T13:40:00.000Z" title="发表于 2026-12-08 21:40:00">2026-12-08</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B%E6%9C%9F%E6%9C%AB%E9%A2%98%E9%9B%86%E2%80%94%E2%80%94%E4%B8%80%E9%98%B6%E6%96%B9%E7%A8%8B%C2%B7%E4%BA%8C%E9%98%B6%E5%B8%B8%E7%B3%BB%E6%95%B0%C2%B7%E6%AC%A7%E6%8B%89%E6%96%B9%E7%A8%8B/" title="常微分方程期末题集——一阶方程·二阶常系数·欧拉方程"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/default_bg.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="常微分方程期末题集——一阶方程·二阶常系数·欧拉方程"/></a><div class="content"><a class="title" href="/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B%E6%9C%9F%E6%9C%AB%E9%A2%98%E9%9B%86%E2%80%94%E2%80%94%E4%B8%80%E9%98%B6%E6%96%B9%E7%A8%8B%C2%B7%E4%BA%8C%E9%98%B6%E5%B8%B8%E7%B3%BB%E6%95%B0%C2%B7%E6%AC%A7%E6%8B%89%E6%96%B9%E7%A8%8B/" title="常微分方程期末题集——一阶方程·二阶常系数·欧拉方程">常微分方程期末题集——一阶方程·二阶常系数·欧拉方程</a><time datetime="2026-12-08T13:40:00.000Z" title="发表于 2026-12-08 21:40:00">2026-12-08</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88%E4%B8%8A%EF%BC%89%E6%9C%9F%E6%9C%AB%E9%A2%98%E9%9B%86%E2%80%94%E2%80%94%E4%B8%8D%E5%AE%9A%E7%A7%AF%E5%88%86%E4%B8%8E%E5%AE%9A%E7%A7%AF%E5%88%86/" title="高等数学（上）期末题集——不定积分·定积分"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/default_bg.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="高等数学（上）期末题集——不定积分·定积分"/></a><div class="content"><a class="title" href="/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88%E4%B8%8A%EF%BC%89%E6%9C%9F%E6%9C%AB%E9%A2%98%E9%9B%86%E2%80%94%E2%80%94%E4%B8%8D%E5%AE%9A%E7%A7%AF%E5%88%86%E4%B8%8E%E5%AE%9A%E7%A7%AF%E5%88%86/" title="高等数学（上）期末题集——不定积分·定积分">高等数学（上）期末题集——不定积分·定积分</a><time datetime="2026-11-24T14:10:00.000Z" title="发表于 2026-11-24 22:10:00">2026-11-24</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E4%B8%8E%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%EF%BC%88%E4%B8%8A%EF%BC%89%E6%9C%9F%E4%B8%AD%E6%A8%A1%E6%8B%9F%E5%8D%B7%E2%80%94%E2%80%94%E6%96%B9%E7%A8%8B%E7%BB%84%C2%B7%E7%9F%A9%E9%98%B5%C2%B7%E7%A9%BA%E9%97%B4%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95/" title="线性代数与解析几何（上）期中模拟卷——方程组·矩阵·空间解析几何"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/default_bg.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="线性代数与解析几何（上）期中模拟卷——方程组·矩阵·空间解析几何"/></a><div class="content"><a class="title" href="/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E4%B8%8E%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%EF%BC%88%E4%B8%8A%EF%BC%89%E6%9C%9F%E4%B8%AD%E6%A8%A1%E6%8B%9F%E5%8D%B7%E2%80%94%E2%80%94%E6%96%B9%E7%A8%8B%E7%BB%84%C2%B7%E7%9F%A9%E9%98%B5%C2%B7%E7%A9%BA%E9%97%B4%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95/" title="线性代数与解析几何（上）期中模拟卷——方程组·矩阵·空间解析几何">线性代数与解析几何（上）期中模拟卷——方程组·矩阵·空间解析几何</a><time datetime="2026-11-20T01:20:00.000Z" title="发表于 2026-11-20 09:20:00">2026-11-20</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88%E4%B8%8A%EF%BC%89%E6%9C%9F%E4%B8%AD%E6%A8%A1%E6%8B%9F%E5%8D%B7%E2%80%94%E2%80%94%E6%9E%81%E9%99%90%E5%AF%BC%E6%95%B0%E4%B8%8E%E4%B8%AD%E5%80%BC%E5%AE%9A%E7%90%86/" title="高等数学（上）期中模拟卷——极限·导数·中值定理"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/default_bg.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="高等数学（上）期中模拟卷——极限·导数·中值定理"/></a><div class="content"><a class="title" href="/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88%E4%B8%8A%EF%BC%89%E6%9C%9F%E4%B8%AD%E6%A8%A1%E6%8B%9F%E5%8D%B7%E2%80%94%E2%80%94%E6%9E%81%E9%99%90%E5%AF%BC%E6%95%B0%E4%B8%8E%E4%B8%AD%E5%80%BC%E5%AE%9A%E7%90%86/" title="高等数学（上）期中模拟卷——极限·导数·中值定理">高等数学（上）期中模拟卷——极限·导数·中值定理</a><time datetime="2026-11-19T05:10:00.000Z" title="发表于 2026-11-19 13:10:00">2026-11-19</time></div></div></div></div></div></div></div></main><footer id="footer"><div id="footer-wrap"></div><div id="footer-bar"><div class="footer-bar-links"><div class="footer-bar-left"><div id="footer-bar-tips"><div class="copyright">&copy;2020 - 2026 By <a class="footer-bar-link" href="/" title="Kanwuqing" target="_blank">Kanwuqing</a></div></div><div id="footer-type-tips"></div><div class="js-pjax"><script>function subtitleType () {
+  fetch('https://v1.hitokoto.cn')
+    .then(response => response.json())
+    .then(data => {
+      if (true) {
+        const from = '出自 ' + data.from
+        const sub = ["生活明朗&#44; 万物可爱&#44; 人间值得&#44; 未来可期."]
+        sub.unshift(data.hitokoto, from)
+        window.typed = new Typed('#footer-type-tips', {
+          strings: sub,
+          startDelay: 300,
+          typeSpeed: 150,
+          loop: true,
+          backSpeed: 50,
+        })
+      } else {
+        document.getElementById('footer-type-tips').innerHTML = data.hitokoto
+      }
+    })
+}
+
+if (true) {
+  if (typeof Typed === 'function') {
+    subtitleType()
+  } else {
+    getScript('https://cdn.cbd.int/typed.js@2.1.0/dist/typed.umd.js').then(subtitleType)
+  }
+} else {
+  subtitleType()
+}
+</script></div></div><div class="footer-bar-right"><a class="footer-bar-link" href="/"></a></div></div></div></footer></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="sidebar-site-data site-data is-center"><a href="/archives/" title="archive"><div class="headline">文章</div><div class="length-num">65</div></a><a href="/tags/" title="tag"><div class="headline">标签</div><div class="length-num">40</div></a><a href="/categories/" title="category"><div class="headline">分类</div><div class="length-num">5</div></a></div><span class="sidebar-menu-item-title">功能</span><div class="sidebar-menu-item"><a class="darkmode_switchbutton menu-child" href="javascript:void(0);" title="显示模式"><i class="anzhiyufont anzhiyu-icon-circle-half-stroke"></i><span>显示模式</span></a></div><div class="back-menu-list-groups"><div class="back-menu-list-group"><div class="back-menu-list-title">网页</div><div class="back-menu-list"><a class="back-menu-item" href="/" title="博客"><img class="back-menu-item-icon" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/kanwuqing.ico" alt="博客"/><span class="back-menu-item-text">博客</span></a></div></div><div class="back-menu-list-group"><div class="back-menu-list-title">项目</div><div class="back-menu-list"><a class="back-menu-item" href="/html/maze.html" title="迷宫小游戏"><img class="back-menu-item-icon" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/kanwuqing.ico" alt="迷宫小游戏"/><span class="back-menu-item-text">迷宫小游戏</span></a><a class="back-menu-item" href="/html/latex-table.html" title="LaTeX速查表"><img class="back-menu-item-icon" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/kanwuqing.ico" alt="LaTeX速查表"/><span class="back-menu-item-text">LaTeX速查表</span></a></div></div></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 文章</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/archives/"><i class="anzhiyufont anzhiyu-icon-box-archive faa-tada" style="font-size: 0.9em;"></i><span> 归档</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/categories/"><i class="anzhiyufont anzhiyu-icon-shapes faa-tada" style="font-size: 0.9em;"></i><span> 分类</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/tags/"><i class="anzhiyufont anzhiyu-icon-tags faa-tada" style="font-size: 0.9em;"></i><span> 标签</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 我的</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/music/"><i class="anzhiyufont anzhiyu-icon-music faa-tada" style="font-size: 0.9em;"></i><span> 音乐馆</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/essay/"><i class="anzhiyufont anzhiyu-icon-lightbulb faa-tada" style="font-size: 0.9em;"></i><span> 闲言碎语</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 关于</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/about/"><i class="anzhiyufont anzhiyu-icon-paper-plane faa-tada" style="font-size: 0.9em;"></i><span> 关于我</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/career/"><i class="anzhiyufont anzhiyu-icon-images faa-tada" style="font-size: 0.9em;"></i><span> 我的经历</span></a></li></ul></div></div><span class="sidebar-menu-item-title">标签</span><div class="card-tags"><div class="item-headline"></div><div class="card-tag-cloud"><a href="/tags/AI/" style="font-size: 0.88rem;">AI<sup>12</sup></a><a href="/tags/Bot/" style="font-size: 0.88rem;">Bot<sup>7</sup></a><a href="/tags/C/" style="font-size: 0.88rem;">C++<sup>7</sup></a><a href="/tags/Canvas/" style="font-size: 0.88rem;">Canvas<sup>1</sup></a><a href="/tags/C%E8%AF%AD%E8%A8%80/" style="font-size: 0.88rem;">C语言<sup>13</sup></a><a href="/tags/F401/" style="font-size: 0.88rem;">F401<sup>2</sup></a><a href="/tags/G431/" style="font-size: 0.88rem;">G431<sup>1</sup></a><a href="/tags/HTML/" style="font-size: 0.88rem;">HTML<sup>1</sup></a><a href="/tags/ISAC/" style="font-size: 0.88rem;">ISAC<sup>1</sup></a><a href="/tags/Javascript/" style="font-size: 0.88rem;">Javascript<sup>1</sup></a><a href="/tags/LegendBot/" style="font-size: 0.88rem;">LegendBot<sup>7</sup></a><a href="/tags/Manim/" style="font-size: 0.88rem;">Manim<sup>1</sup></a><a href="/tags/OFDM/" style="font-size: 0.88rem;">OFDM<sup>1</sup></a><a href="/tags/OI/" style="font-size: 0.88rem;">OI<sup>5</sup></a><a href="/tags/Python/" style="font-size: 0.88rem;">Python<sup>13</sup></a><a href="/tags/STM32/" style="font-size: 0.88rem;">STM32<sup>4</sup></a><a href="/tags/Wechat/" style="font-size: 0.88rem;">Wechat<sup>7</sup></a><a href="/tags/docs/" style="font-size: 0.88rem;">docs<sup>1</sup></a><a href="/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/" style="font-size: 0.88rem;">人工智能<sup>12</sup></a><a href="/tags/%E4%BF%A1%E5%A5%A5/" style="font-size: 0.88rem;">信奥<sup>8</sup></a><a href="/tags/%E5%85%B1%E7%94%A8%E4%BD%93/" style="font-size: 0.88rem;">共用体<sup>1</sup></a><a href="/tags/%E5%8D%95%E7%89%87%E6%9C%BA/" style="font-size: 0.88rem;">单片机<sup>1</sup></a><a href="/tags/%E5%A4%8D%E7%8E%B0/" style="font-size: 0.88rem;">复现<sup>1</sup></a><a href="/tags/%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B/" style="font-size: 0.88rem;">常微分方程<sup>2</sup></a><a href="/tags/%E6%8A%80%E6%9C%AF/" style="font-size: 0.88rem;">技术<sup>11</sup></a><a href="/tags/%E6%8C%87%E9%92%88/" style="font-size: 0.88rem;">指针<sup>1</sup></a><a href="/tags/%E6%95%99%E7%A8%8B/" style="font-size: 0.88rem;">教程<sup>4</sup></a><a href="/tags/%E6%95%B0%E5%AD%97%E4%BF%A1%E5%8F%B7%E5%A4%84%E7%90%86/" style="font-size: 0.88rem;">数字信号处理<sup>1</sup></a><a href="/tags/%E6%95%B0%E5%AD%A6/" style="font-size: 0.88rem;">数学<sup>26</sup></a><a href="/tags/%E6%9E%9A%E4%B8%BE/" style="font-size: 0.88rem;">枚举<sup>1</sup></a><a href="/tags/%E6%A6%82%E7%8E%87%E8%AE%BA/" style="font-size: 0.88rem;">概率论<sup>1</sup></a><a href="/tags/%E6%B3%A2%E5%BD%A2%E5%8F%91%E7%94%9F%E8%AF%86%E5%88%AB%E7%B3%BB%E7%BB%9F/" style="font-size: 0.88rem;">波形发生识别系统<sup>3</sup></a><a href="/tags/%E7%AC%94%E8%AE%B0/" style="font-size: 0.88rem;">笔记<sup>49</sup></a><a href="/tags/%E7%AE%97%E6%B3%95/" style="font-size: 0.88rem;">算法<sup>9</sup></a><a href="/tags/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/" style="font-size: 0.88rem;">线性代数<sup>12</sup></a><a href="/tags/%E7%BB%93%E6%9E%84%E4%BD%93/" style="font-size: 0.88rem;">结构体<sup>1</sup></a><a href="/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA/" style="font-size: 0.88rem;">计算机<sup>5</sup></a><a href="/tags/%E9%80%9A%E6%84%9F%E4%B8%80%E4%BD%93%E5%8C%96/" style="font-size: 0.88rem;">通感一体化<sup>1</sup></a><a href="/tags/%E9%93%BE%E8%A1%A8/" style="font-size: 0.88rem;">链表<sup>1</sup></a><a href="/tags/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6/" style="font-size: 0.88rem;">高等数学<sup>7</sup></a></div></div><hr/></div></div><div id="keyboard-tips"><div class="keyboardTitle">博客快捷键</div><div class="keybordList"><div class="keybordItem"><div class="keyGroup"><div class="key">shift K</div></div><div class="keyContent"><div class="content">关闭快捷键功能</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift A</div></div><div class="keyContent"><div class="content">打开/关闭中控台</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift M</div></div><div class="keyContent"><div class="content">播放/暂停音乐</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift D</div></div><div class="keyContent"><div class="content">深色/浅色显示模式</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift S</div></div><div class="keyContent"><div class="content">站内搜索</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift R</div></div><div class="keyContent"><div class="content">随机访问</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift H</div></div><div class="keyContent"><div class="content">返回首页</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift F</div></div><div class="keyContent"><div class="content">友链鱼塘</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift L</div></div><div class="keyContent"><div class="content">友链页面</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift P</div></div><div class="keyContent"><div class="content">关于本站</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift I</div></div><div class="keyContent"><div class="content">原版/本站右键菜单</div></div></div></div></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="anzhiyufont anzhiyu-icon-book-open"></i></button><button id="translateLink" type="button" title="简繁转换">繁</button><button id="darkmode" type="button" title="浅色和深色模式转换"><i class="anzhiyufont anzhiyu-icon-circle-half-stroke"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="anzhiyufont anzhiyu-icon-arrows-left-right"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="anzhiyufont anzhiyu-icon-gear"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="anzhiyufont anzhiyu-icon-list-ul"></i></button><button id="go-up" type="button" title="回到顶部"><i class="anzhiyufont anzhiyu-icon-arrow-up"></i></button></div></div><div id="nav-music"><a id="nav-music-hoverTips" onclick="anzhiyu.musicToggle()" accesskey="m">播放音乐</a><div id="console-music-bg"></div><meting-js id="8904880904" server="netease" type="playlist" mutex="true" preload="none" theme="var(--anzhiyu-main)" data-lrctype="0" order="random" volume="0.7"></meting-js></div><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><span id="loading-status"></span><button class="search-close-button"><i class="anzhiyufont anzhiyu-icon-xmark"></i></button></nav><div class="is-center" id="loading-database"><i class="anzhiyufont anzhiyu-icon-spinner anzhiyu-pulse-icon"></i><span>  数据库加载中</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="搜索文章" type="text"/></div></div><hr/><div id="local-search-results"></div></div></div><div id="search-mask"></div></div><div id="rightMenu"><div class="rightMenu-group rightMenu-small"><div class="rightMenu-item" id="menu-backward"><i class="anzhiyufont anzhiyu-icon-arrow-left"></i></div><div class="rightMenu-item" id="menu-forward"><i class="anzhiyufont anzhiyu-icon-arrow-right"></i></div><div class="rightMenu-item" id="menu-refresh"><i class="anzhiyufont anzhiyu-icon-arrow-rotate-right" style="font-size: 1rem;"></i></div><div class="rightMenu-item" id="menu-top"><i class="anzhiyufont anzhiyu-icon-arrow-up"></i></div></div><div class="rightMenu-group rightMenu-line rightMenuPlugin"><div class="rightMenu-item" id="menu-copytext"><i class="anzhiyufont anzhiyu-icon-copy"></i><span>复制选中文本</span></div><div class="rightMenu-item" id="menu-pastetext"><i class="anzhiyufont anzhiyu-icon-paste"></i><span>粘贴文本</span></div><a class="rightMenu-item" id="menu-commenttext"><i class="anzhiyufont anzhiyu-icon-comment-medical"></i><span>引用到评论</span></a><div class="rightMenu-item" id="menu-newwindow"><i class="anzhiyufont anzhiyu-icon-window-restore"></i><span>新窗口打开</span></div><div class="rightMenu-item" id="menu-copylink"><i class="anzhiyufont anzhiyu-icon-link"></i><span>复制链接地址</span></div><div class="rightMenu-item" id="menu-copyimg"><i class="anzhiyufont anzhiyu-icon-images"></i><span>复制此图片</span></div><div class="rightMenu-item" id="menu-downloadimg"><i class="anzhiyufont anzhiyu-icon-download"></i><span>下载此图片</span></div><div class="rightMenu-item" id="menu-newwindowimg"><i class="anzhiyufont anzhiyu-icon-window-restore"></i><span>新窗口打开图片</span></div><div class="rightMenu-item" id="menu-search"><i class="anzhiyufont anzhiyu-icon-magnifying-glass"></i><span>站内搜索</span></div><div class="rightMenu-item" id="menu-searchBaidu"><i class="anzhiyufont anzhiyu-icon-magnifying-glass"></i><span>百度搜索</span></div><div class="rightMenu-item" id="menu-music-toggle"><i class="anzhiyufont anzhiyu-icon-play"></i><span>播放音乐</span></div><div class="rightMenu-item" id="menu-music-back"><i class="anzhiyufont anzhiyu-icon-backward"></i><span>切换到上一首</span></div><div class="rightMenu-item" id="menu-music-forward"><i class="anzhiyufont anzhiyu-icon-forward"></i><span>切换到下一首</span></div><div class="rightMenu-item" id="menu-music-playlist" onclick="window.open(&quot;https://y.qq.com/n/ryqq/playlist/8802438608&quot;, &quot;_blank&quot;);" style="display: none;"><i class="anzhiyufont anzhiyu-icon-radio"></i><span>查看所有歌曲</span></div><div class="rightMenu-item" id="menu-music-copyMusicName"><i class="anzhiyufont anzhiyu-icon-copy"></i><span>复制歌名</span></div></div><div class="rightMenu-group rightMenu-line rightMenuOther"><a class="rightMenu-item menu-link" id="menu-randomPost"><i class="anzhiyufont anzhiyu-icon-shuffle"></i><span>随便逛逛</span></a><a class="rightMenu-item menu-link" href="/categories/"><i class="anzhiyufont anzhiyu-icon-cube"></i><span>博客分类</span></a><a class="rightMenu-item menu-link" href="/tags/"><i class="anzhiyufont anzhiyu-icon-tags"></i><span>文章标签</span></a></div><div class="rightMenu-group rightMenu-line rightMenuOther"><a class="rightMenu-item" id="menu-copy" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-copy"></i><span>复制地址</span></a><a class="rightMenu-item" id="menu-commentBarrage" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-message"></i><span class="menu-commentBarrage-text">关闭热评</span></a><a class="rightMenu-item" id="menu-darkmode" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-circle-half-stroke"></i><span class="menu-darkmode-text">深色模式</span></a><a class="rightMenu-item" id="menu-translate" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-language"></i><span>轉為繁體</span></a></div></div><div id="rightmenu-mask"></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><script src="https://cdn.cbd.int/@fancyapps/ui@6.1.6/dist/fancybox/fancybox.umd.js"></script><script src="https://cdn.cbd.int/instant.page@5.2.0/instantpage.js" type="module"></script><script src="https://cdn.cbd.int/vanilla-lazyload@19.1.3/dist/lazyload.iife.min.js"></script><script src="https://cdn.cbd.int/node-snackbar@0.1.16/dist/snackbar.min.js"></script><canvas id="universe"></canvas><script async src="https://npm.elemecdn.com/anzhiyu-theme-static@1.0.0/dark/dark.js"></script><script async src="/anzhiyu/random.js"></script><script src="/js/search/local-search.js"></script><div class="js-pjax"><script>if (!window.MathJax) {
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      tags: 'ams'
+    },
+    chtml: {
+      scale: 1.1
+    },
+    options: {
+      renderActions: {
+        findScript: [10, doc => {
+          for (const node of document.querySelectorAll('script[type^="math/tex"]')) {
+            const display = !!node.type.match(/; *mode=display/)
+            const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display)
+            const text = document.createTextNode('')
+            node.parentNode.replaceChild(text, node)
+            math.start = {node: text, delim: '', n: 0}
+            math.end = {node: text, delim: '', n: 0}
+            doc.math.push(math)
+          }
+        }, '']
+      }
+    }
+  }
+  
+  const script = document.createElement('script')
+  script.src = 'https://cdn.cbd.int/mathjax@4.0.0/tex-mml-chtml.js'
+  script.id = 'MathJax-script'
+  script.async = true
+  document.head.appendChild(script)
+} else {
+  MathJax.startup.document.state(0)
+  MathJax.texReset()
+  MathJax.typesetPromise()
+}</script><input type="hidden" name="page-type" id="page-type" value="post"></div><script async data-pjax src="https://cdn.cbd.int/anzhiyu-theme-static@1.0.0/waterfall/waterfall.js"></script><script src="https://cdn.cbd.int/qrcodejs@1.0.0/qrcode.min.js"></script><script src="/js/anzhiyu/right_click_menu.js"></script><link rel="stylesheet" href="https://cdn.cbd.int/anzhiyu-theme-static@1.1.9/icon/ali_iconfont_css.css"><script src="https://cdn.cbd.int/butterfly-extsrc@1.1.3/dist/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = false;
+POWERMODE.mobile = false;
+document.body.addEventListener('input', POWERMODE);
+</script><link rel="stylesheet" href="https://cdn.cbd.int/anzhiyu-theme-static@1.0.0/aplayer/APlayer.min.css" media="print" onload="this.media='all'"><script src="https://cdn.cbd.int/anzhiyu-blog-static@1.0.1/js/APlayer.min.js"></script><script src="https://cdn.cbd.int/hexo-anzhiyu-music@1.0.1/assets/js/Meting2.min.js"></script><script src="https://cdn.cbd.int/pjax@0.2.8/pjax.min.js"></script><script>let pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+var pjax = new Pjax({
+  elements: 'a:not([target="_blank"])',
+  selectors: pjaxSelectors,
+  cacheBust: false,
+  analytics: false,
+  scrollRestoration: false
+})
+
+document.addEventListener('pjax:send', function () {
+  // removeEventListener scroll 
+  anzhiyu.removeGlobalFnEvent('pjax')
+  anzhiyu.removeGlobalFnEvent('themeChange')
+
+  document.getElementById('rightside').classList.remove('rightside-show')
+  
+  if (window.aplayers) {
+    for (let i = 0; i < window.aplayers.length; i++) {
+      if (!window.aplayers[i].options.fixed) {
+        window.aplayers[i].destroy()
+      }
+    }
+  }
+
+  typeof typed === 'object' && typed.destroy()
+
+  //reset readmode
+  const $bodyClassList = document.body.classList
+  $bodyClassList.contains('read-mode') && $bodyClassList.remove('read-mode')
+})
+
+document.addEventListener('pjax:complete', function () {
+  window.refreshFn()
+
+  document.querySelectorAll('script[data-pjax]').forEach(item => {
+    const newScript = document.createElement('script')
+    const content = item.text || item.textContent || item.innerHTML || ""
+    Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+    newScript.appendChild(document.createTextNode(content))
+    item.parentNode.replaceChild(newScript, item)
+  })
+
+  GLOBAL_CONFIG.islazyload && window.lazyLoadInstance.update()
+
+  typeof panguInit === 'function' && panguInit()
+
+  // google analytics
+  typeof gtag === 'function' && gtag('config', '', {'page_path': window.location.pathname});
+
+  // baidu analytics
+  typeof _hmt === 'object' && _hmt.push(['_trackPageview',window.location.pathname]);
+
+  typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+
+  // prismjs
+  typeof Prism === 'object' && Prism.highlightAll()
+})
+
+document.addEventListener('pjax:error', e => {
+  if (e.request.status === 404) {
+    pjax.loadUrl('/404.html')
+  }
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><script charset="UTF-8" src="https://cdn.cbd.int/anzhiyu-theme-static@1.1.5/accesskey/accesskey.js"></script></div><div id="popup-window"><div class="popup-window-title">通知</div><div class="popup-window-divider"></div><div class="popup-window-content"><div class="popup-tip">你好呀</div><div class="popup-link"><i class="anzhiyufont anzhiyu-icon-arrow-circle-right"></i></div></div></div></body></html>
